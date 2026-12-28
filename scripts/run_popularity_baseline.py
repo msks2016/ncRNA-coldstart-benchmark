@@ -26,6 +26,6 @@ def main():
                 vals.append(1.0/rank_of(degree.get(r.ncrna_id,0),base))
         per[disease]=float(np.mean(vals)) if vals else None
     vals=[v for v in per.values() if v is not None]
-    out={'split':args.split,'repeat':args.repeat,'fold':args.fold,'model':'type_matched_popularity','test_pairs':int(len(test)),'test_diseases':int(len(per)),'macro_mrr':float(np.mean(vals)) if vals else None,'coverage':1.0}
+    out={'split':args.split,'repeat':args.repeat,'fold':args.fold,'model':'type_matched_popularity','test_pairs':int(len(test)),'test_diseases':int(len(per)),'macro_mrr':float(np.mean(vals)) if vals else None,'coverage':1.0,'per_disease':{str(k):v for k,v in per.items() if v is not None}}
     Path(ROOT/args.out).write_text(json.dumps(out,indent=2)+'\n'); print(json.dumps(out,indent=2))
 if __name__=='__main__': main()

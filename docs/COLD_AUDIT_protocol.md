@@ -13,7 +13,7 @@ COLD-AUDIT is a protocol, not a predictor. It specifies what must be frozen, aud
 5. **Fit on train, tune on validation.** No test pair, test disease or test prevalence may influence feature construction, model selection or thresholds.
 6. **Rank globally.** Rank each test positive against same-type candidates with the target excluded; do not sample test negatives.
 7. **Report coverage.** A model that cannot score a cold disease is *unsupported*, not assigned chance. Report both the scoreable fraction and the conditional metric.
-8. **Compare with type-matched popularity.** Report ΔMRR = MRR_model − MRR_type-matched popularity, with paired bootstrap CIs over diseases.
+8. **Compare with type-matched popularity.** Report ΔMRR = MRR_model − MRR_type-matched popularity, with paired bootstrap CIs over diseases; for the GraphSAGE run-level disease-cold comparison, resample the 15 fold/seed runs.
 9. **Apply the decision rule.** A cold-start claim is supported only when coverage ≥ 0.90 and the 95% CI lower bound of ΔMRR is above zero. Otherwise report the result as unsupported or negative.
 10. **Release artifacts.** Publish splits, audits, hashes, code, seeds and per-disease predictions.
 
@@ -38,6 +38,7 @@ COLD-AUDIT is a protocol, not a predictor. It specifies what must be frozen, aud
 ## Published baselines
 
 - **Label propagation (LP).** One-step propagation of training labels through disease similarity derived from MeSH ancestry and disease-name tokens. It is a published label-propagation / network-consistency baseline (Zhou et al., 2003) and can score a disease with no training associations.
+- **Network consistency projection (NCP).** Per-type NCP scores the ncRNA–disease association matrix through P = S_n A + A S_d, where S_n and S_d are ncRNA and disease similarity matrices and A is the training association matrix. It is a published network-consistency baseline (Gu et al., 2016) and can score a cold disease because disease similarity supplies a training-label path.
 - **Graph convolutional network (GCN).** A two-layer bipartite GCN with the same node features, training edges and early-stopping protocol as the graph stress test (Kipf and Welling, 2017).
 
-Both baselines use the same splits, candidate sets, target exclusion and metrics as the rest of COLD-AUDIT.
+These baselines use the same splits, candidate sets, target exclusion and metrics as the rest of COLD-AUDIT.

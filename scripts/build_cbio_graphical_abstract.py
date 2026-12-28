@@ -64,7 +64,6 @@ ax.spines['top'].set_visible(False); ax.spines['right'].set_visible(False); ax.s
 ax.grid(axis='y',color='#E6E6E6',linewidth=0.4); ax.set_axisbelow(True)
 # notes
 fig.text(x+0.012,y+0.175,'Chance 0.0053; family/degree below chance',fontsize=4.9,color=red,fontweight='bold')
-fig.text(x+0.012,y+0.130,'GCN 3-seed mean; GraphSAGE fold/seed mean',fontsize=4.7,color=grey)
 fig.text(x+0.012,y+0.085,'Matrix completion 0/5,580',fontsize=4.9,color=grey)
 # footer
 fig.text(0.5,0.135,'Protocol + benchmark + direction-aware evidence  •  not a new predictor',ha='center',va='center',fontsize=6.8,color='#2C5D8A',fontweight='bold')

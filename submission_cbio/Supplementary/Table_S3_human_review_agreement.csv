@@ -1,8 +1,0 @@
-task,completed_rows,n,both_mapped,exact_doid_agreement,binary_kappa,category_kappa,agreement_endpoint,note
-precision_99,99,99,97.0,1.0,1.0,0.7461538461538462,mapped vs not mapped,
-mapped_757_sample,76,76,68.0,1.0,0.5128205128205128,0.3316582914572864,mapped vs not mapped,
-unmapped_208_sample,21,21,0.0,,0.0,0.0,mapped vs not mapped,exact DOID not defined
-tail_919_sample,92,92,17.0,1.0,0.7290575916230366,0.41103752759381895,mapped vs not mapped,
-auto_839_sample,84,84,84.0,1.0,,,mapped vs not mapped,
-cancer_55,55,55,,,0.5429362880886426,0.4233289646133682,cancer label,exact DOID not defined
-blockers_16,16,16,,,0.0,0.008849557522123908,mapped vs not mapped,exact DOID not defined

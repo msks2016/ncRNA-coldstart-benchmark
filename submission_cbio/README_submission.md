@@ -6,7 +6,7 @@
 
 ## Files
 
-- `CurrentBioinformatics_Manuscript.docx` — anonymized main manuscript; 10 pt Times New Roman; structured abstract (186 words); 5,958 main-text words; 75 references; 6 figures; 7 tables.
+- `CurrentBioinformatics_Manuscript.docx` — anonymized main manuscript; 10 pt Times New Roman; structured abstract (202 words); 6,000 main-text words; 75 references; 6 figures; 7 tables.
 - `CurrentBioinformatics_Title_Page.docx` — title page with authors, affiliations, corresponding contact, phone/fax/email, running title, acknowledgements and declarations.
 - `CurrentBioinformatics_Cover_Letter.docx` — cover letter for Current Bioinformatics.
 - `CurrentBioinformatics_Copyright_Letter.docx` — Bentham copyright letter (signature line to be signed).
@@ -14,16 +14,16 @@
 - `CurrentBioinformatics_Highlights.docx` — optional highlights.
 - `Figures/Fig1.tiff` … `Fig6.tiff` — separate figures.
 - `Tables/Table_1.xlsx` … `Table_7.xlsx` — separate tables.
-- `Tables/Table_S5_full_11_splits.xlsx` — full 11-split supplement.
+- `Supplementary/Online_Resource_5.xlsx` — full 11-split supplement.
 - `CurrentBioinformatics_Supplementary_Information.docx` and `CurrentBioinformatics_Supplementary_Details.docx` — supplementary material, including the related-work/discussion text moved out of the main text for length.
 - `COLD_AUDIT_protocol.md` — protocol and leakage taxonomy.
 
 ## Compliance notes
 
-- Research Article length: 5,958 words (within 4,000–6,000).
+- Research Article length: 6,000 words (within 4,000–6,000).
 - References: 75 (meets 75+).
 - Title: 93 characters (limit 120); running title: 45 characters (limit 80).
-- Structured abstract: 186 words (limit 250).
+- Structured abstract: 202 words (limit 250).
 - Keywords: 6 (required 6–8).
 - Section order and required declarations follow Bentham's research-article structure.
 - Bentham's Free Format Submission is used; reference style will be converted by the publisher at acceptance.

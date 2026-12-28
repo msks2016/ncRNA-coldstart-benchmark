@@ -101,7 +101,7 @@ def main():
     out={'split':args.split,'repeat':args.repeat,'fold':args.fold,'model':'label_propagation_disease_similarity',
          'name_weight':args.name_weight,'test_pairs':int(len(test)),'test_diseases':int(len(per)),
          'macro_mrr':float(np.mean(values)) if values else None,'coverage':1.0 if values else 0.0,
-         'note':'One-step label propagation through disease ontology/name similarity; training labels only; unsupported target excluded.'}
+         'per_disease':{str(k):v for k,v in per.items() if v is not None},'note':'One-step label propagation through disease ontology/name similarity; training labels only; unsupported target excluded.'}
     Path(ROOT/args.out).write_text(json.dumps(out,indent=2)+'\n',encoding='utf-8')
     print(json.dumps(out,indent=2))
 if __name__=='__main__': main()
