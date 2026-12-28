@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "title": "Cold-Start Generalization in ncRNA–Disease Prediction: A Leakage-Free, Chance-Aware Benchmark (compact public release)",
+    "upload_type": "dataset",
+    "description": "Compact derived-only release (~16 MB) for the COLD-AUDIT ncRNA–disease cold-start benchmark. Includes code, protocol, audited split manifests and audits, available entity assignments, processed per-disease and aggregate results, matrix-completion outputs, human-review records and final tables/figures. Raw HMDD v4.0, LncRNADisease v3.0, CircR2Disease v2.0, miRBase, GENCODE, HGNC, MeSH and DOID source files are not redistributed. Full candidate-level split matrices are not public before publication and may be made available to editors/reviewers on request, subject to source-data licences.",
+    "creators": [
+      {"name": "Mohammad Shahinur Karim", "affiliation": "School of Life Sciences, Shanghai University"},
+      {"name": "Zhongliang Ma", "affiliation": "School of Life Sciences, Shanghai University"},
+      {"name": "Yanli Li", "affiliation": "School of Life Sciences, Shanghai University"},
+      {"name": "Qiyue Song", "affiliation": "School of Life Sciences, Shanghai University"}
+    ],
+    "keywords": ["ncRNA-disease association", "cold-start generalization", "benchmark", "data leakage", "popularity baseline", "graph neural networks", "reproducibility"],
+    "license": "CC-BY-4.0",
+    "access_right": "open",
+    "version": "v1.2-compact",
+    "publication_date": "2026-12-28",
+    "related_identifiers": [
+      {"identifier": "https://github.com/msks2016/ncRNA-coldstart-benchmark", "relation": "isSupplementedBy", "scheme": "url"}
+    ],
+    "notes": "Public compact release. Restrict or embargo this record if no files should be public before acceptance. The full candidate-level archive (including multi-GB assignments.csv) is kept off the public record; raw third-party data are not redistributed."
+  }
+}
