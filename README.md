@@ -2,9 +2,9 @@
 
 **COLD-AUDIT** — a coverage-aware, ontology-tiered, leakage-free evaluation protocol for disease-cold ncRNA–disease prediction.
 
-This repository is the public release accompanying the BioSystems (Elsevier) manuscript:
+This repository is the public release accompanying the Current Bioinformatics (Bentham Science) manuscript:
 
-> Cold-start generalization in ncRNA–disease association prediction: a leakage-free evaluation protocol, a popularity baseline and a fixed-budget graph stress test
+> Cold-Start Generalization in ncRNA–Disease Prediction: A Leakage-Free, Chance-Aware Benchmark
 
 ## What this repository contains
 
@@ -25,7 +25,7 @@ Cold-start **direction**, not model class, decides the baseline:
 
 ## Key files
 
-- `submission_biosystems/` — final BioSystems submission package, manuscript, title page, cover letter, figures, tables and supplementary material.
+- `submission_cbio/` — final Current Bioinformatics submission package, manuscript, title page, cover letter, copyright letter, figures, tables and supplementary material.
 - `docs/COLD_AUDIT_protocol.md` — protocol and six-axis leakage taxonomy.
 - `scripts/` — ingestion, mapping, split, audit, baseline and figure scripts.
 - `splits/` — audited split families.

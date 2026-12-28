@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this benchmark, please cite the manuscript and the Zenodo archive."
-title: "Cold-start generalization in ncRNA-disease association prediction: a leakage-free evaluation protocol, a popularity baseline and a fixed-budget graph stress test"
+title: "Cold-Start Generalization in ncRNA–Disease Prediction: A Leakage-Free, Chance-Aware Benchmark"
 type: dataset
 authors:
   - family-names: Karim
