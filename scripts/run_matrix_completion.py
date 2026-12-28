@@ -53,7 +53,8 @@ def main() -> int:
     by_disease = {}
     unsupported = 0
     for row in test.itertuples():
-        if row.disease_id not in d_index:
+        # Warm-start matrix completion cannot score a cold disease or a cold ncRNA.
+        if row.disease_id not in d_index or row.ncrna_id not in n_index:
             unsupported += 1
         else:
             by_disease.setdefault(row.disease_id, []).append(row)

@@ -18,7 +18,7 @@ This repository is the public release accompanying the BioSystems (Elsevier) man
 
 Cold-start **direction**, not model class, decides the baseline:
 
-- GraphSAGE and type-specific content exceed popularity in ncRNA-cold directions (family, degree, temporal).
+- GraphSAGE and type-specific content exceed popularity in temporal cold; family and degree splits are below analytic chance.
 - GraphSAGE is significantly below popularity under disease-cold evaluation (fold/seed difference −0.0087, 95% CI −0.0142 to −0.0036); content is at parity on disease-cold.
 - Label propagation and NCP exceed popularity only when the disease is cold.
 - GCN never exceeds popularity; warm-start matrix completion has no cold-disease path.
