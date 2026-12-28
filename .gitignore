@@ -49,3 +49,4 @@ MHENCR/
 exports/*.tar.gz
 !submission_jcb/JCB_Submission_Package.zip
 !submission_biosystems/BioSystems_Submission_Package.zip
+!submission_cbio/CurrentBioinformatics_Submission_Package.zip
