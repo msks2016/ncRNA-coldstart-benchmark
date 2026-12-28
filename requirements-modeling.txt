@@ -1,0 +1,7 @@
+-r requirements-core.txt
+# Modeling stack. PyTorch Geometric is intentionally not pinned yet; install a
+# version compatible with the local CUDA/CPU build after the environment audit.
+lightgbm==4.3.0
+xgboost==2.0.3
+torch==2.2.2
+transformers==4.38.2

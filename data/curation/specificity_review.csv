@@ -1,0 +1,4 @@
+raw_disease_name,n_records_total,current_doid,current_name,issue,reviewer_action,reviewer_doid
+"Carcinoma, Endometrioid",104,DOID:2871,endometrial carcinoma,"synonym-level exact; more specific endometrioid entities exist",pending,
+Adenomyosis,26,DOID:288,endometriosis of uterus,"adenomyosis and endometriosis are related but not identical",pending,
+"Parathyroid Neoplasms",15,DOID:1540,parathyroid carcinoma,"neoplasm is broader than carcinoma; may be benign or malignant",pending,

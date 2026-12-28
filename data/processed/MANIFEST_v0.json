@@ -1,0 +1,335 @@
+{
+  "version": "v0.1-exploratory",
+  "created_at": "2026-11-08T10:46:28.211947+00:00",
+  "releases": {
+    "hmdd": "v4.0",
+    "lncrnadisease": "v3.0",
+    "circr2disease": "v2.0",
+    "doid": "releases/2026-10-29",
+    "mesh": "NLM MeSH 2026 descriptor JSON (accessed 2026-11-07)",
+    "python": "3.9.6",
+    "pandas": "2.1.4"
+  },
+  "note": "Exploratory, not the final frozen benchmark release.",
+  "files": [
+    {
+      "path": "data/raw/MANIFEST.json",
+      "bytes": 2925,
+      "sha256": "06ed1e988d2a465e0aeca47cc13e8905d9f5ef595897ef476841468d5e64244c"
+    },
+    {
+      "path": "data/interim/disease_mapping_v0.csv",
+      "bytes": 831051,
+      "sha256": "619b75f16f8e7f043c8537e9bfd6a04022e69bf29d6bbe49ee3a6660691d8b7e"
+    },
+    {
+      "path": "data/interim/disease_mapping_summary.json",
+      "bytes": 7487,
+      "sha256": "6159b36a6a8afc240534fd39f3c07273a1cf2dcd6ab04efaf01fd11312542d25"
+    },
+    {
+      "path": "data/interim/mesh_lookup.json",
+      "bytes": 263022,
+      "sha256": "4142981773a67ffecebc244f9183abf4427eff19e4682d9a901201f8cd9c3b8d"
+    },
+    {
+      "path": "data/interim/mesh_tree.json",
+      "bytes": 136914,
+      "sha256": "ece4d83347dc5b9c7c28306097553a311052a803bda7301c57a775695811dd65"
+    },
+    {
+      "path": "data/interim/records_long.csv",
+      "bytes": 8763420,
+      "sha256": "f310714ef934ff33a23c061341e7a72ce19095325d1e3cda29e451e2dc684ef7"
+    },
+    {
+      "path": "data/processed/associations_v0.csv",
+      "bytes": 9797190,
+      "sha256": "1e0418b7b00993810214625471dfe093235dac4ec865e089b8c45ce46b8f64f2"
+    },
+    {
+      "path": "data/processed/associations_mesh_v1.csv",
+      "bytes": 9091839,
+      "sha256": "ce863a9afe67ef9f73cf4b68362a4bf1536c9ef7abefee8fb0ca157f34a9956b"
+    },
+    {
+      "path": "data/processed/associations_doid_v1.csv",
+      "bytes": 4902526,
+      "sha256": "b6707e0a3726546f961caca84f9e25d3368787f27c423935aafba95e8d671b91"
+    },
+    {
+      "path": "data/processed/associations_local_v1.csv",
+      "bytes": 328566,
+      "sha256": "a3208af700afb323415b7fe61b1014b603409a86a283ac150b2baf1c82c05b02"
+    },
+    {
+      "path": "data/processed/associations_mesh_main_v1.csv",
+      "bytes": 6676138,
+      "sha256": "b39b28842d9956f3b2b268e6e582f207771bd7cb3f8f3f9fac2732a57cc17f4c"
+    },
+    {
+      "path": "data/processed/associations_doid_main_v1.csv",
+      "bytes": 3723628,
+      "sha256": "0566af7cb0640c01f8d7a8d839ab2be65910571dca9b8598fb057b9fc3192221"
+    },
+    {
+      "path": "data/processed/associations_doid_strict_v1.csv",
+      "bytes": 4724331,
+      "sha256": "276fbd8013a79863b44bc19aaecc199646629530dd1ac4dc0e12a3fc5abdb520"
+    },
+    {
+      "path": "data/processed/associations_doid_strict_main_v1.csv",
+      "bytes": 3561287,
+      "sha256": "e611d1d1ac90277de490a47120c92731c456a60c1242dfa081ec1fe91156f2c8"
+    },
+    {
+      "path": "data/processed/associations_hybrid_main_v1.csv",
+      "bytes": 7175551,
+      "sha256": "b295555e638af2b4dce7dfe7cd7600490880f1a9aa81fa0cbe0b6d4b94a46896"
+    },
+    {
+      "path": "data/processed/entities_mesh_main_v1.csv",
+      "bytes": 369405,
+      "sha256": "43ee46f5ccda47e4bc11a4a16c7817fb04ba114410249e93f9ac57f54445a431"
+    },
+    {
+      "path": "data/processed/entities_doid_main_v1.csv",
+      "bytes": 365116,
+      "sha256": "be0c8c5595b64bcdc697a6861fc21abe0d8ade2966a3bb8075d916255fa26845"
+    },
+    {
+      "path": "data/processed/entities_doid_strict_main_v1.csv",
+      "bytes": 358799,
+      "sha256": "cb3e123ebe106c8a5322e62c479e16b6852dea8eea298d308f730554d0ffaa0a"
+    },
+    {
+      "path": "data/processed/entities_v0.csv",
+      "bytes": 668241,
+      "sha256": "ea573b9f38cae9d2738459d826be18ae7c4990994142249b5f6c2436cf728e3d"
+    },
+    {
+      "path": "data/processed/harmonization_report.json",
+      "bytes": 1444,
+      "sha256": "f4422d1925748ecbae00d3460a50a86526ef91ba64096aa34bf422cacafbc2ae"
+    },
+    {
+      "path": "data/curation/review_plan.csv",
+      "bytes": 338875,
+      "sha256": "1811df32623115522514295a01ce18ab7cf98bc2efa037c70e6841241760ac56"
+    },
+    {
+      "path": "data/curation/review_sample_200.csv",
+      "bytes": 44764,
+      "sha256": "783009f63281910976fb83d4ecd400cf5e4369dda7fe766782e4b45a6c06344c"
+    },
+    {
+      "path": "data/curation/review_priority_95.csv",
+      "bytes": 213300,
+      "sha256": "c07e5b871953539b3970fa4434864ea1234904a58116fb36b426b7b6dd104e01"
+    },
+    {
+      "path": "data/curation/curator1_review.csv",
+      "bytes": 45862,
+      "sha256": "94c3daa37e6879c37e1dbbcfd85a0ba8646718cd04574f8ddac8cad456970f1d"
+    },
+    {
+      "path": "data/curation/curator2_review.csv",
+      "bytes": 45862,
+      "sha256": "94c3daa37e6879c37e1dbbcfd85a0ba8646718cd04574f8ddac8cad456970f1d"
+    },
+    {
+      "path": "data/curation/ambiguous_tiebreak.csv",
+      "bytes": 4019,
+      "sha256": "893b9fc9db1ab7eaa9f70d507a8a23d4831889b132d5e24b085b769bac548be2"
+    },
+    {
+      "path": "data/curation/specificity_review.csv",
+      "bytes": 483,
+      "sha256": "33be1e3b059dadec0b002c4adf802f2ed16bbd355e4d8e72573c173c86a1f727"
+    },
+    {
+      "path": "data/curation/cancer_label_adjudication.csv",
+      "bytes": 6907,
+      "sha256": "a6c36b33035e8246bafa457dcc9ed1228a6e3931d9bc45c98f1f38067710a7e6"
+    },
+    {
+      "path": "data/curation/manual_overrides.csv",
+      "bytes": 969,
+      "sha256": "87bc784a2770af7d1346217b9736510110ffca09de01ba1563a82886529f6801"
+    },
+    {
+      "path": "data/processed/mesh_doid_cancer_concordance.csv",
+      "bytes": 99996,
+      "sha256": "37418a0a3fccb2070493306be66547231a9ae8e3321e9e21859686bbdb9ac8ec"
+    },
+    {
+      "path": "data/processed/mesh_doid_cancer_concordance.json",
+      "bytes": 7426,
+      "sha256": "8df917ee46e7a3c05e42dd84ca2a7be71bd69b68e3558aa7c98cc4838dd0dfca"
+    },
+    {
+      "path": "data/processed/tier_a_exclusions.csv",
+      "bytes": 308,
+      "sha256": "228953f5914a00b6528f245d460418f98de3ac38594f37bba0ffa536a1104d21"
+    },
+    {
+      "path": "data/processed/tier_a_excluded_diseases.csv",
+      "bytes": 1178,
+      "sha256": "9bddd03dd07cd960f11ab6b37934f9af5ebe20d8f19b51708b16841ae0b941db"
+    },
+    {
+      "path": "data/processed/cold_training_disease_summary.csv",
+      "bytes": 29070,
+      "sha256": "41d435c2ec3d6a33523bfac78ca8736f516d6628e8ae0fa5bf2909c08e724aa4"
+    },
+    {
+      "path": "data/processed/pair_dedup_report.json",
+      "bytes": 132,
+      "sha256": "498b178466a496f5238b0998a6eb829e60ec38206bdae4f8c5917ca1e7d486b4"
+    },
+    {
+      "path": "data/processed/canary_popularity.json",
+      "bytes": 934,
+      "sha256": "40160dc2862abd045b841ac168a4b79afa58e7919954d5c4eab06e82891cf480"
+    },
+    {
+      "path": "data/processed/SPLIT_INDEX_v0.1.csv",
+      "bytes": 2452,
+      "sha256": "25f759d45f93738c2c7f705545990d8600b2bd7db9af12db61c96e5f02833741"
+    }
+  ],
+  "splits": [
+    {
+      "split": "exploratory/cancer_heldout",
+      "manifest_sha256": "892cfb9cd5578265ba91c67ddcb4c70e8bb44245e05da6be44321a249b4733ca",
+      "assignments_sha256": "0d1f94917c7188fde0bfc724e78ef585f909c40d399c150aeea37d574ecfce80",
+      "audit_sha256": "8fe541a76f6a4ffb7e57b287afef71a5106f68f100c90ea7588a8f6afaaec267"
+    },
+    {
+      "split": "exploratory/degree_matched",
+      "manifest_sha256": "7b4c1b7dfc09f774963593769dcf8b12a8e6a6b1834d072e291027337170d235",
+      "assignments_sha256": "30b37505b24e3db131c720b73358ed5daaf0150bb4f55a041fc2aa17a81e0274",
+      "audit_sha256": "10658380f1d9fc39cd95f94f2ff37a09431ca12bc57498b3bf305d8556f9457f"
+    },
+    {
+      "split": "exploratory/disease_heldout",
+      "manifest_sha256": "bf314da2fb98546714e67e7a548fd7098c72019f2c62aa77347a594a4625fde8",
+      "assignments_sha256": "1f4a650232a5323331dd34d1435c3b363a03e3d2905f99969430e8ae5bb76fd6",
+      "audit_sha256": "1c445e4e8772081e5147dd659d077b9aa9c6d9b6a2939cf284efc46e1ab74d57"
+    },
+    {
+      "split": "exploratory/random",
+      "manifest_sha256": "76bbb09759f0dc173c377e6cf1ac53c219e404695c9a4ae13fa5709e350402dc",
+      "assignments_sha256": "60ea89d1786ab089272f2d80a27d59c120ba35b1e551f7d434f68bd525822fb2",
+      "audit_sha256": "37457b2833450600cda42e2ff3210471c3853edbd517861468c0ab168c460fdd"
+    },
+    {
+      "split": "exploratory/temporal_2020",
+      "manifest_sha256": "86362435c58f1fc10f1d2f688583348edeeddc619ab6b81ef27ced20ff12c0b9",
+      "assignments_sha256": "e2680395e70a5855dc03b590ff22bc17899ab7189374a2c08836f4afc8ac1c57",
+      "audit_sha256": "529f3c44a0090432d1d12794e9e613fec837aa06556c6e496db2e7cc2a7ef094"
+    },
+    {
+      "split": "main_mesh/degree_matched",
+      "manifest_sha256": "95e9e052b18ec72d94657809e6cea4ba4e823ea8f2fc290a511001ffacad54ed",
+      "assignments_sha256": "c394bc5a24b155554269d4af9469f6c1821866dc7d045641c66a548dc2313b0d",
+      "audit_sha256": "dd30ea562059e0a5e2edf0a6c952b65f08d67be139ef1f3045c05f2f0cdb2e48"
+    },
+    {
+      "split": "main_mesh/disease_closure",
+      "manifest_sha256": "422a5bb4a11663cb752b723580c6b2192203ec770b878e0f61b5b98623894d69",
+      "assignments_sha256": "e8a7ecf6179d2746ff0ea4315b1009f268c11996d3d06d0615bc5941ffd95f25",
+      "audit_sha256": "29a510df345b024b393e9af39900c81484db51d3acb77966c4c43efcedd8b956"
+    },
+    {
+      "split": "main_mesh/disease_heldout",
+      "manifest_sha256": "de9067367cc91f11114992e82220bb5f8e1637f2b85721611e9306bd403fb1e5",
+      "assignments_sha256": "709cbf4e61f7ace0a82bdab0cdc907afa4067faf6242f873a5da1573d06ba512",
+      "audit_sha256": "ba3b6edccce4d29587d73f0e2b4fdb2ead32f87af0d414b27f79469d888f75ea"
+    },
+    {
+      "split": "main_mesh/family_miRNA",
+      "manifest_sha256": "e3e6e9668288e211f520a12a445fbe740ea5caa8f6f4144d2494ed8b0e8abae6",
+      "assignments_sha256": "98463f1b2ccf94eb31f69fb6cd96e73572b644ec9be1c8bb887494117bc6b22d",
+      "audit_sha256": "d0cb80612c354a38c8a9e25850044b95efe21e05539e3be2a40edbce9eff1034"
+    },
+    {
+      "split": "main_mesh/random",
+      "manifest_sha256": "7bd9c44d8ef76792dfde40474864b8413f4ab781cf4264be77bf317b42e83cb4",
+      "assignments_sha256": "f8f1c3e4880a94a9d915656e22bd35cfe948cd96689c5cd3b4deab09966b6316",
+      "audit_sha256": "2d09b2ba62412ad1f9c31ca4194fd7b27a99d67da9e12101e77c38824e1cb8bb"
+    },
+    {
+      "split": "main_mesh/temporal_2019",
+      "manifest_sha256": "a884ce1d6db3158ba5f567946b9b270cea4c58b238a20afbe941aad67f630506",
+      "assignments_sha256": "3872ce49b3e159b08cec5f813f5140fd2b3d5cecfda61a9b922395a2a020d1bd",
+      "audit_sha256": "a636398a71ad8ea85ab71633e9a41d379df91356c9c2a69b88c3cab9cfc7ce55"
+    },
+    {
+      "split": "main_mesh/temporal_2020",
+      "manifest_sha256": "44c8c4b3e594c2b73e6670e8b8edfbae4b59e7234704d4217545bbaf904e2cb1",
+      "assignments_sha256": "6f54df6dd8332be6d9c34cc6208c789d5733157f047e0d729759ce222cfb4179",
+      "audit_sha256": "555e6f49b6aa5d34dab0071d97662bf19a0b9e32a0fbbfeb77f4f39df39a36df"
+    },
+    {
+      "split": "main_mesh/temporal_2021",
+      "manifest_sha256": "f8e37beb813c0672ff8cb0404022e3e0514c91fee389efc859ca3cfd2b3b9cb7",
+      "assignments_sha256": "0e51f6c510ef050cf43aa6044e12134e8dca0ead5045d9cf9510f49a1c2e198e",
+      "audit_sha256": "dab277443d862557c3f2b4418c00eed2400118918741c4a5a10ae88466fa3f4e"
+    },
+    {
+      "split": "sensitivity_doid/cancer_heldout",
+      "manifest_sha256": "606fc322a8b7cb8538add08fdbdccd004630decb6d401143d43fdf942974096a",
+      "assignments_sha256": "34594e0fb2ffd27f7e56ac67b9bc281d0804f1a9ba28798fc5a7d52c0bfd64b6",
+      "audit_sha256": "8f68808014eb4a63c70f09376527c60c203dec9191fe0914bb25cd600a1a6af0"
+    },
+    {
+      "split": "sensitivity_doid/disease_closure",
+      "manifest_sha256": "aa5803683914bb05bc5ec792fee760c9900e3cc9b3b1549685f924a12c7e2e2e",
+      "assignments_sha256": "aeabde8b87754c761fa0079b6e64b6100dbd3f27a128f095c984138b13b75c6b",
+      "audit_sha256": "d3ea62ff6bfdb77805fee2c231334bb2a48328666d964584beca6163df2e47dc"
+    },
+    {
+      "split": "sensitivity_doid/disease_closure_strict",
+      "manifest_sha256": "45eeb487741bc4886c888270563119b5de74f60781bf65d7feeb496eb249ad45",
+      "assignments_sha256": "a9e94bdbaf6ed9b8e1616999518b6b87141c779e983b0f26be947eff77b50f2f",
+      "audit_sha256": "afa6545637d953d74bec96d0b2bd3e3a24d48e49a868a2e71fc2eb1093f6053e"
+    },
+    {
+      "split": "controls/common_test_disease_cold",
+      "manifest_sha256": "13c0c40915958a18a24201e649a2c00f264fb3a514917fefea3587faaae10353",
+      "assignments_sha256": "d52d16a779285176e8564dc7daac583ac56618d6da903e416e47590579adb23a",
+      "audit_sha256": "df7ee6b9eea3edd3e8e58ba7904b2865c0afa15405a73c049a2bf321142a430b"
+    },
+    {
+      "split": "controls/common_test_warm",
+      "manifest_sha256": "b97efcd497f06ec7b5bee842e4508306d631eb332671007191324c95f5c4d985",
+      "assignments_sha256": "c3f4a759532f197bf33de821da08d94b6de5372eebf48e856176b414a1814d56",
+      "audit_sha256": "2378690e76056b5c83d9a31ae20b4afd78d28d68e88369086331022fcf8226bb"
+    },
+    {
+      "split": "controls/common_test_warm_size_class_matched",
+      "manifest_sha256": "8008ef694025c3fd7283c75f2474aeed13ac29fa2c235ec45d5073faa5a670e7",
+      "assignments_sha256": "3ed9556e4b6fb5cd5acb122b0b1d22360f0993b8b3c467b357c7355087aa6a67",
+      "audit_sha256": "70ec946de6fa8d51415ae9c801ec1f80abf853197d93123817178de4a2b77371"
+    },
+    {
+      "split": "controls/common_test_warm_size_matched",
+      "manifest_sha256": "c63be1498cae5f83cf28dfebd24394a0b89223dfcc90a9d38b808a72971515cb",
+      "assignments_sha256": "1773e5f1bfa143f41423525c47f741eb1bceffe4de6e2ce50f71c830850086d6",
+      "audit_sha256": "75fa49bf4cd97e30ee2729246bc0bd05964c9e319a59db9fd88d26231e186658"
+    },
+    {
+      "split": "controls/common_test_warm_size_matched_noncancer",
+      "manifest_sha256": "ed0544d23b8772dafe889f8d861307e936af594fe2aa5ab69e058218bd745edd",
+      "assignments_sha256": "e40d5eb22bd32f0169dd8d33ceb290ad3a21ce67d0008d8fdd91a6bb175ac968",
+      "audit_sha256": "5cae6102e97c18449b6e5372ca9fb03215749fe26d0c927f294f6a91e258113a"
+    },
+    {
+      "split": "controls/temporal_size_matched_random",
+      "manifest_sha256": "4799c43635b83e271f78437b8e46020ebce4cad93e5023feb4b6ec715dd6f35a",
+      "assignments_sha256": "ccd255bb0d13680b941f71d185ab6082a1a89510ba872961c2cf4d190d3c7ba1",
+      "audit_sha256": "aaa8ee48d9b11dbe91fd31df0e2a0906acf2879c5f2292524a91a9d2f01962ba"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+raw_disease_name,flag,reason,requested_action
+Lymphomatoid Granulomatosis,expert_review,EBV-driven B-cell lymphoproliferative disorder; grade 3 behaves as lymphoma but DOID does not classify it as cancer.,Hematopathology/oncology expert to confirm not_cancer before final claim
+Urologic Neoplasms,broad_label,DOID has urinary system benign neoplasm and urinary system cancer; no generic node.,Keep unmapped/not_applicable unless expert chooses a node
+Mesothelioma,remapped,Corrected from benign DOID:2645 to malignant DOID:1790.,Confirm expert sign-off

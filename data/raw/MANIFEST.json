@@ -1,0 +1,88 @@
+{
+  "project": "Cold-start generalization in ncRNA-disease association prediction",
+  "created_at": "2026-11-07T09:13:26.876714+00:00",
+  "note": "Raw data are not redistributed. This manifest records provenance and hashes.",
+  "files": [
+    {
+      "name": "HMDD v4.0",
+      "path": "data/raw/hmdd_v4/alldata_v4.txt",
+      "url": "http://www.cuilab.cn/static/hmdd3/data/alldata_v4.txt",
+      "license_note": "Freely accessible database; check HMDD terms before redistribution.",
+      "bytes": 12849414,
+      "sha256": "79492eb7cb2b5d9982fdcaa8a55b308ca969afa31a9238f740eb2a2d0bf93e51",
+      "accessed_at": "2026-11-07T09:13:26.696721+00:00"
+    },
+    {
+      "name": "HMDD v4.0 disease mapping table",
+      "path": "data/raw/hmdd_v4/disease_mapping2019.txt",
+      "url": "http://www.cuilab.cn/static/hmdd3/data/disease_mapping2019.txt",
+      "license_note": "HMDD supplementary table; mapping aid only.",
+      "bytes": 17391,
+      "sha256": "3ec9e9b9b44476f622d90962a25db370079616f09e09c57c6a6d82b608238986",
+      "accessed_at": "2026-11-07T09:13:26.700177+00:00"
+    },
+    {
+      "name": "LncRNADisease v3.0 all ncRNA-disease data",
+      "path": "data/raw/lncrnadisease_v3/website_alldata.tsv",
+      "url": "http://www.rnanut.net/lncrnadisease/static/download/website_alldata.tsv",
+      "license_note": "Freely accessible database; check LncRNADisease terms before redistribution.",
+      "bytes": 14211206,
+      "sha256": "a1e71ee6384f2b5d724a957c5b85adca458efe896fd4df7c4c03e958a8501252",
+      "accessed_at": "2026-11-07T09:13:26.775358+00:00"
+    },
+    {
+      "name": "LncRNADisease v3.0 causal subset",
+      "path": "data/raw/lncrnadisease_v3/website_causal_data.tsv",
+      "url": "http://www.rnanut.net/lncrnadisease/static/download/website_causal_data.tsv",
+      "license_note": "Freely accessible database; check terms before redistribution.",
+      "bytes": 7781291,
+      "sha256": "defbc976caa1d7c2267835addd32cef37a81b5c1bd103d1ca9ac482954772c1f",
+      "accessed_at": "2026-11-07T09:13:26.833358+00:00"
+    },
+    {
+      "name": "CircR2Disease v2.0 entries",
+      "path": "data/raw/circr2disease_v2/circRNA-disease_entries.xlsx",
+      "url": "https://github.com/bioinforlab/CircR2Disease-v2.0",
+      "license_note": "Copyright Shaanxi Normal University; do not redistribute raw data without permission.",
+      "bytes": 731445,
+      "sha256": "3b33afdd59af677f00b082d61e12e3ac8fa1ea162a9a2c27254c201d906873f6",
+      "accessed_at": "2026-11-07T09:13:26.839230+00:00"
+    },
+    {
+      "name": "Human Disease Ontology",
+      "path": "data/raw/doid/doid.obo",
+      "url": "https://github.com/DiseaseOntology/HumanDiseaseOntology",
+      "license_note": "CC BY 4.0 (verify current DOID release terms).",
+      "bytes": 7313592,
+      "sha256": "b208a1bc910ba681f32c1c602e2a2d8c7ae6029d2f311fc9669f3fae30f09bc6",
+      "accessed_at": "2026-11-07T09:13:26.876563+00:00"
+    },
+    {
+      "name": "miRBase mature sequences",
+      "path": "data/raw/mirbase/mature.fa",
+      "url": "https://www.mirbase.org/download/mature.fa",
+      "license_note": "miRBase data; check current miRBase terms before redistribution.",
+      "bytes": 6127225,
+      "sha256": "52d69eeb3c23c5ed0f66c8c9f24e1ad2cd94cc34e72e4fc376c0dd438d2779ff",
+      "accessed_at": "2026-11-12T00:00:00+00:00"
+    },
+    {
+      "name": "GENCODE v44 lncRNA transcripts",
+      "path": "data/raw/gencode/gencode.v44.lncRNA_transcripts.fa.gz",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_44/gencode.v44.lncRNA_transcripts.fa.gz",
+      "license_note": "GENCODE/Ensembl data; check current terms before redistribution.",
+      "bytes": 17127910,
+      "sha256": "e95c85a4a6f1243218c806eb8df8b0f230ba178fbde5c8e79b0e2d3b96002298",
+      "accessed_at": "2026-11-12T00:00:00+00:00"
+    },
+    {
+      "name": "HGNC complete set",
+      "path": "data/raw/hgnc/hgnc_complete_set.txt",
+      "url": "https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt",
+      "license_note": "HGNC data; check current HGNC terms before redistribution.",
+      "bytes": 17006236,
+      "sha256": "86cc190fcae1abcd77a13ddba9a34327150477f4e3c6bcadd7f445b26dd31246",
+      "accessed_at": "2026-11-12T00:00:00+00:00"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+raw_disease_name,n_records_total,candidate_doids,review_notes
+Laryngeal Neoplasms,113,DOID:2596;DOID:2598,DOID has larynx cancer and laryngeal benign neoplasm; broad neoplasm does not license either.
+Insulin Resistance,58,DOID:9352,"DOID:9352 type 2 diabetes has insulin resistance as a synonym, but the concepts differ; no generic insulin resistance node."
+Skin Neoplasms,35,DOID:3165;DOID:4159;DOID:3165;DOID:4159,DOID has skin benign neoplasm (DOID:3165) and skin cancer (DOID:4159); broad Neoplasms does not license either.
+Testicular Germ Cell Tumor,34,,DOID has pure (DOID:4087) and mixed (DOID:4743) testicular germ-cell tumors; no generic node.
+Neoplasms,29,DOID:14566;DOID:162;DOID:162,DOID exact aliases include disease of cellular proliferation (DOID:14566) and cancer (DOID:162); no unique choice.
+"Hypertension, Pregnancy-Induced",20,,DOID has pre-eclampsia but no generic pregnancy-induced hypertension; gestational hypertension/pre-eclampsia are distinct.
+Zika Virus Infection,19,DOID:0060478;DOID:0080180,DOID has Zika fever (DOID:0060478) and congenital Zika syndrome (DOID:0080180); no generic infection node.
+Ependymoma,14,DOID:4844;DOID:5075;DOID:5505,"DOID has benign, myxopapillary and papillary ependymoma; no generic ependymoma node."
+Astrocytoma,10,DOID:3069;DOID:3078;DOID:4851;DOID:5077;DOID:6726;DOID:6811;DOID:7005;DOID:7007;DOID:7008,"DOID has malignant, anaplastic and pilocytic astrocytoma; no generic astrocytoma node."
+Cushing Syndrome,10,DOID:446;DOID:446,DOID:446 primary hyperaldosteronism carries a wrong Cushing syndrome synonym. DOID has pituitary-dependent Cushing disease and ectopic Cushing syndrome but no generic Cushing syndrome.
+Urologic Neoplasms,9,DOID:731,DOID has urinary system benign neoplasm (DOID:731) and urinary system cancer (DOID:3996); broad Neoplasms does not license the cancer node.
+Neurosyphilis,8,DOID:10035;DOID:10039;DOID:9988,"DOID has asymptomatic, late congenital and tertiary neurosyphilis; no generic neurosyphilis node."
+"Heart Failure, Acute",6,,"DOID has congestive, systolic and diastolic heart failure but no generic acute heart failure node."
+Osteochondromatosis,1,DOID:4624,DOID synonym used for both Ollier disease (DOID:4624) and hereditary multiple exostoses (DOID:206); no unique choice.
+Uterine Cervical Dysplasia,1,DOID:8991,"Current DOID:8991 is carcinoma in situ (CIN III), not dysplasia. DOID has no generic cervical dysplasia/CIN I-II node."

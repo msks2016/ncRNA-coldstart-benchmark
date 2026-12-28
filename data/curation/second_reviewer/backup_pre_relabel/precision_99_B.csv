@@ -1,0 +1,100 @@
+raw_disease_name,primary_source,n_records_total,human_decision,human_doid,human_notes,reviewer_id,reviewed_at
+Adrenocortical Adenoma,HMDD,2,mapped,DOID:0050891,"DOID:0050891 adrenal cortical adenoma lists 'adrenocortical adenoma' as EXACT synonym (ICDO 8370/0); benign adrenal cortical tumor under adrenal adenoma, not a carcinoma.",Moinul Islam,2026-11-12
+Age-related macular degeneration,CircR2Disease,1,mapped,DOID:10871,"DOID:10871 age related macular degeneration carries EXACT synonym 'age-related macular degeneration' (MeSH D008268); DOID:10873 Kuhnt-Junius is the wet subtype, not a competing target.",Moinul Islam,2026-11-12
+Amebiasis,HMDD,2,mapped,DOID:9181,DOID primary name match.,Moinul Islam,2026-11-12
+Ameloblastoma,HMDD,12,mapped,DOID:0050894,DOID primary name match.,Moinul Islam,2026-11-12
+Amelogenesis Imperfecta,HMDD,4,mapped,DOID:2187,DOID primary name match.,Moinul Islam,2026-11-12
+Anemia,HMDD,4,mapped,DOID:2355,DOID primary name match.,Moinul Islam,2026-11-12
+"Anemia, Neonatal",HMDD,1,mapped,DOID:11244,DOID primary name match.,Moinul Islam,2026-11-12
+Anovulation,HMDD,12,mapped,DOID:3781,DOID primary name match.,Moinul Islam,2026-11-12
+Arteriosclerosis,HMDD,9,mapped,DOID:2349,DOID primary name match.,Moinul Islam,2026-11-12
+Arteriosclerosis Obliterans,HMDD,13,mapped,DOID:5160,DOID primary name match.,Moinul Islam,2026-11-12
+Azoospermia,HMDD,22,mapped,DOID:14227,DOID primary name match.,Moinul Islam,2026-11-12
+Biliary Atresia,HMDD,12,mapped,DOID:13608,DOID primary name match.,Moinul Islam,2026-11-12
+Branchio-Oto-Renal Syndrome,HMDD,2,mapped,DOID:14702,DOID primary name match.,Moinul Islam,2026-11-12
+Bulimia Nervosa,HMDD,13,mapped,DOID:12129,DOID primary name match.,Moinul Islam,2026-11-12
+"Carcinoma, Basal Cell",HMDD,15,mapped,DOID:2513,DOID primary name match.,Moinul Islam,2026-11-12
+"Carcinoma, Merkel Cell",HMDD,7,mapped,DOID:3965,DOID primary name match.,Moinul Islam,2026-11-12
+"Carcinoma, Small Cell",HMDD,8,mapped,DOID:0050685,DOID primary name match.,Moinul Islam,2026-11-12
+Cleidocranial Dysplasia,HMDD,2,mapped,DOID:13994,DOID primary name match.,Moinul Islam,2026-11-12
+Diffuse large B-cell lymphoma,CircR2Disease,2,mapped,DOID:0050745,DOID primary name match.,Moinul Islam,2026-11-12
+Duane Retraction Syndrome,HMDD,30,mapped,DOID:12557,DOID primary name match.,Moinul Islam,2026-11-12
+Encephalitis,HMDD,6,mapped,DOID:9588,DOID primary name match.,Moinul Islam,2026-11-12
+"Encephalitis, Tick-Borne",HMDD,1,mapped,DOID:0050175,DOID primary name match.,Moinul Islam,2026-11-12
+Endometrial cancer,CircR2Disease,10,mapped,DOID:1380,DOID primary name match.,Moinul Islam,2026-11-12
+Erectile Dysfunction,HMDD,12,mapped,DOID:1875,DOID:1875 impotence has EXACT synonym 'erectile dysfunction'; definition = persistent inability to achieve or maintain an erection.,Moinul Islam,2026-11-12
+"Erythroblastosis, Fetal",HMDD,4,mapped,DOID:1098,"DOID:1098 hemolytic disease of the fetus lists 'erythroblastosis fetalis'/'fetal erythroblastosis' EXACT and xrefs MeSH D004899 (Erythroblastosis, Fetal).",Moinul Islam,2026-11-12
+Esophageal Achalasia,HMDD,2,mapped,DOID:9164,DOID:9164 achalasia carries EXACT synonym 'esophageal achalasia' and MeSH D004931; no separate esophageal-only node exists.,Moinul Islam,2026-11-12
+Exocrine Pancreatic Insufficiency,HMDD,7,mapped,DOID:13316,DOID primary name match.,Moinul Islam,2026-11-12
+Familial Mediterranean Fever,HMDD,27,mapped,DOID:2987,DOID primary name match.,Moinul Islam,2026-11-12
+"Fluorosis, Dental",HMDD,7,mapped,DOID:13711,DOID primary name match.,Moinul Islam,2026-11-12
+Freeman-Sheldon syndrome,HMDD,2,mapped,DOID:0111604,DOID primary name match.,Moinul Islam,2026-11-12
+Gallbladder carcinoma,CircR2Disease,1,mapped,DOID:4948,DOID primary name match.,Moinul Islam,2026-11-12
+"Glomerulonephritis, Membranoproliferative",HMDD,2,mapped,DOID:2920,DOID primary name match.,Moinul Islam,2026-11-12
+"Glomerulonephritis, Membranous",HMDD,25,mapped,DOID:10976,DOID primary name match.,Moinul Islam,2026-11-12
+"Heart Failure, Systolic",HMDD,5,mapped,DOID:9651,DOID primary name match.,Moinul Islam,2026-11-12
+Hemophilia A,HMDD,11,mapped,DOID:12134,DOID:12134 factor VIII deficiency lists 'Hemophilia A' as EXACT synonym (MeSH D006467); DOID:0111823 autosomal hemophilia A is a narrower inherited subtype.,Moinul Islam,2026-11-12
+Heroin Dependence,HMDD,1,mapped,DOID:9976,DOID primary name match.,Moinul Islam,2026-11-12
+Hidradenitis Suppurativa,HMDD,10,mapped,DOID:2280,DOID primary name match.,Moinul Islam,2026-11-12
+Hirschsprung Disease,HMDD,25,mapped,DOID:10487,DOID:10487 Hirschsprung's disease lists 'Hirschsprung disease' EXACT (MeSH D006627); other candidates are Waardenburg/PCWH syndromes that merely include HSCR.,Moinul Islam,2026-11-12
+"Hypoglycemia, leucine-induced",HMDD,1,mapped,DOID:0112262,DOID:0112262 leucine-sensitive hypoglycemia of infancy lists 'leucine-induced hypoglycemia' EXACT (MIM 240800).,Moinul Islam,2026-11-12
+"Infarction, Middle Cerebral Artery",HMDD,4,mapped,DOID:3525,DOID primary name match.,Moinul Islam,2026-11-12
+Insulin Resistance,HMDD,58,unmapped,,"Rejected DOID:9352: 'insulin resistance' is only an EXACT synonym of type 2 diabetes mellitus, a distinct disease; no insulin-resistance node exists (DOID:11716 prediabetes is also not equal).",Moinul Islam,2026-11-12
+Keratitis,HMDD,2,mapped,DOID:4677,DOID primary name match.,Moinul Islam,2026-11-12
+Kidney Cortex Necrosis,HMDD,2,mapped,DOID:2973,DOID primary name match.,Moinul Islam,2026-11-12
+Laryngeal squamous cell carcinoma,CircR2Disease,24,mapped,DOID:2876,DOID primary name match.,Moinul Islam,2026-11-12
+Leiomyoma,HMDD,13,mapped,DOID:127,DOID primary name match.,Moinul Islam,2026-11-12
+"Leukemia, Large Granular Lymphocytic",HMDD,2,mapped,DOID:0050751,"DOID:0050751 T-cell large granular lymphocyte leukemia carries EXACT synonym 'Large granular lymphocytic leukemia'; DOID has no NK-cell LGL leukemia node, so the malignant-only asymmetry is accepted.",Moinul Islam,2026-11-12
+Lung Abscess,HMDD,2,mapped,DOID:0060317,DOID primary name match.,Moinul Islam,2026-11-12
+Lymphangioleiomyomatosis,HMDD,1,mapped,DOID:3319,DOID primary name match.,Moinul Islam,2026-11-12
+"Lymphoma, Mantle-Cell",HMDD,20,mapped,DOID:0050746,DOID:0050746 mantle cell lymphoma exact name match (MeSH D020522); no other node competes.,Moinul Islam,2026-11-12
+MASA syndrome,HMDD,1,mapped,DOID:0060246,DOID primary name match.,Moinul Islam,2026-11-12
+Malaria,HMDD,15,mapped,DOID:12365,DOID primary name match.,Moinul Islam,2026-11-12
+Mandibulofacial Dysostosis,HMDD,4,mapped,DOID:2908,DOID:2908 Treacher Collins syndrome carries EXACT synonym 'mandibulofacial dysostosis' (MeSH D008342); other candidates are distinct syndromes named '... with mandibulofacial dysostosis'.,Moinul Islam,2026-11-12
+"Meningitis, Cryptococcal",HMDD,2,mapped,DOID:0080159,DOID primary name match.,Moinul Islam,2026-11-12
+Metabolic-Associated Fatty Liver Disease,HMDD,1,mapped,DOID:0080208,DOID:0080208 metabolic dysfunction-associated steatotic liver disease lists 'metabolic-associated fatty liver disease'/'MAFLD' EXACT (MeSH D065626).,Moinul Islam,2026-11-12
+Mucocutaneous Lymph Node Syndrome,HMDD,54,mapped,DOID:13378,DOID:13378 Kawasaki disease carries EXACT synonym 'mucocutaneous lymph node syndrome' (MeSH D009080).,Moinul Islam,2026-11-12
+"Muscular Dystrophy, Duchenne",HMDD,64,mapped,DOID:11723,DOID primary name match.,Moinul Islam,2026-11-12
+Mycoses,HMDD,6,mapped,DOID:1564,"DOID:1564 fungal infectious disease is the node for MeSH D009181 (Mycoses); 'mycosis' is EXACT and 'mycoses' RELATED synonym, so scope is loose but the concept is the general fungal infection class.",Moinul Islam,2026-11-12
+"Neuroma, Acoustic",HMDD,4,mapped,DOID:12689,DOID primary name match.,Moinul Islam,2026-11-12
+Oligodendroglioma,LncRNADisease,1,mapped,DOID:3181,DOID primary name match.,Moinul Islam,2026-11-12
+Osteochondromatosis,HMDD,1,ambiguous,,"Competing DOIDs: DOID:4624 Ollier disease lists 'osteochondromatosis' as EXACT synonym but is enchondromatosis (MIM 166000, MeSH D004687); DOID:206 hereditary multiple exostoses lists 'Osteochondromatosis syndrome'/'multiple ostechondromas'. No bare osteochondromatosis node exists. [cross-ref: cancer_55 labels both candidate DOIDs not_cancer/neoplasm; mapping itself remains ambiguous.]",Moinul Islam,2026-11-12
+Osteonecrosis,HMDD,13,mapped,DOID:10159,DOID primary name match.,Moinul Islam,2026-11-12
+Ovarian endometriosis,CircR2Disease,21,mapped,DOID:11432,DOID:11432 endometriosis of ovary has EXACT synonym 'ovarian endometriosis' (ICD10 N80.1).,Moinul Islam,2026-11-12
+"Parkinson Disease, Secondary",HMDD,1,mapped,DOID:13548,DOID primary name match.,Moinul Islam,2026-11-12
+Peripartum Cardiomyopathy,HMDD,2,mapped,DOID:9997,DOID primary name match.,Moinul Islam,2026-11-12
+Peritoneal Neoplasms,HMDD,11,mapped,DOID:1725,"DOID:1725 peritoneum cancer is the only peritoneal neoplasm node (synonym 'peritoneal neoplasm', RELATED scope; MeSH D010534 has no DOID xref); benign DOID:0060117 exists but is not the MeSH term, so malignant-only asymmetry applies.",Moinul Islam,2026-11-12
+Pneumonia,HMDD,103,mapped,DOID:552,DOID primary name match.,Moinul Islam,2026-11-12
+Polycystic lipomembranous osteodysplasia with sclerosing leukoencephalopathy,HMDD,3,mapped,DOID:0090112,DOID:0090112 Nasu-Hakola disease carries the full string as EXACT synonym (PLO-SL; MIM 221770).,Moinul Islam,2026-11-12
+Polymyalgia Rheumatica,HMDD,1,mapped,DOID:853,DOID primary name match.,Moinul Islam,2026-11-12
+Prediabetic State,HMDD,24,mapped,DOID:11716,DOID:11716 prediabetes syndrome carries EXACT synonym 'prediabetic state' (MeSH D011236).,Moinul Islam,2026-11-12
+Pulmonary Eosinophilia,HMDD,5,mapped,DOID:9498,DOID primary name match.,Moinul Islam,2026-11-12
+Pulmonary Veno-Occlusive Disease,HMDD,2,mapped,DOID:5453,DOID primary name match.,Moinul Islam,2026-11-12
+Pyoderma Gangrenosum,HMDD,1,mapped,DOID:8553,DOID primary name match.,Moinul Islam,2026-11-12
+Rectal Neoplasms,HMDD,45,mapped,DOID:1993,"DOID:1993 rectum cancer is the only rectal neoplasm node (synonym 'rectal cancer'; MeSH D011442 has no xref and a 'rectal neoplasm' synonym is absent); benign DOID:1984 exists, so malignant-only asymmetry applies.",Moinul Islam,2026-11-12
+Rheumatic heart disease,CircR2Disease,6,mapped,DOID:0050827,DOID primary name match.,Moinul Islam,2026-11-12
+"Sarcoma, Myeloid",LncRNADisease,1,mapped,DOID:8683,DOID primary name match.,Moinul Islam,2026-11-12
+Seminoma,HMDD,9,mapped,DOID:4440,DOID primary name match.,Moinul Islam,2026-11-12
+Spermatic Cord Torsion,HMDD,1,mapped,DOID:11996,DOID primary name match.,Moinul Islam,2026-11-12
+"Spondylitis, Ankylosing",LncRNADisease,8,mapped,DOID:7147,DOID primary name match.,Moinul Islam,2026-11-12
+Stomatitis,HMDD,1,mapped,DOID:9637,DOID primary name match.,Moinul Islam,2026-11-12
+Striatonigral Degeneration,HMDD,1,mapped,DOID:4751,DOID primary name match.,Moinul Islam,2026-11-12
+"Sucrase-isomaltase deficiency, congenital",HMDD,1,mapped,DOID:0111633,DOID primary name match.,Moinul Islam,2026-11-12
+Testicular Neoplasms,HMDD,11,mapped,DOID:2998,"DOID:2998 testicular cancer is the only testicular neoplasm node, with EXACT synonyms 'neoplasm of testis'/'testis neoplasm' and MeSH D013736; no benign testicular node, so asymmetry applies.",Moinul Islam,2026-11-12
+Tobacco Use Disorder,HMDD,1,mapped,DOID:0050742,DOID:0050742 nicotine dependence carries EXACT synonym 'tobacco use disorder' (MeSH D014029).,Moinul Islam,2026-11-12
+Uremia,HMDD,8,mapped,DOID:4676,DOID primary name match.,Moinul Islam,2026-11-12
+Uveal melanoma,HMDD,71,mapped,DOID:6039,DOID primary name match.,Moinul Islam,2026-11-12
+"Vasculitis, Central Nervous System",HMDD,1,mapped,DOID:525,DOID primary name match.,Moinul Islam,2026-11-12
+Wiskott-Aldrich Syndrome,HMDD,1,mapped,DOID:9169,DOID primary name match.,Moinul Islam,2026-11-12
+Wolfram Syndrome,HMDD,5,mapped,DOID:10632,DOID primary name match.,Moinul Islam,2026-11-12
+allergic asthma,LncRNADisease,2,mapped,DOID:9415,DOID primary name match.,Moinul Islam,2026-11-12
+colon carcinoma,HMDD,2,mapped,DOID:1520,DOID primary name match.,Moinul Islam,2026-11-12
+common variable immunodeficiency 2,HMDD,1,mapped,DOID:0081145,DOID primary name match.,Moinul Islam,2026-11-12
+cone-rod dystrophy 6,HMDD,5,mapped,DOID:0111011,DOID primary name match.,Moinul Islam,2026-11-12
+endometrial adenocarcinoma,LncRNADisease,3,mapped,DOID:2870,DOID primary name match.,Moinul Islam,2026-11-12
+esophagus squamous cell carcinoma,LncRNADisease,1,mapped,DOID:3748,DOID primary name match.,Moinul Islam,2026-11-12
+hyper IgE recurrent infection syndrome 2,HMDD,3,mapped,DOID:0080594,DOID primary name match.,Moinul Islam,2026-11-12
+hypomelanosis of Ito,HMDD,2,mapped,DOID:3156,DOID primary name match.,Moinul Islam,2026-11-12
+invasive ductal carcinoma,LncRNADisease,1,mapped,DOID:3008,DOID primary name match.,Moinul Islam,2026-11-12
+nonsyndromic congenital nail disorder 7,HMDD,1,mapped,DOID:0080085,DOID primary name match.,Moinul Islam,2026-11-12
+steroid-induced glaucoma,LncRNADisease,1,mapped,DOID:9946,DOID primary name match.,Moinul Islam,2026-11-12

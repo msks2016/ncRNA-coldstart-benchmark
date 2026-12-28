@@ -1,0 +1,85 @@
+raw_disease_name,n_records_total,human_decision,human_concept,human_doid,human_relation,human_notes,reviewer_id,reviewed_at
+Adiposis Dolorosa,1,mapped,,DOID:3928,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Age-related macular degeneration,1,mapped,,DOID:10871,synonym,"DOID:10871 age related macular degeneration carries EXACT synonym 'age-related macular degeneration' (MeSH D008268); DOID:10873 Kuhnt-Junius is the wet subtype, not a competing target.",Moinul Islam,2026-11-12
+Alstrom Syndrome,1,mapped,,DOID:0050473,exact,DOID primary name match.,Moinul Islam,2026-11-12
+"Anemia, Diamond-Blackfan",1,mapped,,DOID:1339,exact,DOID primary name match.,Moinul Islam,2026-11-12
+"Angioedemas, Hereditary",1,mapped,,DOID:14735,exact,DOID:14735 hereditary angioedema (MeSH D054179); source is the inverted plural form of the DOID name; hereditary angioedema 1-8 are subtypes,Moinul Islam,2026-11-12
+"Asthma, Chronic",1,mapped,,DOID:0080809,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Borna Disease,2,mapped,,DOID:5154,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Bronchopneumonia,3,mapped,,DOID:12375,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Bronchopulmonary dysplasia,2,mapped,,DOID:11650,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Brucellosis,3,mapped,,DOID:11077,exact,DOID primary name match.,Moinul Islam,2026-11-12
+C syndrome,1,mapped,,DOID:0111581,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Cakut,1,mapped,,DOID:0080205,synonym,DOID:0080205 has exact synonym CAKUT (case-only difference); def matches congenital kidney and urinary tract malformations,Moinul Islam,2026-11-12
+Calcification of Joints and Arteries,1,mapped,,DOID:0111582,synonym,DOID:0111582 has exact synonym 'calcification of joints and arteries' (CALJA),Moinul Islam,2026-11-12
+Cervical squamous cell carcinoma,1,mapped,,DOID:3744,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Chlamydia,1,mapped,,DOID:11263,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Cholecystolithiasis,1,mapped,,DOID:11151,exact,DOID primary name match.,Moinul Islam,2026-11-12
+"Cholestasis, Intrahepatic",2,mapped,,DOID:1852,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Complex Regional Pain Syndromes,5,mapped,,DOID:3223,synonym,DOID:3223 has exact synonym 'Complex regional pain syndromes' (plural of the DOID name),Moinul Islam,2026-11-12
+"Cystitis, Interstitial",3,mapped,,DOID:13949,exact,DOID primary name match.,Moinul Islam,2026-11-12
+De Lange Syndrome,5,mapped,,DOID:11725,synonym,"DOID:11725 has exact synonym 'De Lange syndrome'; generic syndrome node, not Cornelia de Lange syndrome types 1-6",Moinul Islam,2026-11-12
+Dermatitis Herpetiformis,4,mapped,,DOID:8505,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Ear Neoplasms,1,mapped,,DOID:5101,narrower,"DOID:5101 ear cancer carries MeSH D004428 'Ear Neoplasms'; no ear-specific benign node (only DOID:0080619 auditory system benign neoplasm), so the malignant node is used and the benign/malignant asymmetry noted",Moinul Islam,2026-11-12
+"Encephalomyelitis, Acute Disseminated",1,mapped,,DOID:639,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Endocrine System Diseases,4,mapped,,DOID:28,exact,DOID:28 endocrine system disease carries MeSH D004700 'Endocrine System Diseases'; direct category-equivalent node,Moinul Islam,2026-11-12
+Eunuchism,2,mapped,,DOID:5003,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Exostoses,1,mapped,,DOID:203,exact,DOID:203 exostosis carries MeSH D005096 'Exostoses' (plural of the DOID name); the candidate DOID:206 hereditary multiple exostoses is a distinct narrower syndrome,Moinul Islam,2026-11-12
+"Fibromatosis, Gingival",1,mapped,,DOID:0060466,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Gastric   Cancer,1,mapped,,DOID:10534,synonym,DOID:10534 has exact synonym 'gastric cancer'; whitespace-normalized match,Moinul Islam,2026-11-12
+Gastrointestinal stromal tumour,3,mapped,,DOID:9253,synonym,DOID:9253 has exact synonym 'gastrointestinal stromal tumour' (British spelling),Moinul Islam,2026-11-12
+Granulosa Cell Tumor,1,mapped,,DOID:2999,exact,DOID primary name match.,Moinul Islam,2026-11-12
+"Histiocytoma, Malignant Fibrous",1,mapped,,DOID:1907,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Hyperinsulinism,1,mapped,,DOID:2018,exact,DOID primary name match.,Moinul Islam,2026-11-12
+"Hypoadrenocorticism, Familial",3,mapped,,DOID:13774,synonym,"DOID:13774 has exact synonym 'HYPOADRENOCORTICISM, FAMILIAL' (MeSH D000224 entry term); def adrenal cortical hypofunction covers it",Moinul Islam,2026-11-12
+Hypospadias,2,mapped,,DOID:10892,exact,DOID primary name match.,Moinul Islam,2026-11-12
+"Jaundice, Obstructive",1,mapped,,DOID:13603,exact,DOID primary name match.,Moinul Islam,2026-11-12
+"Leishmaniasis, Visceral",1,mapped,,DOID:9146,exact,DOID primary name match.,Moinul Islam,2026-11-12
+"Leukemia, Megakaryoblastic, Acute",3,mapped,,DOID:8761,exact,"DOID:8761 acute megakaryocytic leukemia carries MeSH D007947 'Leukemia, Megakaryoblastic, Acute'; DOID:0080794 is the childhood-only subtype and was not used",Moinul Islam,2026-11-12
+Leukopenia,1,mapped,,DOID:615,exact,DOID primary name match.,Moinul Islam,2026-11-12
+"Lymphohistiocytosis, Hemophagocytic",4,mapped,,DOID:0050120,exact,DOID primary name match.,Moinul Islam,2026-11-12
+"Malaria, Vivax",1,mapped,,DOID:12978,synonym,DOID:12978 has exact synonym 'Vivax Malaria' (MeSH inverted form),Moinul Islam,2026-11-12
+Mucoepidermoid carcinoma,1,mapped,,DOID:4531,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Multiple Mitochondrial Dysfunctions Syndrome,1,mapped,,DOID:0070330,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Nephritis,3,mapped,,DOID:10952,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Nervous System Neoplasms,2,mapped,,DOID:3093,narrower,"DOID:3093 has exact synonym 'nervous system neoplasm' and MeSH D009380, but the node is malignant (nervous system cancer); benign counterpart DOID:0060115 does not carry this MeSH term, so map here with asymmetry noted",Moinul Islam,2026-11-12
+Neuroleptic Malignant Syndrome,5,mapped,,DOID:14464,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Neuronal Ceroid-Lipofuscinoses,1,mapped,,DOID:14503,exact,DOID:14503 neuronal ceroid lipofuscinosis carries MeSH D009472 'Neuronal Ceroid-Lipofuscinoses'; plural of the DOID name; types 1-10 are children,Moinul Islam,2026-11-12
+Orchitis,2,mapped,,DOID:2518,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Osteitis,4,mapped,,DOID:3342,synonym,DOID:3342 has exact synonym 'osteitis' (bone inflammation disease),Moinul Islam,2026-11-12
+PEHO syndrome,3,mapped,,DOID:0080539,exact,DOID primary name match.,Moinul Islam,2026-11-12
+"Pancreatitis, Acute Hemorrhagic",2,mapped,,DOID:0080999,exact,DOID primary name match.,Moinul Islam,2026-11-12
+"Pemphigoid, Bullous",1,mapped,,DOID:8506,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Pica,4,mapped,,DOID:12128,exact,DOID:12128 pica disease = MeSH D010842 'Pica'; name-level equivalent,Moinul Islam,2026-11-12
+Plasmablastic Lymphoma,2,mapped,,DOID:0080779,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Pleuropulmonary blastoma,1,mapped,,DOID:4769,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Pneumothorax,2,mapped,,DOID:1673,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Polymyalgia Rheumatica,1,mapped,,DOID:853,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Retinal Cone Dystrophy 3B,1,mapped,,DOID:0081022,synonym,DOID:0081022 has exact synonym 'retinal cone dystrophy 3B',Moinul Islam,2026-11-12
+"Sarcoma, Synovial",5,mapped,,DOID:5485,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Schistosomiasis japonica,1,mapped,,DOID:0050597,broader,"DOID:0050597 lists 'schistosomiasis japonica' as exact synonym and xrefs MeSH D012555, but its def covers S. mansoni, S. intercalatum and S. japonicum (also MESH:D012554), so DOID is broader than the species-specific source",Moinul Islam,2026-11-12
+"Sensory ataxic neuropathy, dysarthria, and ophthalmoparesis",1,mapped,,DOID:0111276,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Takayasu Arteritis,5,mapped,,DOID:2508,synonym,DOID:2508 has exact synonym 'Takayasu arteritis',Moinul Islam,2026-11-12
+"Teratoid Rhabdoid Tumor, Atypical",2,mapped,,DOID:2129,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Thymic aplasia,1,mapped,,DOID:2012,synonym,DOID:2012 has exact synonym 'thymic aplasia'; def = T cell deficiency from thymic dysfunction/underdevelopment; DiGeorge DOID:11198 and thymic dysplasia DOID:7350 are separate nodes,Moinul Islam,2026-11-12
+Tibial Neuropathy,1,mapped,,DOID:1187,exact,DOID primary name match.,Moinul Islam,2026-11-12
+"Tuberculosis, Gastrointestinal",1,mapped,,DOID:404,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Type 1 diabetes mellitus,2,mapped,,DOID:9744,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Urinary Bladder Diseases,2,mapped,,DOID:365,synonym,DOID:365 bladder disease has exact synonym 'Urinary Bladder Disease' and MeSH D001745 'Urinary Bladder Diseases' (plural of the synonym),Moinul Islam,2026-11-12
+Ventricular septal defect,5,mapped,,DOID:1657,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Vogt-Koyanagi-Harada disease,1,mapped,,DOID:12297,exact,DOID primary name match.,Moinul Islam,2026-11-12
+X-linked juvenile retinoschisis 1,4,mapped,,DOID:0060763,exact,DOID primary name match.,Moinul Islam,2026-11-12
+allergic asthma,2,mapped,,DOID:9415,exact,DOID primary name match.,Moinul Islam,2026-11-12
+autosomal recessive osteopetrosis 7,1,mapped,,DOID:0110946,exact,DOID primary name match.,Moinul Islam,2026-11-12
+chikungunya,2,mapped,,DOID:0050012,exact,DOID primary name match.,Moinul Islam,2026-11-12
+congenital nongoitrous hypothyroidism 4,1,mapped,,DOID:0070123,exact,DOID primary name match.,Moinul Islam,2026-11-12
+diabetic cataract,1,mapped,,DOID:13328,exact,DOID primary name match.,Moinul Islam,2026-11-12
+endometrial adenocarcinoma,3,mapped,,DOID:2870,exact,DOID primary name match.,Moinul Islam,2026-11-12
+fragile X-associated tremor/ataxia syndrome,1,mapped,,DOID:0050879,exact,DOID primary name match.,Moinul Islam,2026-11-12
+head and neck carcinoma,1,mapped,,DOID:1542,exact,DOID primary name match.,Moinul Islam,2026-11-12
+mitochondrial DNA depletion syndrome 4b,4,mapped,,DOID:0080123,exact,DOID primary name match.,Moinul Islam,2026-11-12
+salivary gland mucoepidermoid carcinoma,2,mapped,,DOID:0081293,exact,DOID primary name match.,Moinul Islam,2026-11-12
+steroid-induced glaucoma,1,mapped,,DOID:9946,exact,DOID primary name match.,Moinul Islam,2026-11-12
+transient infantile liver failure,1,mapped,,DOID:0080778,exact,DOID primary name match.,Moinul Islam,2026-11-12
+uric acid nephrolithiasis,1,mapped,,DOID:580,exact,DOID primary name match.,Moinul Islam,2026-11-12
+von Willebrand Diseases,4,mapped,,DOID:12531,synonym,DOID:12531 has exact synonym 'von Willebrand disease' and MeSH D014842 'von Willebrand Diseases'; types 1-3 are children,Moinul Islam,2026-11-12

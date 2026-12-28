@@ -1,0 +1,840 @@
+"raw_disease_name","n_records_total","human_decision","human_concept","human_doid","human_relation","human_notes","reviewer_id","reviewed_at"
+"ABCD syndrome",2,"mapped",,"DOID:0050600","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Aagenaes syndrome",4,"mapped",,"DOID:6691","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Acne",5,"mapped",,"DOID:6543","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Acne Vulgaris",2,"mapped",,"DOID:6543","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Acrodermatitis enteropathica",3,"mapped",,"DOID:0050605","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Acth-Independent Macronodular Adrenal Hyperplasia",3,"mapped",,"DOID:0111622","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Acute Lymphoblastic Leukemia, B-Cell",2,"mapped",,"DOID:0080638","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Acute Lymphocytic Leukemia, B-Cell",1,"mapped",,"DOID:0080638","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Acute kidney injury",5,"mapped",,"DOID:3021","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Acute lymphoblastic leukemia",2,"mapped",,"DOID:9952","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Acute myocardial infarction",2,"mapped",,"DOID:9408","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Acute promyelocytic leukemia",1,"mapped",,"DOID:0060318","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Addison Disease",2,"mapped",,"DOID:13774","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Adenine phosphoribosyltransferase deficiency",1,"mapped",,"DOID:0060350","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Adenocarcinoma",5,"mapped",,"DOID:299","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Adiposis Dolorosa",1,"mapped",,"DOID:3928","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Adrenocortical carcinoma",1,"mapped",,"DOID:3948","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Adrenocorticotropic hormone deficiency",3,"mapped",,"DOID:0080150","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Adrenoleukodystrophy",2,"mapped",,"DOID:10588","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Agammaglobulinemia",3,"mapped",,"DOID:2583","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Age-related macular degeneration",1,"mapped",,"DOID:10871","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Alcoholic Neuropathy",5,"mapped",,"DOID:14183","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Alstrom Syndrome",1,"mapped",,"DOID:0050473","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Amebiasis",2,"mapped",,"DOID:9181","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Amelogenesis Imperfecta",4,"mapped",,"DOID:2187","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Amnesia",2,"mapped",,"DOID:10914","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Amyloidosis",2,"mapped",,"DOID:9120","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Amyloidosis, Hereditary, Transthyretin-Related",1,"mapped",,"DOID:0050638","synonym","conf=2","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Amyotrophic Lateral Sclerosis 7",1,"mapped",,"DOID:0060199","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Anal squamous cell carcinoma",1,"mapped",,"DOID:5525","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Anemia",4,"mapped",,"DOID:2355","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Anemia, Diamond-Blackfan",1,"mapped",,"DOID:1339","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Anemia, Hemolytic",2,"mapped",,"DOID:583","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Anemia, Hypochromic",1,"mapped",,"DOID:11759","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Anemia, Iron-Deficiency",3,"mapped",,"DOID:11758","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Anemia, Neonatal",1,"mapped",,"DOID:11244","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Anemia, sideroblastic spinocerebellar ataxia",4,"mapped",,"DOID:0050554","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Aneurysm",2,"unmapped",,,,"conf=2; nd: aneurysm has no active DOID general class; DOID:9001665 is an RGD secondary term (MESH:D000783); MeSH D000783 (C14.907.055, ""Pathological outpouching or sac-like dilatation in the wall of any blood vessel..."") is the active descriptor, with annotation ""general; prefer specifics""; DOID models only site-specific subtypes (heart DOID:9768, aortic DOID:3627, coronary DOID:3362, intracranial DOID:10941, retinal microaneurysm DOID:11295)","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Angina Pectoris, Variant",3,"mapped",,"DOID:0111151","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Angioedemas, Hereditary",1,"mapped",,"DOID:14735","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Angiosarcoma",1,"mapped",,"DOID:0001816","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Aniridia",1,"mapped",,"DOID:12271","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Anorexia Nervosa",3,"mapped",,"DOID:8689","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Antiphospholipid Syndrome",2,"mapped",,"DOID:2988","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Antisynthetase syndrome",1,"mapped",,"DOID:0080744","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Aortic Aneurysm",5,"mapped",,"DOID:3627","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Aphasia, Primary Progressive",2,"mapped",,"DOID:0081388","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Arbovirus Infections",1,"unmapped",,,,"conf=2; nd: arbovirus infections has no active DOID; DOID:9007579 is an RGD secondary term (MESH:D001102) ; active concepts are MeSH D001102 (C01.920.313, C01.925.081, ""Infections caused by arthropod-borne viruses, general or unspecified"") and MONDO:0020731 (arbovirus infection, exact synonym Arbovirus Infections) ; table candidate DOID:11360 is phlebotomus fever (a specific arboviral disease), remaining candidates are unrelated stem matches","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Arterial Occlusive Diseases",2,"mapped",,"DOID:341","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Arteriosclerosis Obliterans",2,"mapped",,"DOID:5160","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Aspergillosis, Allergic Bronchopulmonary",1,"mapped",,"DOID:13166","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Asthma, Chronic",1,"mapped",,"DOID:0080809","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Ataxia Telangiectasia",5,"mapped",,"DOID:12704","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Autism spectrum disorder",1,"mapped",,"DOID:0060041","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Autoimmune Diseases of the Nervous System",2,"mapped",,"DOID:438","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Autoimmune Lymphoproliferative Syndrome",4,"mapped",,"DOID:6688","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Autoimmune Pancreatitis",1,"mapped",,"DOID:0040091","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Axenfeld-Rieger syndrome",1,"mapped",,"DOID:14686","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"B-cell acute lymphoblastic leukemia",1,"mapped",,"DOID:0080638","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Bardet-Biedl Syndrome 11",1,"mapped",,"DOID:0110133","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Basal cell carcinoma",4,"mapped",,"DOID:2513","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Bedsore",1,"mapped",,"DOID:8717","synonym","conf=2","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Bile Duct Neoplasms",1,"unmapped",,,,"conf=2; nd: bile duct neoplasms has no active DOID; DOID:9002936 is an RGD secondary term (MESH:D001650) ; active concepts are MeSH D001650 (C04.588.274.120.250, C06.130.120.120, etc.) and MONDO:0021662 (bile duct neoplasm, NCIT:C2898, UMLS:C0005396) ; table candidates are malignant-only subtypes (DOID:4606 bile duct cancer, DOID:4897 bile duct carcinoma), site-specific entities, or broader categories, not the general neoplasm umbrella","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Biotinidase Deficiency",1,"mapped",,"DOID:856","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Bladder urothelial carcinoma",4,"mapped",,"DOID:4006","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Blind Loop Syndrome",2,,,,,,,
+"Blood Coagulation Disorders",2,,,,,,,
+"Blood Group Incompatibility",1,,,,,,,
+"Bone Marrow Diseases",1,,,,,,,
+"Borderline Personality Disorder",2,"mapped",,"DOID:10930","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Borna Disease",2,,,,,,,
+"Bowen-Conradi syndrome",3,,,,,,,
+"Brain Edema",2,,,,,,,
+"Brain Infarction",1,,,,,,,
+"Brain Stem Neoplasms",1,"mapped",,"DOID:4203","broader","conf=2","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Branchio-Oto-Renal Syndrome",2,,,,,,,
+"Breast Carcinoma",1,,,,,,,
+"Breast Diseases",3,,,,,,,
+"Bronchial Diseases",3,,,,,,,
+"Bronchial Hyperreactivity",1,,,,,,,
+"Bronchiolitis Obliterans",5,,,,,,,
+"Bronchopneumonia",3,,,,,,,
+"Bronchopulmonary dysplasia",2,,,,,,,
+"Brucellosis",3,"mapped",,"DOID:11077","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Brucellosis, Bovine",1,,,,,,,
+"Brugada Syndrome",4,,,,,,,
+"Bursitis",2,,,,,,,
+"Buschke-Ollendorff syndrome",2,"mapped",,"DOID:0111536","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"C syndrome",1,,,,,,,
+"CHARGE Syndrome",1,,,,,,,
+"CREST Syndrome",4,,,,,,,
+"Cakut",1,,,,,,,
+"Calcification of Joints and Arteries",1,,,,,,,
+"Calcinosis",2,,,,,,,
+"Canavan Disease",1,,,,,,,
+"Cancer",2,,,,,,,
+"Carcinoma, Basosquamous",1,"mapped",,"DOID:5063","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Carcinoma, Ductal",1,,,,,,,
+"Carcinoma, Embryonal",3,,,,,,,
+"Carcinoma, Mucoepidermoid",2,"mapped",,"DOID:4531","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Carcinosarcoma",5,,,,,,,
+"Cardiomyopathy, Alcoholic",2,,,,,,,
+"Cardiomyopathy, Hypertrophic, Familial",2,"mapped",,"DOID:0080326","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Cataract, Diabetic",1,,,,,,,
+"Cerebellar Diseases",1,"mapped",,"DOID:2786","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Cerebral ischemia",1,"mapped",,"DOID:2316","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Cerebrooculofacioskeletal Syndrome 2",1,,,,,,,
+"Cervical adenocarcinoma",1,,,,,,,
+"Cervical squamous cell carcinoma",1,,,,,,,
+"Chagas Disease",3,,,,,,,
+"Chanarin-Dorfman Syndrome",2,,,,,,,
+"Charcot-Marie-Tooth Disease",1,,,,,,,
+"Charcot-Marie-Tooth disease type 1B",3,,,,,,,
+"Charcot-Marie-Tooth disease type 3",2,,,,,,,
+"Chediak-Higashi Syndrome",1,"mapped",,"DOID:2935","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Chemical and Drug Induced Liver Injury, Chronic",3,,,,,,,
+"Chilblain lupus",4,,,,,,,
+"Child Development Disorders, Pervasive",4,,,,,,,
+"Chlamydia",1,,,,,,,
+"Cholecystitis",2,,,,,,,
+"Cholecystolithiasis",1,,,,,,,
+"Choledocholithiasis",5,,,,,,,
+"Cholelithiasis",2,,,,,,,
+"Cholera",2,"mapped",,"DOID:1498","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Cholestasis, Intrahepatic",2,,,,,,,
+"Chondrocalcinosis",4,,,,,,,
+"Chondrosarcoma, Extraskeletal Myxoid",1,,,,,,,
+"Chorea",2,,,,,,,
+"Choroid Diseases",1,"mapped",,"DOID:1417","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Chromosome 5q Deletion Syndrome",1,,,,,,,
+"Chronic  Kidney Disease",3,"mapped",,"DOID:784","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Chronic Kidney   Disease",1,,,,,,,
+"Chronic Urticaria",2,,,,,,,
+"Chronic obstructive pulmonary disease",4,,,,,,,
+"Chronic recurrent multifocal osteomyelitis",3,,,,,,,
+"Ciliary Motility Disorders",5,,,,,,,
+"Citrullinemia",1,"mapped",,"DOID:9273","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Cleft Lip",4,"mapped",,"DOID:9296","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Cleft Lip",1,,,,,,,
+"Cleidocranial Dysplasia",2,"mapped",,"DOID:13994","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Clubfoot",1,,,,,,,
+"Cochlear Diseases",1,,,,,,,
+"Collagen Diseases",2,,,,,,,
+"Colon   Adenocarcinoma",4,"mapped",,"DOID:234","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Colonic Diseases",2,,,,,,,
+"Combined Saposin Deficiency",1,,,,,,,
+"Complement Component 7 Deficiency",1,,,,,,,
+"Complex Regional Pain Syndromes",5,,,,,,,
+"Condylomata Acuminata",1,"mapped",,"DOID:11168","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Congenital Hypothyroidism",3,,,,,,,
+"Congenital amegakaryocytic thrombocytopenia",1,,,,,,,
+"Congenital contractural arachnodactyly",1,,,,,,,
+"Congenital heart disease",4,,,,,,,
+"Conjunctival Diseases",1,"mapped",,"DOID:4251","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Conjunctival melanoma",1,,,,,,,
+"Conjunctivitis, Allergic",3,,,,,,,
+"Corneal Diseases",4,,,,,,,
+"Corneal Dystrophy, Juvenile Epithelial of Meesmann",1,"mapped",,"DOID:0060451","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Corneal Ulcer",1,,,,,,,
+"Coronary Aneurysm",1,"mapped",,"DOID:3362","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Coronary Artery  Disease",4,,,,,,,
+"Coronary Restenosis",3,,,,,,,
+"Coronavirus Infections",3,"mapped",,"DOID:0080599","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Costello Syndrome",2,,,,,,,
+"Craniosynostoses",1,"mapped",,"DOID:2340","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Crisponi syndrome",1,,,,,,,
+"Crohn disease",4,,,,,,,
+"Crouzon syndrome-acanthosis nigricans syndrome",3,,,,,,,
+"Cryopyrin-Associated Periodic Syndromes",3,,,,,,,
+"Cryptococcosis",1,,,,,,,
+"Cryptorchidism",1,,,,,,,
+"Cystitis",3,"mapped",,"DOID:1679","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Cystitis, Interstitial",3,"mapped",,"DOID:13949","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Cytomegalovirus Infections",5,"mapped",,"DOID:0080827","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"D-bifunctional protein deficiency",1,,,,,,,
+"Dacryocystitis",1,,,,,,,
+"De Lange Syndrome",5,,,,,,,
+"Deficiency Diseases",5,"mapped",,"DOID:5113","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Demyelinating disease",4,,,,,,,
+"Dengue fever",2,,,,,,,
+"Dental Caries",2,,,,,,,
+"Dental Pulp Diseases",1,,,,,,,
+"Dentin Dysplasia",1,,,,,,,
+"Depressive Disorder",4,"mapped",,"DOID:1596","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Dermatitis",5,,,,,,,
+"Dermatitis Herpetiformis",4,,,,,,,
+"Dermatitis, Allergic Contact",2,,,,,,,
+"Developmental Dysplasia of the Hip",1,,,,,,,
+"DiGeorge Syndrome",2,,,,,,,
+"Diabetes mellitus",2,,,,,,,
+"Diabetic  Retinopathy",1,,,,,,,
+"Diabetic cataract",2,,,,,,,
+"Diastrophic dysplasia",1,,,,,,,
+"Diffuse Intrinsic Pontine Glioma",1,,,,,,,
+"Diffuse large B-cell lymphoma",2,"mapped",,"DOID:0050745","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Digestive System Tumors",1,,,,,,,
+"Dihydropyrimidine Dehydrogenase Deficiency",3,,,,,,,
+"Dilated Cardiomyopathy",1,"mapped",,"DOID:12930","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Dilated cardiomyopathy",1,,,,,,,
+"Disorders of Excessive Somnolence",1,,,,,,,
+"Disseminated Intravascular Coagulation",2,,,,,,,
+"Distal myopathy, Nonaka type",5,,,,,,,
+"Double Outlet Right Ventricle",2,"mapped",,"DOID:6406","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Down's syndrome",3,,,,,,,
+"Duchenne muscular dystrophy",3,,,,,,,
+"Duodenal Ulcer",3,,,,,,,
+"Dysentery",4,,,,,,,
+"Dysentery, Bacillary",2,,,,,,,
+"Ear Neoplasms",1,"mapped",,"DOID:5101","broader","conf=2","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Ebola virus disease",1,"mapped",,"DOID:4325","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Echinococcosis, Hepatic",1,"mapped",,"DOID:1496","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Eclampsia",4,,,,,,,
+"Ehlers-Danlos Syndrome",1,,,,,,,
+"Elephantiasis",1,,,,,,,
+"Encephalitis, Tick-Borne",1,,,,,,,
+"Encephalitis, Viral",1,,,,,,,
+"Encephalomyelitis, Acute Disseminated",1,"mapped",,"DOID:639","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Encephalomyelitis, Eastern Equine",2,,,,,,,
+"Encephalomyelitis, Western Equine",1,,,,,,,
+"Encephalopathy, Bovine Spongiform",2,,,,,,,
+"Endocrine Gland Neoplasms",2,,,,,,,
+"Endocrine System Diseases",4,,,,,,,
+"Endodermal Sinus Tumor",1,,,,,,,
+"Endophthalmitis",2,"mapped",,"DOID:4692","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Enterocolitis, Pseudomembranous",1,,,,,,,
+"Environmental Illness",2,"mapped",,"DOID:4661","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Epidural Abscess",1,,,,,,,
+"Epilepsies, Partial",4,,,,,,,
+"Epilepsy, Generalized",1,,,,,,,
+"Epilepsy, Rolandic",1,,,,,,,
+"Erdheim-Chester Disease",5,,,,,,,
+"Erythema Multiforme",1,,,,,,,
+"Erythroblastosis, Fetal",4,,,,,,,
+"Esophageal Achalasia",2,,,,,,,
+"Esophageal Atresia",2,,,,,,,
+"Esophageal Diseases",1,,,,,,,
+"Esophageal carcinoma",5,,,,,,,
+"Ethylmalonic encephalopathy",3,,,,,,,
+"Eunuchism",2,,,,,,,
+"Ewing sarcoma",1,,,,,,,
+"Exanthema",3,"mapped",,"DOID:0050486","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Exostoses",1,,,,,,,
+"Exudative Vitreoretinopathy 4",2,,,,,,,
+"Familial Hypophosphatemic Rickets",1,,,,,,,
+"Familial encephalopathy with neuroserpin inclusion bodies",3,"mapped",,"DOID:0050831","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Fanconi Syndrome",2,,,,,,,
+"Fibrolamellar hepatocellular carcinoma",1,"mapped",,"DOID:5015","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Fibromatosis, Gingival",1,,,,,,,
+"Fibromyalgia",5,"mapped",,"DOID:631","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Fibrosarcoma",3,,,,,,,
+"Fibrous Dysplasia of Bone",1,,,,,,,
+"Finnish lethal neonatal metabolic syndrome",1,,,,,,,
+"Fissure in Ano",1,,,,,,,
+"Follicle-stimulating hormone deficiency, isolated",1,,,,,,,
+"Food Hypersensitivity",1,,,,,,,
+"Freeman-Sheldon syndrome",2,,,,,,,
+"Frontonasal dysplasia",1,,,,,,,
+"Frontotemporal Lobar Degeneration",2,,,,,,,
+"Fusariosis",3,"mapped",,"DOID:0050289","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"GATA2 Deficiency",1,,,,,,,
+"Gallbladder Diseases",1,,,,,,,
+"Gallbladder cancer",3,,,,,,,
+"Gallbladder carcinoma",1,"mapped",,"DOID:4948","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Gastric   Cancer",1,"mapped",,"DOID:10534","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Gastric Antral Vascular Ectasia",1,,,,,,,
+"Gastric Cancer, Early",3,,,,,,,
+"Gastric adenocarcinoma",1,,,,,,,
+"Gastrinoma",2,"mapped",,"DOID:5577","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Gastritis, Hypertrophic",1,,,,,,,
+"Gastrointestinal stromal tumour",3,,,,,,,
+"Gaucher Disease",4,"mapped",,"DOID:1926","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Genital Diseases, Male",4,,,,,,,
+"Genital Neoplasms, Female",5,,,,,,,
+"Gerodermia osteodysplastica",4,"mapped",,"DOID:0111266","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Gerstmann-Straussler-Scheinker Disease",1,,,,,,,
+"Gestational Trophoblastic Disease",4,,,,,,,
+"Giant Cell Arteritis",5,"mapped",,"DOID:13375","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Giardiasis",1,,,,,,,
+"Gingival Overgrowth",3,,,,,,,
+"Gingivitis",1,,,,,,,
+"Gliosarcoma",1,"mapped",,"DOID:3071","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Glomerulonephritis",1,,,,,,,
+"Glomerulonephritis, Membranoproliferative",2,,,,,,,
+"Glomus Tumor",1,,,,,,,
+"Glossitis, Benign Migratory",1,,,,,,,
+"Glucose Intolerance",2,,,,,,,
+"Glucose Metabolism Disorders",2,,,,,,,
+"Glucose-Galactose Malabsorption",1,"mapped",,"DOID:0070563","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Glycogen Storage Disease Type VI",4,"mapped",,"DOID:2754","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Glycogen Storage Disease, Type IXD",1,,,,,,,
+"Goiter",1,,,,,,,
+"Granulomatous Disease, Chronic",2,,,,,,,
+"Granulosa Cell Tumor",1,,,,,,,
+"Guillain-Barre Syndrome",3,,,,,,,
+"Hair Diseases",2,,,,,,,
+"Hashimoto   Thyroiditis",1,"mapped",,"DOID:7188","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Hashimoto's thyroiditis",4,,,,,,,
+"Hay-Wells syndrome",1,,,,,,,
+"Head and neck squamous cell carcinoma",2,"mapped",,"DOID:5520","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Hearing Loss, Sensorineural",4,"mapped",,"DOID:10003","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Heart Failure, Diastolic",3,,,,,,,
+"Heart Failure, Systolic",5,,,,,,,
+"Heart Septal Defects, Atrial",2,,,,,,,
+"Heart disease",1,,,,,,,
+"Hemangioma, Infantile",5,,,,,,,
+"Hemangiosarcoma",1,"mapped",,"DOID:0001816","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Hemoglobin SC Disease",2,,,,,,,
+"Hemoglobinopathies",1,,,,,,,
+"Hemorrhagic Disorders",1,,,,,,,
+"Hemorrhagic Fever With Renal Syndrome",1,,,,,,,
+"Hemorrhagic Fever with Renal Syndrome",1,,,,,,,
+"Hemorrhoids",2,"mapped",,"DOID:9746","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Hepatic Veno-Occlusive Disease",2,,,,,,,
+"Hepatitis A",4,,,,,,,
+"Hepatitis, Chronic",4,"unmapped",,,,"conf=2; nd: hepatitis, chronic has no active DOID disease class; DOID:9008510 is an RGD secondary term (MeSH:D006521); DOID:2237 is the broader general hepatitis class covering acute and chronic forms, not the chronic-specific concept; MeSH D006521 (C06.552.380.350, C23.550.291.500.477) is the active descriptor with Hepatitis B/C Chronic as narrower terms; table candidates are the broader parent class or specific etiologic subtypes","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Hepatoma",1,,,,,,,
+"Hepatopulmonary Syndrome",2,"mapped",,"DOID:900","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Hepatorenal Syndrome",2,,,,,,,
+"Her2-Positive Breast Cancer",1,,,,,,,
+"Her2-receptor positive breast cancer",4,,,,,,,
+"Hernia",1,"unmapped",,,,"conf=2; nd: hernia has no active DOID general class; DOID models only specific subtypes (hiatus DOID:12642, inguinal DOID:0060320, umbilical DOID:0060321); active general concepts are MeSH D006547 (C23.300.707) and NCIt C34685 (Anatomical Abnormality/Disease or Syndrome)","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Heroin Dependence",1,,,,,,,
+"High Pressure Neurological Syndrome",1,,,,,,,
+"Hirschsprung disease",2,"mapped",,"DOID:10487","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Histiocytoma, Malignant Fibrous",1,,,,,,,
+"Histiocytosis",1,,,,,,,
+"Holoprosencephaly 7",3,,,,,,,
+"Holt-Oram syndrome",2,,,,,,,
+"Hydatidiform Mole",2,"ambiguous",,,,"conf=2; several DOIDs plausible; string does not decide","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Hydrocephalus",1,,,,,,,
+"Hyperaldosteronism",1,,,,,,,
+"Hyperandrogenism",1,,,,,,,
+"Hyperglycinemia, Nonketotic",1,"mapped",,"DOID:9268","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Hyperinsulinism",1,"mapped",,"DOID:2018","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Hyperlipoproteinemia Type III",2,,,,,,,
+"Hyperostosis",2,,,,,,,
+"Hyperostosis, Diffuse Idiopathic Skeletal",1,,,,,,,
+"Hyperoxaluria",1,,,,,,,
+"Hyperoxaluria, Primary",1,,,,,,,
+"Hyperphosphatemia",3,"mapped",,"DOID:0050459","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Hypertension, Portal",3,,,,,,,
+"Hypertensive Retinopathy",1,,,,,,,
+"Hyperthyroidism",1,,,,,,,
+"Hypertrophic cardiomyopathy",3,,,,,,,
+"Hyperuricemia",4,,,,,,,
+"Hypoadrenocorticism, Familial",3,,,,,,,
+"Hypoglycemia",2,"mapped",,"DOID:9993","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Hypoglycemia, leucine-induced",1,"mapped",,"DOID:0112262","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Hypoplastic Left Heart Syndrome",5,,,,,,,
+"Hypospadias",2,,,,,,,
+"Hypothyroidism",2,"mapped",,"DOID:1459","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"IMAGe syndrome",1,,,,,,,
+"Ichthyosis Vulgaris",2,,,,,,,
+"Idiopathic pulmonary arterial hypertension",1,,,,,,,
+"IgA Vasculitis",3,,,,,,,
+"Ileal Neoplasms",1,,,,,,,
+"Immunologic Deficiency Syndromes",1,"mapped",,"DOID:612","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Infarction, Middle Cerebral Artery",4,,,,,,,
+"Inferior Wall Myocardial Infarction",1,"mapped",,"DOID:5850","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Inflammatory Bowel Disease 11",3,,,,,,,
+"Inflammatory Breast Neoplasms",4,,,,,,,
+"Inflammatory bowel disease",1,,,,,,,
+"Influenza in Birds",1,,,,,,,
+"Insulin resistance",1,,,,,,,
+"Intermittent Claudication",2,"mapped",,"DOID:3669","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Intestinal Atresia",5,"mapped",,"DOID:10486","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Intestinal Neoplasms",5,,,,,,,
+"Intracranial  Aneurysm",1,"mapped",,"DOID:10941","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Intracranial Arterial Diseases",1,,,,,,,
+"Intracranial Arteriosclerosis",2,,,,,,,
+"Intracranial Thrombosis",1,,,,,,,
+"Intrahepatic cholangiocarcinoma",1,"mapped",,"DOID:4928","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Intrauterine adhesions",1,,,,,,,
+"Iridocorneal Endothelial Syndrome",1,,,,,,,
+"Ischemic Attack, Transient",4,,,,,,,
+"Ischemic stroke",5,,,,,,,
+"Jaundice, Obstructive",1,,,,,,,
+"Jequier Kozlowski skeletal dysplasia",1,,,,,,,
+"Kahrizi Syndrome",2,,,,,,,
+"Kartagener Syndrome",3,,,,,,,
+"Kawasaki disease",2,"mapped",,"DOID:13378","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Keratitis",2,,,,,,,
+"Keratoconjunctivitis Sicca",1,,,,,,,
+"Keratosis Follicularis Spinulosa Decalvans, X-Linked",1,,,,,,,
+"Kidney Cortex Necrosis",2,"mapped",,"DOID:2973","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Kidney Diseases, Cystic",1,,,,,,,
+"Kidney Tubular Necrosis, Acute",1,,,,,,,
+"Kidney cancer",1,,,,,,,
+"Klinefelter Syndrome",1,"mapped",,"DOID:1921","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Labyrinth Diseases",3,,,,,,,
+"Langer-Giedion Syndrome",3,,,,,,,
+"Laron Syndrome",1,,,,,,,
+"Larva Migrans, Visceral",2,,,,,,,
+"Learning Disabilities",3,"mapped",,"DOID:8927","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Legg-Calve-Perthes Disease",4,"mapped",,"DOID:14415","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Leiomyosarcoma",4,,,,,,,
+"Leishmaniasis, Visceral",1,,,,,,,
+"Leprosy",5,,,,,,,
+"Lesch-Nyhan Syndrome",4,,,,,,,
+"Leukemia, Large Granular Lymphocytic",2,,,,,,,
+"Leukemia, Lymphoid",1,"mapped",,"DOID:1037","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Leukemia, Megakaryoblastic, Acute",3,,,,,,,
+"Leukemia, Monocytic, Acute",4,,,,,,,
+"Leukemia, Myeloid, Chronic, Atypical, BCR-ABL Negative",2,"mapped",,"DOID:0060597","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Leukemia, Myelomonocytic, Acute",2,,,,,,,
+"Leukodystrophy, Globoid Cell",1,,,,,,,
+"Leukoencephalopathy, Progressive Multifocal",1,,,,,,,
+"Leukokeratosis, Hereditary Mucosal",1,,,,,,,
+"Leukopenia",1,,,,,,,
+"Li-Fraumeni syndrome 1",1,,,,,,,
+"Light Fixation Seizure Syndrome",1,,,,,,,
+"Lip Neoplasms",5,,,,,,,
+"Lipodystrophy",4,,,,,,,
+"Liposarcoma",3,,,,,,,
+"Liposarcoma, Myxoid",1,,,,,,,
+"Lissencephaly",4,,,,,,,
+"Liver Cirrhosis, Biliary",1,,,,,,,
+"Low Tension Glaucoma",1,,,,,,,
+"Lung  Adenocarcinoma",3,,,,,,,
+"Lung Abscess",2,,,,,,,
+"Lupus Erythematosus, Cutaneous",4,,,,,,,
+"Lymphatic Diseases",1,,,,,,,
+"Lymphohistiocytosis, Hemophagocytic",4,,,,,,,
+"Lymphoma, Follicular",2,,,,,,,
+"Lymphoma, Nk-T-Cell",1,"mapped",,"DOID:0050743","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Lymphoma, T-Cell",2,,,,,,,
+"Lymphopenia",3,"mapped",,"DOID:614","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Lysosomal Storage Diseases",1,,,,,,,
+"MASA syndrome",1,,,,,,,
+"Macular Edema",4,,,,,,,
+"Major depressive disorder",5,,,,,,,
+"Malaria, Cerebral",2,"mapped",,"DOID:14069","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Malaria, Falciparum",1,,,,,,,
+"Malaria, Vivax",1,,,,,,,
+"Malignant melanoma",1,,,,,,,
+"Mandibulofacial Dysostosis",4,"mapped",,"DOID:2908","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Mantle cell lymphoma",2,,,,,,,
+"Mastocytoma, Skin",3,,,,,,,
+"Maxillary Sinus Neoplasms",1,,,,,,,
+"Maxillary Sinusitis",1,"mapped",,"DOID:2051","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Meier-Gorlin syndrome",4,,,,,,,
+"Meniere Disease",1,"mapped",,"DOID:9849","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Meningitis, Bacterial",3,,,,,,,
+"Meningitis, Cryptococcal",2,,,,,,,
+"Meningitis, Fungal",1,,,,,,,
+"Metabolic-Associated Fatty Liver Disease",1,,,,,,,
+"Miliaria",5,"mapped",,"DOID:1382","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Milk Hypersensitivity",2,,,,,,,
+"Mite Infestations",1,,,,,,,
+"Mitral Valve Insufficiency",2,,,,,,,
+"Monoclonal Gammopathy of Undetermined Significance",1,,,,,,,
+"Mood Disorders",1,,,,,,,
+"Morphine Dependence",1,,,,,,,
+"Motion Sickness",1,,,,,,,
+"Motor Neuron Disease",1,,,,,,,
+"Mouth Diseases",1,,,,,,,
+"Movement Disorders",1,,,,,,,
+"Mucoepidermoid carcinoma",1,,,,,,,
+"Multiple Mitochondrial Dysfunctions Syndrome",1,"mapped",,"DOID:0070330","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Multiple system atrophy",5,,,,,,,
+"Muscular Atrophy, Spinal",4,,,,,,,
+"Muscular Atrophy, Spinal",2,,,,,,,
+"Muscular Disorders, Atrophic",1,,,,,,,
+"Muscular Dystrophies, Limb-Girdle",1,"mapped",,"DOID:11724","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Muscular Dystrophy, Oculopharyngeal",2,,,,,,,
+"Mycoplasma pneumoniae pneumonia",2,,,,,,,
+"Myocardial ischemia",2,,,,,,,
+"Myopia, Degenerative",2,,,,,,,
+"Myositis, Inclusion Body",1,"mapped",,"DOID:3429","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Myotonic Dystrophy",1,,,,,,,
+"Nance-Horan syndrome",1,,,,,,,
+"Neoplasms, Fibrous Tissue",1,,,,,,,
+"Neoplasms, Glandular and Epithelial",2,,,,,,,
+"Neoplasms, Plasma Cell",3,"mapped",,"DOID:6536","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Neoplasms, Vascular Tissue",1,,,,,,,
+"Nephritis",3,,,,,,,
+"Nephritis, Hereditary",1,,,,,,,
+"Nephrocalcinosis",2,,,,,,,
+"Nervous System Neoplasms",2,,,,,,,
+"Neuroaxonal Dystrophies",2,,,,,,,
+"Neurofibroma, Plexiform",1,,,,,,,
+"Neuroleptic Malignant Syndrome",5,"mapped",,"DOID:14464","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Neuromuscular Junction Diseases",1,"mapped",,"DOID:439","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Neuromyelitis Optica",5,,,,,,,
+"Neuronal Ceroid-Lipofuscinoses",1,,,,,,,
+"Neurosarcoidosis",1,,,,,,,
+"Neutropenia",1,,,,,,,
+"Newcastle Disease",5,,,,,,,
+"Niemann-Pick Diseases",2,,,,,,,
+"Niemann-Pick disease type C1",1,,,,,,,
+"Nijmegen Breakage Syndrome",3,,,,,,,
+"Noma",3,,,,,,,
+"Nonalcoholic steatohepatitis",1,,,,,,,
+"Nonsyndromic Deafness",3,,,,,,,
+"Noonan syndrome-like disorder with loose anagen hair",2,,,,,,,
+"Obesity, Morbid",5,"mapped",,"DOID:11981","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Obsessive-Compulsive Disorder",2,,,,,,,
+"Oculodentodigital Dysplasia",1,,,,,,,
+"Oligodendroglioma",1,,,,,,,
+"Oophoritis",3,,,,,,,
+"Ophthalmoplegia, Chronic Progressive External",1,,,,,,,
+"Opioid-Related Disorders",2,,,,,,,
+"Optic Atrophy, Hereditary, Leber",1,,,,,,,
+"Optic Nerve Glioma",1,,,,,,,
+"Optic Neuritis",2,,,,,,,
+"Oral Ulcer",1,,,,,,,
+"Orchitis",2,,,,,,,
+"Orofacial Cleft",1,,,,,,,
+"Osteitis",4,,,,,,,
+"Osteolysis, Essential",3,"mapped",,"DOID:4837","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Osteosarcoma, Juxtacortical",2,,,,,,,
+"Ovarian Hyperstimulation Syndrome",1,,,,,,,
+"Ovarian carcinoma",2,"mapped",,"DOID:4001","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"PEHO syndrome",3,,,,,,,
+"Paget Disease, Extramammary",1,,,,,,,
+"Pancoast Syndrome",1,,,,,,,
+"Pancreatitis, Acute Hemorrhagic",2,"mapped",,"DOID:0080999","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Panic Disorder",1,,,,,,,
+"Papillon-Lefevre Disease",4,,,,,,,
+"Parastremmatic dwarfism",1,"mapped",,"DOID:0111539","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Parkinson Disease, Secondary",1,,,,,,,
+"Parkinson's disease",1,,,,,,,
+"Pemphigoid, Bullous",1,,,,,,,
+"Pemphigus",2,,,,,,,
+"Pemphigus, Benign Familial",1,,,,,,,
+"Penile Induration",1,,,,,,,
+"Peptic Ulcer",5,,,,,,,
+"Periapical Periodontitis",3,,,,,,,
+"Pericardial Effusion",3,,,,,,,
+"Peripartum Cardiomyopathy",2,"mapped",,"DOID:9997","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Persian Gulf Syndrome",1,,,,,,,
+"Persistent Fetal Circulation Syndrome",1,,,,,,,
+"Phenylketonurias",2,,,,,,,
+"Phobic Disorders",1,"mapped",,"DOID:591","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Pica",4,,,,,,,
+"Pigmentation Disorders",2,,,,,,,
+"Pigmented Paravenous Chorioretinal Atrophy",2,,,,,,,
+"Pinta",1,,,,,,,
+"Pituitary ACTH Hypersecretion",5,,,,,,,
+"Pituitary adenoma",1,,,,,,,
+"Placenta Accreta",5,,,,,,,
+"Placental Insufficiency",1,,,,,,,
+"Plasmablastic Lymphoma",2,,,,,,,
+"Platelet Storage Pool Deficiency",4,,,,,,,
+"Pleural Diseases",1,"mapped",,"DOID:1532","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Pleuropulmonary blastoma",1,"mapped",,"DOID:4769","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Pneumoconiosis",2,,,,,,,
+"Pneumonia, Aspiration",1,,,,,,,
+"Pneumonia, Bacterial",1,"mapped",,"DOID:874","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Pneumothorax",2,,,,,,,
+"Poikiloderma with Neutropenia",5,,,,,,,
+"Polycystic lipomembranous osteodysplasia with sclerosing leukoencephalopathy",3,,,,,,,
+"Polycystic liver disease",1,,,,,,,
+"Polycythemia",4,,,,,,,
+"Polycythemia Vera",4,,,,,,,
+"Polydactyly",1,,,,,,,
+"Polymyalgia Rheumatica",1,,,,,,,
+"Poorly Differentiated Thyroid Gland Carcinoma",1,,,,,,,
+"Porphyria, Erythropoietic",1,,,,,,,
+"Porphyria, Variegate",2,"mapped",,"DOID:4346","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Post-Cardiac Arrest Syndrome",1,,,,,,,
+"Postural Orthostatic Tachycardia Syndrome",3,,,,,,,
+"Potocki-Shaffer syndrome",1,,,,,,,
+"Prader-Willi Syndrome",4,,,,,,,
+"Pregnancy, Ectopic",5,,,,,,,
+"Premature Ejaculation",1,,,,,,,
+"Premature ovarian insufficiency",3,,,,,,,
+"Premenstrual Syndrome",4,,,,,,,
+"Pressure ulcer",1,,,,,,,
+"Preterm Premature Rupture of the Membranes",3,,,,,,,
+"Primary Aldosteronism",1,,,,,,,
+"Primary biliary cirrhosis",4,"mapped",,"DOID:12236","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Prion Diseases",1,,,,,,,
+"Progressive Familial Heart Block, Type Ib",1,,,,,,,
+"Prostate Cancer",1,"mapped",,"DOID:10283","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Prostate adenocarcinoma",1,"mapped",,"DOID:2526","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Protein-Losing Enteropathies",3,,,,,,,
+"Pulmonary Edema",2,,,,,,,
+"Pulmonary Emphysema",1,,,,,,,
+"Pulmonary Eosinophilia",5,,,,,,,
+"Pulmonary Veno-Occlusive Disease",2,,,,,,,
+"Pulmonary hypertension",2,,,,,,,
+"Purpura",4,,,,,,,
+"Pyelonephritis",4,"mapped",,"DOID:11400","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Pyoderma Gangrenosum",1,,,,,,,
+"Pyruvate Kinase Deficiency of Red Cells",1,,,,,,,
+"Rectal Diseases",1,"mapped",,"DOID:1285","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Rectal Prolapse",2,,,,,,,
+"Rectal cancer",2,,,,,,,
+"Reflex Sympathetic Dystrophy",3,,,,,,,
+"Refractive Errors",1,,,,,,,
+"Renal Artery Obstruction",1,,,,,,,
+"Renal carcinoma",5,,,,,,,
+"Respiratory Insufficiency",2,"mapped",,"DOID:11162","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Retinal Cone Dystrophy 3B",1,"mapped",,"DOID:0081022","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Retinal Detachment",3,,,,,,,
+"Retinal Dystrophies",3,,,,,,,
+"Retinitis Pigmentosa",2,,,,,,,
+"Rett Syndrome",4,,,,,,,
+"Rh Deficiency Syndrome",3,,,,,,,
+"Rhabdoid Tumor, Kidney",1,"mapped",,"DOID:3674","synonym","conf=2","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Rhabdomyosarcoma, Alveolar",1,,,,,,,
+"Rheumatic Fever",1,"mapped",,"DOID:1586","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Rheumatic Heart Disease",4,,,,,,,
+"Roberts Syndrome",1,,,,,,,
+"Root Resorption",1,,,,,,,
+"Rosacea",2,,,,,,,
+"SHORT syndrome",3,"mapped",,"DOID:0111454","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Salpingitis",2,,,,,,,
+"Sarcoidosis, Pulmonary",1,,,,,,,
+"Sarcoma, Myeloid",1,,,,,,,
+"Sarcoma, Synovial",5,,,,,,,
+"Schistosomiasis japonica",1,,,,,,,
+"Schistosomiasis mansoni",2,,,,,,,
+"Scleral Diseases",1,,,,,,,
+"Scleroderma, Diffuse",2,"mapped",,"DOID:1580","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Scoliosis",1,,,,,,,
+"Sensory ataxic neuropathy, dysarthria, and ophthalmoparesis",1,"mapped",,"DOID:0111276","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Sertoli Cell-Only Syndrome",1,"mapped",,"DOID:0050457","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Severe Dengue",3,,,,,,,
+"Sezary Syndrome",1,,,,,,,
+"Short Qt Syndrome",1,,,,,,,
+"Sialic Acid Storage Disease",3,,,,,,,
+"Sick Sinus Syndrome",2,,,,,,,
+"Silicosis",4,,,,,,,
+"Simpson-Golabi-Behmel syndrome type 1",1,,,,,,,
+"Sinus Thrombosis, Intracranial",1,,,,,,,
+"Sinusitis",1,,,,,,,
+"Skin melanoma",1,,,,,,,
+"Smith-McCort Dysplasia",1,,,,,,,
+"Sneddon Syndrome",1,,,,,,,
+"Spastic Paraplegia, Hereditary",2,,,,,,,
+"Spermatic Cord Torsion",1,,,,,,,
+"Spherocytosis, Hereditary",3,"mapped",,"DOID:12971","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Spinal Cord Diseases",3,,,,,,,
+"Spinal Dysraphism",1,,,,,,,
+"Splenic Diseases",1,,,,,,,
+"Splenic Neoplasms",1,,,,,,,
+"Spondylarthropathies",4,,,,,,,
+"Staphylococcal Scalded Skin Syndrome",2,,,,,,,
+"Status Asthmaticus",4,,,,,,,
+"Stevens-Johnson Syndrome",1,,,,,,,
+"Stiff-Person Syndrome",3,,,,,,,
+"Still's Disease, Adult-Onset",4,,,,,,,
+"Stomach Ulcer",4,,,,,,,
+"Stomach adenocarcinoma",1,,,,,,,
+"Stomatitis",1,,,,,,,
+"Stomatitis, Aphthous",3,,,,,,,
+"Strabismus",1,,,,,,,
+"Striatonigral Degeneration",1,"mapped",,"DOID:4751","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Submandibular Gland Diseases",2,,,,,,,
+"Sucrase-isomaltase deficiency, congenital",1,,,,,,,
+"Supranuclear Palsy, Progressive",5,,,,,,,
+"Synovitis",4,,,,,,,
+"Synucleinopathies",1,"mapped",,"DOID:0050890","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Syphilis, primary",1,,,,,,,
+"Syphilis, secondary",2,,,,,,,
+"T cell acute lymphoblastic leukemia",1,,,,,,,
+"Takayasu Arteritis",5,,,,,,,
+"Tauopathies",5,,,,,,,
+"Temporal lobe epilepsy",2,,,,,,,
+"Teratoid Rhabdoid Tumor, Atypical",2,,,,,,,
+"Thalassemia",2,,,,,,,
+"Thromboangiitis Obliterans",4,,,,,,,
+"Thrombophlebitis",1,,,,,,,
+"Thymic aplasia",1,"mapped",,"DOID:2012","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Thymus Neoplasms",4,,,,,,,
+"Thyroid Diseases",2,,,,,,,
+"Thyroid carcinoma",2,,,,,,,
+"Thyroiditis, Subacute",1,,,,,,,
+"Tibial Neuropathy",1,"mapped",,"DOID:1187","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Tobacco Use Disorder",1,,,,,,,
+"Tonne-Kalscheuer syndrome",1,,,,,,,
+"Tooth Diseases",1,,,,,,,
+"Tourette Syndrome",2,,,,,,,
+"Tracheal Diseases",1,"mapped",,"DOID:3225","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Tracheal Stenosis",2,,,,,,,
+"Trachoma",1,,,,,,,
+"Tricho-dento-osseous syndrome",1,,,,,,,
+"Trichohepatoenteric Syndrome",4,,,,,,,
+"Trichosporonosis",1,,,,,,,
+"Trophoblastic Neoplasms",3,,,,,,,
+"Trophoblastic Tumor, Placental Site",1,,,,,,,
+"Trypanosomiasis",1,"mapped",,"DOID:10113","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Trypanosomiasis, African",1,"mapped",,"DOID:10112","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Tuberculosis, Gastrointestinal",1,,,,,,,
+"Tuberculosis, Multidrug-Resistant",2,,,,,,,
+"Turcot syndrome",3,,,,,,,
+"Turner Syndrome",3,,,,,,,
+"Type 1 diabetes mellitus",2,,,,,,,
+"UV-Sensitive Syndrome",1,,,,,,,
+"Ulcerative   Colitis",5,,,,,,,
+"Ulcerative colitis",2,,,,,,,
+"Urethral Stricture",4,,,,,,,
+"Urethritis",2,,,,,,,
+"Urinary Bladder Diseases",2,,,,,,,
+"Urinary Bladder Neck Obstruction",3,,,,,,,
+"Uveomeningoencephalitic Syndrome",1,,,,,,,
+"Vaginal Diseases",2,,,,,,,
+"Vaginosis, Bacterial",1,"mapped",,"DOID:3385","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Varicocele",2,,,,,,,
+"Vascular disease",1,,,,,,,
+"Vasculitis, Central Nervous System",1,,,,,,,
+"Vasospasm, Intracranial",5,,,,,,,
+"Ventricular Dysfunction, Left",2,,,,,,,
+"Ventricular septal defect",5,,,,,,,
+"Vertigo",5,,,,,,,
+"Vesico-Ureteral Reflux",3,,,,,,,
+"Vitelliform Macular Dystrophy",3,"mapped",,"DOID:0050661","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Vogt-Koyanagi-Harada disease",1,,,,,,,
+"Vulvar Neoplasms",2,,,,,,,
+"Walker-Warburg Syndrome",2,,,,,,,
+"Warburg micro syndrome 1",2,,,,,,,
+"Wasting Disease, Chronic",5,,,,,,,
+"Werner Syndrome",4,,,,,,,
+"West Nile Fever",3,,,,,,,
+"Wiskott-Aldrich Syndrome",1,"mapped",,"DOID:9169","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Wolfram Syndrome",5,,,,,,,
+"X-Linked Combined Immunodeficiency Diseases",1,,,,,,,
+"X-linked juvenile retinoschisis 1",4,,,,,,,
+"X-linked spermatogenic failure 1",1,,,,,,,
+"Yaws",1,,,,,,,
+"Yellow Nail Syndrome",1,"mapped",,"DOID:0050468","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Zika virus congenital syndrome",2,,,,,,,
+"acute leukemia",1,,,,,,,
+"acute myeloid leukemia",4,"mapped",,"DOID:9119","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"acute promyelocytic leukemia",1,"mapped",,"DOID:0060318","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"adhesions of uterus",2,,,,,,,
+"allergic asthma",2,,,,,,,
+"alpha-Thalassemia",2,"mapped",,"DOID:1099","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"aortic valve disease",1,,,,,,,
+"artery disease",1,"mapped",,"DOID:0050828","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"arthrogryposis, renal dysfunction, and cholestasis 1",1,"mapped",,"DOID:0111353","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"autoimmune uveitis",2,,,,,,,
+"autosomal recessive osteopetrosis 7",1,,,,,,,
+"bladder carcinoma",2,,,,,,,
+"brachydactyly type D",1,,,,,,,
+"bronchopulmonary dysplasia",1,,,,,,,
+"cataract 32 multiple types",3,,,,,,,
+"cervical adenocarcinoma",2,,,,,,,
+"chikungunya",2,"mapped",,"DOID:0050012","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"childhood acute lymphocytic leukemia",1,,,,,,,
+"childhood acute myeloid leukemia",3,,,,,,,
+"childhood leukemia",2,,,,,,,
+"choriocarcinoma",1,,,,,,,
+"clear cell renal cell carcinoma",3,,,,,,,
+"colon carcinoma",2,"mapped",,"DOID:1520","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"common variable immunodeficiency 2",1,,,,,,,
+"cone-rod dystrophy 6",5,"mapped",,"DOID:0111011","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"congenital fibrosarcoma",1,,,,,,,
+"congenital myasthenic syndrome 6",1,,,,,,,
+"congenital myopathy 1A",2,"mapped",,"DOID:3529","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"congenital nongoitrous hypothyroidism 4",1,,,,,,,
+"cough variant asthma",1,,,,,,,
+"degenerative disc disease",1,,,,,,,
+"developmental and epileptic encephalopathy",3,"mapped",,"DOID:0112202","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"diabetic cataract",1,,,,,,,
+"diabetic encephalopathy",1,,,,,,,
+"diabetic macular edema",1,,,,,,,
+"differentiated thyroid gland carcinoma",2,"mapped",,"DOID:0080525","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"dilated cardiomyopathy 1FF",1,"mapped",,"DOID:0110459","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"endometrial adenocarcinoma",3,,,,,,,
+"endometrial endometrioid adenocarcinoma, secretory variant",1,,,,,,,
+"endometrial serous adenocarcinoma",1,,,,,,,
+"endometriosis in scar of skin",2,,,,,,,
+"endometriosis of ovary",3,,,,,,,
+"esophagus squamous cell carcinoma",1,,,,,,,
+"facioscapulohumeral muscular dystrophy 1",2,,,,,,,
+"familial chylomicronemia syndrome",3,,,,,,,
+"familial erythrocytosis 2",1,,,,,,,
+"familial multiple nevi flammei",3,,,,,,,
+"fibrolamellar carcinoma",1,,,,,,,
+"fragile X-associated tremor/ataxia syndrome",1,"mapped",,"DOID:0050879","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"glioblastoma",1,,,,,,,
+"head and neck carcinoma",1,,,,,,,
+"head and neck squamous cell carcinoma",1,,,,,,,
+"hereditary fructose intolerance syndrome",1,,,,,,,
+"hereditary lymphedema IA",1,"mapped",,"DOID:0070210","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"hereditary sensory neuropathy type 4",2,,,,,,,
+"hyper IgE recurrent infection syndrome 2",3,"mapped",,"DOID:0080594","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"hyperekplexia 1",1,"mapped",,"DOID:0060696","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"hypomelanosis of Ito",2,,,,,,,
+"hypotrichosis 8",1,"mapped",,"DOID:0110705","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"immunodeficiency 35",1,,,,,,,
+"immunodeficiency 9",1,"mapped",,"DOID:0111976","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"influenza",1,,,,,,,
+"intracranial berry aneurysm 3",1,,,,,,,
+"invasive aspergillosis",2,,,,,,,
+"invasive ductal carcinoma",1,,,,,,,
+"lacrimal gland adenoid cystic carcinoma",1,,,,,,,
+"larynx squamous papilloma",1,,,,,,,
+"low grade glioma",1,,,,,,,
+"maturity-onset diabetes of the young type 3",1,,,,,,,
+"maxillary sinus squamous cell carcinoma",1,,,,,,,
+"mesangial proliferative glomerulonephritis",5,,,,,,,
+"microinvasive gastric cancer",1,,,,,,,
+"mitochondrial DNA depletion syndrome 4b",4,,,,,,,
+"mucinous cystadenocarcinoma of pancreas",2,,,,,,,
+"myotonic dystrophy type 1",1,,,,,,,
+"neonatal-onset type II citrullinemia",5,,,,,,,
+"neovascular inflammatory vitreoretinopathy",1,,,,,,,
+"nephrotic syndrome type 1",2,,,,,,,
+"nephrotic syndrome type 2",2,,,,,,,
+"neuroendocrine carcinoma",2,"mapped",,"DOID:1800","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"non-alcoholic fatty liver",2,,,,,,,
+"nonobstructive coronary artery disease",1,,,,,,,
+"nonsyndromic congenital nail disorder 7",1,,,,,,,
+"obstructive nephropathy",1,,,,,,,
+"oral cavity cancer",2,,,,,,,
+"oral squamous cell carcinoma",1,,,,,,,
+"ovarian clear cell carcinoma",3,,,,,,,
+"ovarian serous cystadenocarcinoma",1,,,,,,,
+"ovarian squamous cell carcinoma",1,,,,,,,
+"ovary adenocarcinoma",1,,,,,,,
+"overactive bladder syndrome",1,,,,,,,
+"paramyotonia congenita of Von Eulenburg",1,,,,,,,
+"pneumonia",1,,,,,,,
+"polycystic kidney disease 3",5,"mapped",,"DOID:0110860","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"primary biliary cholangitis 1",2,"mapped",,"DOID:0070358","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"primary ovarian insufficiency",1,,,,,,,
+"proliferative diabetic retinopathy",2,,,,,,,
+"prostate adenocarcinoma",1,"mapped",,"DOID:2526","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"recessive dystrophic epidermolysis bullosa",1,,,,,,,
+"rectum adenocarcinoma",3,,,,,,,
+"rippling muscle disease 1",1,,,,,,,
+"salivary gland mucoepidermoid carcinoma",2,,,,,,,
+"spinal chordoma",1,,,,,,,
+"spinal cord glioma",1,,,,,,,
+"steroid-induced glaucoma",1,,,,,,,
+"succinic semialdehyde dehydrogenase deficiency",1,,,,,,,
+"thyroid gland Hurthle cell carcinoma",2,,,,,,,
+"torsion dystonia 1",1,"mapped",,"DOID:0060730","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"transient infantile liver failure",1,,,,,,,
+"transitional cell carcinoma",2,,,,,,,
+"ureteropelvic junction obstruction",1,,,,,,,
+"uric acid nephrolithiasis",1,"mapped",,"DOID:580","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"uterine fibroid",1,"mapped",,"DOID:13223","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"von Willebrand Diseases",4,,,,,,,
+"vulva squamous cell carcinoma",2,,,,,,,

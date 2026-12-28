@@ -1,0 +1,12 @@
+raw_disease_name,final_doid,mapping_relation,reason
+Glioma,DOID:0060108,narrower,HMDD glioma is brain glioma; DOID has no generic glioma node
+Squamous Cell Carcinoma of Head and Neck,DOID:5520,exact,DOID exact concept
+Colonic Neoplasms,DOID:219,narrower,Broad colonic neoplasm mapped to colon cancer; flag as narrow
+Diabetes Mellitus Type 2,DOID:9352,exact,DOID exact concept
+"Diabetes Mellitus, Type 2",DOID:9352,exact,DOID exact concept
+"Leukemia, Myeloid, Acute",DOID:9119,exact,DOID exact concept
+"Carcinoma, Ovarian Epithelial",DOID:4001,broader,Broad ovarian epithelial carcinoma mapped to ovarian carcinoma
+"Leukemia, Myelogenous, Chronic, BCR-ABL Positive",DOID:0081088,exact,DOID exact concept
+"Brain Injuries, Traumatic",DOID:0081292,exact,DOID exact concept
+"Hypoxia-Ischemia, Brain",DOID:2316,broader,Broad hypoxic-ischemic brain injury mapped to brain ischemia
+"Pulmonary Arterial Hypertension",DOID:6432,broader,Broad PAH mapped to pulmonary hypertension

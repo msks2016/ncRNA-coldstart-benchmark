@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "title": "Cold-start generalization in ncRNA\u2013disease association prediction: a leakage-free evaluation protocol, a popularity baseline and a fixed-budget graph stress test",
+    "upload_type": "dataset",
+    "description": "Full-grid v1.2 benchmark for ncRNA\u2013disease association prediction: 11 audited split families, MeSH-primary/DOID-sensitivity mapping, human-review records, raw-input hashes, and popularity, label-propagation, NCP, GCN, GraphSAGE/MLP, content and matrix-completion results. The evaluation follows the COLD-AUDIT protocol.",
+    "creators": [
+      {
+        "name": "Mohammad Shahinur Karim",
+        "affiliation": "School of Life Sciences, Shanghai University"
+      },
+      {
+        "name": "Zhongliang Ma",
+        "affiliation": "School of Life Sciences, Shanghai University"
+      },
+      {
+        "name": "Yanli Li",
+        "affiliation": "School of Life Sciences, Shanghai University"
+      },
+      {
+        "name": "Qiyue Song",
+        "affiliation": "School of Life Sciences, Shanghai University"
+      }
+    ],
+    "keywords": [
+      "ncRNA-disease association",
+      "cold-start generalization",
+      "benchmark",
+      "data leakage",
+      "popularity baseline",
+      "graph neural networks",
+      "reproducibility"
+    ],
+    "license": "CC-BY-4.0",
+    "access_right": "open",
+    "version": "v1.2-full-grid",
+    "publication_date": "2026-12-28",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/msks2016/ncRNA-coldstart-benchmark",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ],
+    "notes": "Raw HMDD, LncRNADisease, CircR2Disease, miRBase and GENCODE data are not redistributed. Only identifiers, derived tables, splits, audits and hashes are included where licences permit. Confirm the licence and author list before publishing."
+  }
+}

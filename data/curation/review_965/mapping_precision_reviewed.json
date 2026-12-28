@@ -1,0 +1,30 @@
+{
+  "scope": "auto-exact outside top100 (mapping_precision.py default stratum)",
+  "n_candidates": 99,
+  "n_correct": 97,
+  "n_errors": 2,
+  "precision": 0.9797979797979798,
+  "precision_wilson_95": [
+    0.9293083037313168,
+    0.9944423963744768
+  ],
+  "zero_error_95_upper_if_perfect": 0.02980667377335089,
+  "record_weighted_error": 0.059415911379657606,
+  "records_in_stratum": 993,
+  "wrong": [
+    [
+      "Osteochondromatosis",
+      "DOID:4624",
+      "ambiguous",
+      "",
+      1
+    ],
+    [
+      "Insulin Resistance",
+      "DOID:9352",
+      "ambiguous",
+      "",
+      58
+    ]
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "version": "v0.2-working",
+  "note": "965 review merged; 17 blockers remain; NOT split v1",
+  "files": [
+    {
+      "path": "data/interim/disease_mapping_v0.2.csv",
+      "bytes": 889808,
+      "sha256": "d4cc5fb3a383d2dfceadd8662e14191e697a24cad012b333f63e2f744eafea98"
+    },
+    {
+      "path": "data/curation/cancer_label_v0.2.csv",
+      "bytes": 16284,
+      "sha256": "265189890394eff4dc0d0bbabb86a2105803facfee8acc35a13a8a18d5652054"
+    },
+    {
+      "path": "data/processed/review_965_merge_report.json",
+      "bytes": 648,
+      "sha256": "013e387b000a02ec680f4df0e44c7014c9011d7b0a3802e7a01471c0888a0ec5"
+    },
+    {
+      "path": "data/processed/mapping_precision_recomputed.json",
+      "bytes": 3759,
+      "sha256": "e07238412397e79aadf96dd34bf4c486da5aaf05915ade18bd37ef5cf8ce3122"
+    },
+    {
+      "path": "data/curation/review_965_consolidated.csv",
+      "bytes": 109763,
+      "sha256": "7c9ddd32267b62541baf5cff4505a86ec8e8d602aedbf5b62a55b41b459b4ab6"
+    },
+    {
+      "path": "data/curation/cancer_label_adjudication_reviewed.csv",
+      "bytes": 16367,
+      "sha256": "5f6c4dfca6086e9a3e9111ab78d541f11cd380b9be9fc8d91268d2cc145933ab"
+    },
+    {
+      "path": "data/curation/review_965_changes.csv",
+      "bytes": 18890,
+      "sha256": "34e67c236388c7c457c2ba0c281f8dd4349525496a9e5ab2c1b6a9e228cd99e9"
+    },
+    {
+      "path": "data/curation/review_965_ambiguous.csv",
+      "bytes": 2447,
+      "sha256": "e975ad20e642fe067609b0565b6937a7a4be65d9d0fa6e24e37a7baf0e58472d"
+    },
+    {
+      "path": "data/curation/review_sample_200_reviewed.csv",
+      "bytes": 24500,
+      "sha256": "9e30957f070bf0e0a142d87fd01e3cf1f57c650c778d8336cb36b72c31b69f7b"
+    },
+    {
+      "path": "data/curation/review_sample_200_joined.csv",
+      "bytes": 62540,
+      "sha256": "10c84b6506e22effb368ff5c782359f56493dba37ce572b01d200e496b2cfe83"
+    },
+    {
+      "path": "data/curation/mapping_precision_reviewed.json",
+      "bytes": 602,
+      "sha256": "24ed3d74a023f5edd2d5f3663863c1506da7fccf8ae56351d21bb68af3558d07"
+    },
+    {
+      "path": "data/curation/review_965_manifest.json",
+      "bytes": 3664,
+      "sha256": "05d765ab46a14c8c31f2c751131ca69e4fd9b14998aeb8d31920fa9945a054f4"
+    }
+  ]
+}

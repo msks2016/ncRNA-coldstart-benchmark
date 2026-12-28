@@ -1,0 +1,47 @@
+{
+  "version": "v1.1-provisional-benchmark",
+  "status": "benchmark_frozen; not a validated predictive model",
+  "frozen_at": "2026-11-12T19:30:00+08:00",
+  "primary": "MeSH",
+  "doid_sensitivity": {
+    "distinct_coverage": 0.6449,
+    "record_coverage": 0.8943
+  },
+  "archive": "exports/coldstart_splits_v1.1-provisional-benchmark.tar.gz",
+  "archive_sha256": "c7129c96e6b3925467f90119b23acdc313f0a47c5172c67963921bc0e6087b1e",
+  "manifest": "splits/v1.1/MANIFEST.json",
+  "manifest_sha256": "f14ada0394ac33f9e3dab77aaeb4dce233d3a74a3f5b9a79954312ac3b2c1651",
+  "mapping": "data/interim/disease_mapping_v1.1.csv",
+  "mapping_sha256": "969a235f75d2c6b10d8d92033f3b9f2eacdb0a78928d24a3fec0763bc6fedf2c",
+  "cancer_table": "data/curation/cancer_label_v1.1.csv",
+  "cancer_sha256": "c7e377dd424063f08d6e612fdd7a074f776ae707ecd7adaaf0adad6ba7f51e09",
+  "reconciliation": "data/curation/reconciliation_round2_final.csv",
+  "reconciliation_sha256": "0f4df08ecac672100419f538e55b1128350fbb11959e6b487dc6e3742763585f",
+  "model_gate": {
+    "decision": "benchmark/negative",
+    "graph_advantage_claim": false,
+    "reason": "GraphSAGE does not significantly exceed type-matched popularity; matrix completion has no cold path."
+  },
+  "splits": 11,
+  "analysis_plan": "docs/analysis_plan_v1.1.md",
+  "analysis_plan_sha256": "32f9bb24569d53c2bdc323cbddc563f5341cef2a27930ae08345c006dfd66e28",
+  "r_graphsage_result": "data/processed/v1.1/r_graphsage_disease_heldout.csv",
+  "r_graphsage_result_sha256": "dacf0fe3825390bfc3147211d52df34337c4f31bd03042277cac1abe4e3fde5d",
+  "r_graphsage_per_disease": "data/processed/v1.1/graphsage_per_disease_predictions.csv",
+  "r_graphsage_per_disease_sha256": "376ed677e376d6d0f4624cc88da5782eb5e46b3c15e2cf1f45144939c014f4e6",
+  "graphsage_script": "scripts/run_graphsage_R.R",
+  "graphsage_script_sha256": "e05a3d50bdb9f45b0419e9778fe123166debcf8bdd7ee8f94d3f9909c4e7d3f7",
+  "graphsage_leak_log": "data/processed/v1.1/graphsage_leak_check_log.txt",
+  "graphsage_leak_log_sha256": "e1fe394a12d349f7bd31c5b9d73b03d62f6ca09c926b91e9e56378a281c369fd",
+  "r_graphsage_metrics": {
+    "test_mrr": 0.100943740781337,
+    "popularity_mrr": 0.101436597873106,
+    "difference": -0.0004928570917693,
+    "ci95": [
+      -0.01755655,
+      0.01573095
+    ],
+    "ci_includes_zero": true,
+    "val_pop": 0.0874431577753976
+  }
+}

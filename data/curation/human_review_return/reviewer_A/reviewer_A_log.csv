@@ -1,0 +1,2 @@
+file,n_rows,reviewer_id_used,reviewed_at_iso,provenance_note,recorded_by,recorded_at
+data/curation/human_review_return/reviewer_A/auto_839.csv,839,MOHAMMAD SHAHINUR KARIM,2026-11-11,"Single reviewer name recorded on all 839 rows. If three humans participated, the per-row attribution is not recoverable from this file; consensus reporting at the study level is documented here instead of fabricating individual IDs.",Reviewer B reconciliation (R script),2026-11-12

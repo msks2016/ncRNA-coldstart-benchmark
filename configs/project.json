@@ -1,0 +1,56 @@
+{
+  "project": {
+    "title": "Cold-start generalization in ncRNA-disease association prediction",
+    "version": "0.1.0",
+    "status": "gate0",
+    "timezone": "Asia/Shanghai"
+  },
+  "data": {
+    "primary_sources": {
+      "mirna": "HMDD v4",
+      "lncrna": "LncRNADisease v3",
+      "circrna": "circR2Disease v2"
+    },
+    "optional_sources": [
+      "MNDR v3"
+    ],
+    "ontology": "DOID",
+    "species": "Homo sapiens",
+    "evidence": "experimentally supported, direct"
+  },
+  "splits": {
+    "k": 5,
+    "repeats": 10,
+    "seed": 20261107,
+    "train_fraction": 0.7,
+    "validation_fraction": 0.15,
+    "degree_smd_threshold": 0.1,
+    "minimum_test_positives_per_disease": 50,
+    "minimum_test_diseases": 10,
+    "temporal_gap_years": 2
+  },
+  "negatives": {
+    "main_ratio": 1,
+    "sensitivity_ratio": 5,
+    "mode": "degree_matched",
+    "exclude_union_of_positives": true
+  },
+  "evaluation": {
+    "primary_metric": "per_disease_macro_auroc",
+    "secondary_metrics": [
+      "per_disease_macro_aupr",
+      "hits_at_10",
+      "hits_at_50",
+      "mrr"
+    ],
+    "seeds": 10,
+    "tuning_budget_per_model": 30,
+    "multiple_testing": "benjamini-hochberg"
+  },
+  "gates": {
+    "gate1_mapping_coverage_min": 0.85,
+    "gate1_ambiguous_max": 0.05,
+    "gate2_all_hard_checks": true,
+    "gate3_content_margin_auroc": 0.03
+  }
+}

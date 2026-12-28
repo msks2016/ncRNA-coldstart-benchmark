@@ -1,0 +1,21 @@
+Raw disease,n_records_total,candidate_doids,candidate_names,recommended_action,recommended_doid,rule,notes
+Amyotrophic Lateral Sclerosis,43,DOID:0111227;DOID:332,frontotemporal dementia and/or amyotrophic lateral sclerosis 7;amyotrophic lateral sclerosis,accept,DOID:332,exact name wins,general ALS; not the gene-specific FTD-ALS entity
+Diabetic Neuropathies,37,DOID:11503;DOID:12785;DOID:9743,diabetic autonomic neuropathy;diabetic polyneuropathy;diabetic neuropathy,review,DOID:9743,broad source to broader candidate,generic diabetic neuropathy
+Skin Neoplasms,35,DOID:3165;DOID:4159,skin benign neoplasm;skin cancer,review,,sibling candidates,broad neoplasm; do not choose benign or malignant without review
+Neoplasms,29,DOID:14566;DOID:162,disease of cellular proliferation;cancer,accept,DOID:14566,broad source to broader candidate,neoplasm is not cancer
+Zika Virus Infection,19,DOID:0060478;DOID:0080180,Zika fever;Zika virus congenital syndrome,review,DOID:0060478,broad source to broader candidate,general infection vs congenital syndrome
+Ependymoma,14,DOID:4844;DOID:5075;DOID:5505,benign ependymoma;myxopapillary ependymoma;papillary ependymoma,review,,sibling candidates,no generic ependymoma node
+Astrocytoma,10,DOID:3069;DOID:3078;DOID:4851;DOID:5077;DOID:6726;DOID:6811;DOID:7005;DOID:7007;DOID:7008,malignant astrocytoma;anaplastic astrocytoma;pilocytic astrocytoma;subependymal giant cell astrocytoma;fibrillary astrocytoma;juvenile pilocytic astrocytoma;gemistocytic astrocytoma;childhood cerebral astrocytoma;protoplasmic astrocytoma,review,,sibling candidates,no generic astrocytoma node
+Idiopathic Pulmonary Fibrosis,9,DOID:0050156;DOID:0060941,idiopathic pulmonary fibrosis;interstitial lung disease 1,accept,DOID:0050156,exact name wins,exact primary name
+Frontotemporal Dementia,8,DOID:0111227;DOID:9255,frontotemporal dementia and/or amyotrophic lateral sclerosis 7;frontotemporal dementia,accept,DOID:9255,exact name wins,exact primary name
+Neurosyphilis,8,DOID:10035;DOID:10039;DOID:9988,asymptomatic neurosyphilis;late congenital syphilis;tertiary neurosyphilis,review,,sibling candidates,no generic neurosyphilis node
+Idiopathic pulmonary fibrosis,6,DOID:0050156;DOID:0060941,idiopathic pulmonary fibrosis;interstitial lung disease 1,accept,DOID:0050156,exact name wins,exact primary name
+Cocaine-Related Disorders,5,DOID:809;DOID:9975,cocaine abuse;cocaine dependence,review,,sibling candidates,broad disorder category
+"Multiple Sclerosis, Chronic Progressive",5,DOID:0050783;DOID:0050784;DOID:0050785,secondary progressive multiple sclerosis;primary progressive multiple sclerosis;progressive relapsing multiple sclerosis,review,,sibling candidates,no generic progressive MS node
+Amyotrophic lateral sclerosis,3,DOID:0111227;DOID:332,frontotemporal dementia and/or amyotrophic lateral sclerosis 7;amyotrophic lateral sclerosis,accept,DOID:332,exact name wins,general ALS
+"Pulmonary Fibrosis, Idiopathic",3,DOID:0050156;DOID:0060941,idiopathic pulmonary fibrosis;interstitial lung disease 1,accept,DOID:0050156,exact name wins,exact primary name
+"Neuroectodermal Tumors, Primitive",2,DOID:0050902;DOID:0080903;DOID:4790;DOID:7398,"medulloblastoma;embryonal tumor with multilayered rosettes, C19MC-altered;medulloepithelioma;cerebral primitive neuroectodermal tumor",review,,sibling candidates,broad primitive neuroectodermal tumor category
+Psychotic Disorders,2,DOID:11328;DOID:5418,schizophreniform disorder;schizoaffective disorder,review,,sibling candidates,broad psychotic disorder category
+Atopic Asthma,1,DOID:0080811;DOID:9415,extrinsic asthma;allergic asthma,accept,DOID:9415,exact synonym,atopic asthma is allergic asthma
+"Neoplasms, Squamous Cell",1,DOID:1749;DOID:3168,squamous cell carcinoma;squamous cell neoplasm,accept,DOID:3168,broad source to broader candidate,neoplasm is not cancer
+Orofaciodigital Syndromes,1,DOID:0060316;DOID:4501,orofaciodigital syndrome I;orofaciodigital syndrome,accept,DOID:4501,broad source to broader candidate,broad syndrome

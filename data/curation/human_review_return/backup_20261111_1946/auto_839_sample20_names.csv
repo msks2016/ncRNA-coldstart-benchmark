@@ -1,0 +1,169 @@
+raw_disease_name,stratum,n_records_total
+Anal squamous cell carcinoma,DOID|1,1
+Fibrolamellar hepatocellular carcinoma,DOID|1,1
+Gallbladder carcinoma,DOID|1,1
+Glucose-Galactose Malabsorption,DOID|1,1
+"Hypoglycemia, leucine-induced",DOID|1,1
+Intrahepatic cholangiocarcinoma,DOID|1,1
+"Lymphoma, Nk-T-Cell",DOID|1,1
+Multiple Mitochondrial Dysfunctions Syndrome,DOID|1,1
+Parastremmatic dwarfism,DOID|1,1
+Pleuropulmonary blastoma,DOID|1,1
+Prostate adenocarcinoma,DOID|1,1
+Retinal Cone Dystrophy 3B,DOID|1,1
+"Rhabdoid Tumor, Kidney",DOID|1,1
+"Sensory ataxic neuropathy, dysarthria, and ophthalmoparesis",DOID|1,1
+Thymic aplasia,DOID|1,1
+artery disease,DOID|1,1
+"arthrogryposis, renal dysfunction, and cholestasis 1",DOID|1,1
+dilated cardiomyopathy 1FF,DOID|1,1
+fragile X-associated tremor/ataxia syndrome,DOID|1,1
+hereditary lymphedema IA,DOID|1,1
+hyperekplexia 1,DOID|1,1
+hypotrichosis 8,DOID|1,1
+immunodeficiency 9,DOID|1,1
+prostate adenocarcinoma,DOID|1,1
+torsion dystonia 1,DOID|1,1
+uric acid nephrolithiasis,DOID|1,1
+uterine fibroid,DOID|1,1
+"Anemia, sideroblastic spinocerebellar ataxia",DOID|2-4,4
+Bladder urothelial carcinoma,DOID|2-4,4
+Colon   Adenocarcinoma,DOID|2-4,4
+Gerodermia osteodysplastica,DOID|2-4,4
+Acrodermatitis enteropathica,DOID|2-4,3
+Adrenocorticotropic hormone deficiency,DOID|2-4,3
+Familial encephalopathy with neuroserpin inclusion bodies,DOID|2-4,3
+SHORT syndrome,DOID|2-4,3
+developmental and epileptic encephalopathy,DOID|2-4,3
+hyper IgE recurrent infection syndrome 2,DOID|2-4,3
+Buschke-Ollendorff syndrome,DOID|2-4,2
+chikungunya,DOID|2-4,2
+colon carcinoma,DOID|2-4,2
+congenital myopathy 1A,DOID|2-4,2
+differentiated thyroid gland carcinoma,DOID|2-4,2
+neuroendocrine carcinoma,DOID|2-4,2
+primary biliary cholangitis 1,DOID|2-4,2
+cone-rod dystrophy 6,DOID|5-10,5
+polycystic kidney disease 3,DOID|5-10,5
+"Anemia, Neonatal",MESH|1,1
+Biotinidase Deficiency,MESH|1,1
+Brain Stem Neoplasms,MESH|1,1
+"Carcinoma, Basosquamous",MESH|1,1
+Cerebellar Diseases,MESH|1,1
+Cerebral ischemia,MESH|1,1
+Chediak-Higashi Syndrome,MESH|1,1
+Choroid Diseases,MESH|1,1
+Citrullinemia,MESH|1,1
+Condylomata Acuminata,MESH|1,1
+Conjunctival Diseases,MESH|1,1
+"Corneal Dystrophy, Juvenile Epithelial of Meesmann",MESH|1,1
+Coronary Aneurysm,MESH|1,1
+Craniosynostoses,MESH|1,1
+Dilated Cardiomyopathy,MESH|1,1
+Ear Neoplasms,MESH|1,1
+Ebola virus disease,MESH|1,1
+"Echinococcosis, Hepatic",MESH|1,1
+"Encephalomyelitis, Acute Disseminated",MESH|1,1
+Gastric   Cancer,MESH|1,1
+Gliosarcoma,MESH|1,1
+Hashimoto   Thyroiditis,MESH|1,1
+Hemangiosarcoma,MESH|1,1
+Hernia,MESH|1,1
+"Hyperglycinemia, Nonketotic",MESH|1,1
+Hyperinsulinism,MESH|1,1
+Immunologic Deficiency Syndromes,MESH|1,1
+Inferior Wall Myocardial Infarction,MESH|1,1
+Intracranial  Aneurysm,MESH|1,1
+Klinefelter Syndrome,MESH|1,1
+"Leukemia, Lymphoid",MESH|1,1
+Maxillary Sinusitis,MESH|1,1
+Meniere Disease,MESH|1,1
+"Muscular Dystrophies, Limb-Girdle",MESH|1,1
+"Myositis, Inclusion Body",MESH|1,1
+Neuromuscular Junction Diseases,MESH|1,1
+Phobic Disorders,MESH|1,1
+Pleural Diseases,MESH|1,1
+"Pneumonia, Bacterial",MESH|1,1
+Prostate Cancer,MESH|1,1
+Rectal Diseases,MESH|1,1
+Rheumatic Fever,MESH|1,1
+Sertoli Cell-Only Syndrome,MESH|1,1
+Striatonigral Degeneration,MESH|1,1
+Synucleinopathies,MESH|1,1
+Tibial Neuropathy,MESH|1,1
+Tracheal Diseases,MESH|1,1
+Trypanosomiasis,MESH|1,1
+"Trypanosomiasis, African",MESH|1,1
+"Vaginosis, Bacterial",MESH|1,1
+Wiskott-Aldrich Syndrome,MESH|1,1
+Yellow Nail Syndrome,MESH|1,1
+acute promyelocytic leukemia,MESH|1,1
+Amelogenesis Imperfecta,MESH|2-4,4
+Cleft Lip,MESH|2-4,4
+Depressive Disorder,MESH|2-4,4
+Gaucher Disease,MESH|2-4,4
+Glycogen Storage Disease Type VI,MESH|2-4,4
+"Hearing Loss, Sensorineural",MESH|2-4,4
+"Hepatitis, Chronic",MESH|2-4,4
+Legg-Calve-Perthes Disease,MESH|2-4,4
+Mandibulofacial Dysostosis,MESH|2-4,4
+Primary biliary cirrhosis,MESH|2-4,4
+Pyelonephritis,MESH|2-4,4
+acute myeloid leukemia,MESH|2-4,4
+"Anemia, Iron-Deficiency",MESH|2-4,3
+Brucellosis,MESH|2-4,3
+Chronic  Kidney Disease,MESH|2-4,3
+Coronavirus Infections,MESH|2-4,3
+Cystitis,MESH|2-4,3
+"Cystitis, Interstitial",MESH|2-4,3
+Exanthema,MESH|2-4,3
+Fusariosis,MESH|2-4,3
+Hyperphosphatemia,MESH|2-4,3
+Learning Disabilities,MESH|2-4,3
+Lymphopenia,MESH|2-4,3
+"Neoplasms, Plasma Cell",MESH|2-4,3
+"Osteolysis, Essential",MESH|2-4,3
+"Spherocytosis, Hereditary",MESH|2-4,3
+Vitelliform Macular Dystrophy,MESH|2-4,3
+Amebiasis,MESH|2-4,2
+Aneurysm,MESH|2-4,2
+Autoimmune Diseases of the Nervous System,MESH|2-4,2
+Borderline Personality Disorder,MESH|2-4,2
+"Carcinoma, Mucoepidermoid",MESH|2-4,2
+"Cardiomyopathy, Hypertrophic, Familial",MESH|2-4,2
+Cholera,MESH|2-4,2
+Cleidocranial Dysplasia,MESH|2-4,2
+Diffuse large B-cell lymphoma,MESH|2-4,2
+Double Outlet Right Ventricle,MESH|2-4,2
+Endophthalmitis,MESH|2-4,2
+Environmental Illness,MESH|2-4,2
+Gastrinoma,MESH|2-4,2
+Head and neck squamous cell carcinoma,MESH|2-4,2
+Hemorrhoids,MESH|2-4,2
+Hepatopulmonary Syndrome,MESH|2-4,2
+Hirschsprung disease,MESH|2-4,2
+Hydatidiform Mole,MESH|2-4,2
+Hypoglycemia,MESH|2-4,2
+Hypothyroidism,MESH|2-4,2
+Intermittent Claudication,MESH|2-4,2
+Kawasaki disease,MESH|2-4,2
+Kidney Cortex Necrosis,MESH|2-4,2
+"Leukemia, Myeloid, Chronic, Atypical, BCR-ABL Negative",MESH|2-4,2
+"Malaria, Cerebral",MESH|2-4,2
+Ovarian carcinoma,MESH|2-4,2
+"Pancreatitis, Acute Hemorrhagic",MESH|2-4,2
+Peripartum Cardiomyopathy,MESH|2-4,2
+"Porphyria, Variegate",MESH|2-4,2
+Respiratory Insufficiency,MESH|2-4,2
+"Scleroderma, Diffuse",MESH|2-4,2
+alpha-Thalassemia,MESH|2-4,2
+Acute kidney injury,MESH|5-10,5
+Aortic Aneurysm,MESH|5-10,5
+Cytomegalovirus Infections,MESH|5-10,5
+Deficiency Diseases,MESH|5-10,5
+Fibromyalgia,MESH|5-10,5
+Giant Cell Arteritis,MESH|5-10,5
+Intestinal Atresia,MESH|5-10,5
+Miliaria,MESH|5-10,5
+Neuroleptic Malignant Syndrome,MESH|5-10,5
+"Obesity, Morbid",MESH|5-10,5

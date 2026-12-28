@@ -1,0 +1,14 @@
+{
+  "seed": 20261111,
+  "files": {
+    "auto_839_sample10_B.csv": 84,
+    "blockers_16_B.csv": 16,
+    "cancer_55_B.csv": 55,
+    "mapped_757_sample10_B.csv": 76,
+    "precision_99_B.csv": 99,
+    "tail_919_sample10_B.csv": 92,
+    "unmapped_208_sample10_B.csv": 21
+  },
+  "total_rows": 443,
+  "note": "~350 unique strings; some rows overlap across task sheets."
+}

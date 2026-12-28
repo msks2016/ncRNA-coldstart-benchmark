@@ -1,0 +1,123 @@
+{
+  "created_utc": "2026-11-08T13:41:31Z",
+  "purpose": "965-case mapping review and 55-row cancer/neoplasm adjudication (not split v1)",
+  "doid": {
+    "path": "data/raw/doid/doid.obo",
+    "version": "releases/2026-10-29",
+    "sha256": "b208a1bc910ba681f32c1c602e2a2d8c7ae6029d2f311fc9669f3fae30f09bc6"
+  },
+  "inputs": [
+    {
+      "path": "review_priority_95.csv",
+      "sha256": "c07e5b871953539b3970fa4434864ea1234904a58116fb36b426b7b6dd104e01",
+      "bytes": 213300
+    },
+    {
+      "path": "cancer_label_adjudication.csv",
+      "sha256": "a6c36b33035e8246bafa457dcc9ed1228a6e3931d9bc45c98f1f38067710a7e6",
+      "bytes": 6907
+    },
+    {
+      "path": "review_sample_200.csv",
+      "sha256": "783009f63281910976fb83d4ecd400cf5e4369dda7fe766782e4b45a6c06344c",
+      "bytes": 44764
+    },
+    {
+      "path": "data/interim/disease_mapping_v0.csv",
+      "sha256": "619b75f16f8e7f043c8537e9bfd6a04022e69bf29d6bbe49ee3a6660691d8b7e",
+      "bytes": 831051
+    }
+  ],
+  "outputs": [
+    {
+      "path": "data/curation/review_965_consolidated.csv",
+      "sha256": "7c9ddd32267b62541baf5cff4505a86ec8e8d602aedbf5b62a55b41b459b4ab6",
+      "bytes": 109763
+    },
+    {
+      "path": "data/curation/cancer_label_adjudication_reviewed.csv",
+      "sha256": "5f6c4dfca6086e9a3e9111ab78d541f11cd380b9be9fc8d91268d2cc145933ab",
+      "bytes": 16367
+    },
+    {
+      "path": "data/curation/review_965_changes.csv",
+      "sha256": "34e67c236388c7c457c2ba0c281f8dd4349525496a9e5ab2c1b6a9e228cd99e9",
+      "bytes": 18890
+    },
+    {
+      "path": "data/curation/review_965_ambiguous.csv",
+      "sha256": "e975ad20e642fe067609b0565b6937a7a4be65d9d0fa6e24e37a7baf0e58472d",
+      "bytes": 2447
+    },
+    {
+      "path": "data/curation/review_sample_200_reviewed.csv",
+      "sha256": "9e30957f070bf0e0a142d87fd01e3cf1f57c650c778d8336cb36b72c31b69f7b",
+      "bytes": 24500
+    },
+    {
+      "path": "data/curation/mapping_precision_reviewed.json",
+      "sha256": "24ed3d74a023f5edd2d5f3663863c1506da7fccf8ae56351d21bb68af3558d07",
+      "bytes": 602
+    },
+    {
+      "path": "docs/review_965_report.md",
+      "sha256": "a22fb10958457d979de35556670b8419f03394219b74fd47a02cfabdbc989535",
+      "bytes": 13796
+    },
+    {
+      "path": "docs/negative_policy_confirmation.md",
+      "sha256": "adf5d4d72e62f683b23c22abc1f596b9ba5efbe7c5cf5491be4c2d12a09ffd92",
+      "bytes": 3309
+    }
+  ],
+  "stats": {
+    "review_rows": 965,
+    "review_records": 65937,
+    "mapped_rows": 757,
+    "mapped_records": 60103,
+    "ambiguous_rows": 15,
+    "ambiguous_records": 367,
+    "unmapped_rows": 193,
+    "unmapped_records": 5467,
+    "relation_counts": {
+      "exact": 683,
+      "narrower": 22,
+      "broader": 52
+    },
+    "v0_mapped_rows": 674,
+    "v0_mapped_records": 58079,
+    "v0_unmapped_rows": 291,
+    "v0_mapped_same": 658,
+    "v0_mapped_corrected": 6,
+    "v0_mapped_to_ambiguous": 5,
+    "v0_mapped_to_unmapped": 5,
+    "v0_unmapped_newly_mapped": 93,
+    "v0_unmapped_newly_ambiguous": 10,
+    "v0_unmapped_still_unmapped": 188,
+    "cancer_rows": 55,
+    "cancer_decisions": {
+      "confirm_benign_neoplasm": 26,
+      "confirm_syndrome": 10,
+      "confirm_doid_cancer": 4,
+      "ambiguous": 2,
+      "confirm_precancerous": 4,
+      "confirm_not_cancer": 1,
+      "confirm_not_neoplasm": 7,
+      "remap_malignant": 1
+    },
+    "cancer_labels": {
+      "not_cancer": 48,
+      "DOID_cancer": 5,
+      "ambiguous": 2
+    },
+    "cancer_sensitivity": {
+      "MESH_C04_neoplasm": 46,
+      "not_C04": 9
+    }
+  },
+  "not_created": [
+    "splits/v1.0/",
+    "exports/coldstart_splits_v1.tar.gz"
+  ],
+  "reviewer_id": "dsh-ai-review-v1"
+}

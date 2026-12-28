@@ -1,0 +1,966 @@
+raw_disease_name,review_decision,review_doid,mapping_relation,review_notes,reviewer_id
+"Carcinoma, Hepatocellular",mapped,DOID:684,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Colorectal Neoplasms,mapped,DOID:9256,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+Breast Neoplasms,mapped,DOID:1612,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+Stomach Neoplasms,mapped,DOID:10534,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+"Carcinoma, Non-Small-Cell Lung",mapped,DOID:3908,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Esophageal Squamous Cell Carcinoma,mapped,DOID:3748,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Osteosarcoma,mapped,DOID:3347,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Glioma,mapped,DOID:0060108,narrower,Accepted from manual/curated mapping.,dsh-ai-review-v1
+Uterine Cervical Neoplasms,mapped,DOID:4362,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+Squamous Cell Carcinoma of Head and Neck,mapped,DOID:5520,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Prostatic Neoplasms,mapped,DOID:10283,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+Ovarian Neoplasms,mapped,DOID:2394,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+Osteoarthritis,mapped,DOID:8398,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Adenocarcinoma of Lung,mapped,DOID:3910,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Lung Neoplasms,mapped,DOID:1324,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+Urinary Bladder Neoplasms,mapped,DOID:11054,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+Atrial Fibrillation,mapped,DOID:0060224,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Carcinoma, Renal Cell",mapped,DOID:4450,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Glioblastoma,mapped,DOID:3068,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Colonic Neoplasms,mapped,DOID:219,narrower,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Alzheimer Disease,mapped,DOID:10652,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Pancreatic Carcinoma,mapped,DOID:4905,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Triple Negative Breast Neoplasms,mapped,DOID:0060081,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+Depression,mapped,DOID:1596,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Diabetes Mellitus, Type 2",mapped,DOID:9352,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Thyroid Cancer, Papillary",mapped,DOID:3969,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Melanoma,mapped,DOID:1909,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Diabetic Nephropathies,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Arthritis, Rheumatoid",mapped,DOID:7148,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Sepsis,mapped,DOID:0040085,narrower,DOID has bacterial sepsis; generic sepsis is broader (bacterial/fungal/viral).,dsh-ai-review-v1
+Inflammation,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Leukemia, Myeloid, Acute",mapped,DOID:9119,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Diabetes Mellitus,mapped,DOID:9351,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Atherosclerosis,mapped,DOID:1936,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Nasopharyngeal Carcinoma,mapped,DOID:9261,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Osteoporosis,mapped,DOID:11476,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Pre-Eclampsia,mapped,DOID:10591,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Myocardial Infarction,mapped,DOID:5844,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Ischemic Stroke,mapped,DOID:0051062,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Liver Neoplasms,mapped,DOID:3571,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+Coronary Artery Disease,mapped,DOID:3393,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Multiple Myeloma,mapped,DOID:9538,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Endometrial Neoplasms,mapped,DOID:1380,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+Pterygium,mapped,DOID:0002116,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Obesity,mapped,DOID:9970,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Gastric cancer,mapped,DOID:10534,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Parkinson Disease,mapped,DOID:14330,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Thyroid Neoplasms,mapped,DOID:1781,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+Cardiomyopathies,mapped,DOID:0050700,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Cholangiocarcinoma,mapped,DOID:4947,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Hepatocellular carcinoma,mapped,DOID:684,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Retinoblastoma,mapped,DOID:768,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Asthma,mapped,DOID:2841,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Spinal Cord Injuries,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Esophageal Neoplasms,mapped,DOID:5041,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+COVID-19,mapped,DOID:0080600,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Pancreatic Neoplasms,mapped,DOID:1793,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+"Diabetes Mellitus, Type 1",mapped,DOID:9744,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Polycystic Ovary Syndrome,mapped,DOID:11612,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Diabetic Retinopathy,mapped,DOID:8947,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Liver Cirrhosis,mapped,DOID:5082,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Pulmonary Disease, Chronic Obstructive",mapped,DOID:3083,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Heart Failure,mapped,DOID:6000,narrower,"DOID has no generic heart failure; congestive heart failure is the closest, narrower node.",dsh-ai-review-v1
+Acute Kidney Injury,mapped,DOID:3021,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Multiple Sclerosis,mapped,DOID:2377,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Non-alcoholic Fatty Liver Disease,mapped,DOID:0080208,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Acute Lung Injury,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Breast cancer,mapped,DOID:1612,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Myocardial Reperfusion Injury,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Colorectal cancer,mapped,DOID:9256,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Cardiomegaly,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Neuroblastoma,mapped,DOID:769,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Endometriosis,mapped,DOID:289,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Inflammatory Bowel Diseases,mapped,DOID:0050589,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Pulmonary Fibrosis,mapped,DOID:3770,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Carcinoma, Ovarian Epithelial",mapped,DOID:4001,broader,Accepted from manual/curated mapping.,dsh-ai-review-v1
+Cardiovascular Diseases,mapped,DOID:1287,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Tuberculosis,mapped,DOID:399,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Non-small cell lung cancer,mapped,DOID:3908,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Intervertebral Disc Degeneration,mapped,DOID:90,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Carcinoma, Pancreatic Ductal",mapped,DOID:3587,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Diabetes, Gestational",mapped,DOID:11714,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Nasopharyngeal carcinoma,mapped,DOID:9261,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Lymphoma, Large B-Cell, Diffuse",mapped,DOID:0050745,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+"Myocardial Infarction, Acute",mapped,DOID:9408,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Fibrosis,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Lupus Erythematosus, Systemic",mapped,DOID:9074,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Acquired Immunodeficiency Syndrome,mapped,DOID:635,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Brain Ischemia,mapped,DOID:2316,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Coronary Disease,mapped,DOID:3393,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Precursor Cell Lymphoblastic Leukemia-Lymphoma,mapped,DOID:9952,narrower,Generic precursor ALL/lymphoma umbrella; DOID acute lymphoblastic leukemia is the closest but narrower node.,dsh-ai-review-v1
+Neuralgia,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Periodontitis,mapped,DOID:824,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Hepatitis C,mapped,DOID:1883,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Hypertension,mapped,DOID:10763,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+psoriasis 1,mapped,DOID:0111286,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Laryngeal Neoplasms,ambiguous,,,DOID has larynx cancer and laryngeal benign neoplasm; broad neoplasm does not license either.,dsh-ai-review-v1
+"Fibrosis, Renal",mapped,DOID:0050855,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Schizophrenia,mapped,DOID:5419,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Carcinoma, Endometrioid",mapped,DOID:2871,broader,Target is the broader endometrial carcinoma; source specifies endometrioid histology.,dsh-ai-review-v1
+Reperfusion Injury,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Pneumonia,mapped,DOID:552,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Bladder cancer,mapped,DOID:11054,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Gallbladder Neoplasms,mapped,DOID:3121,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+"Hypertension, Pulmonary",mapped,DOID:6432,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Mouth Neoplasms,unmapped,,,DOID has no generic mouth neoplasm; vestibule of mouth cancer (DOID:9188) is too specific.,dsh-ai-review-v1
+"Hepatitis B, Chronic",mapped,DOID:2043,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Reperfusion Injury, Cerebral Ischemia",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Pulmonary Arterial Hypertension,mapped,DOID:6432,broader,Accepted from manual/curated mapping.,dsh-ai-review-v1
+"Leukemia, Lymphocytic, Chronic, B-Cell",mapped,DOID:1040,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Sjogren's Syndrome,mapped,DOID:12894,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Metabolic Diseases,mapped,DOID:0014667,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Infertility,mapped,DOID:5223,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Angelman Syndrome,mapped,DOID:1932,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Hypoxia-Ischemia, Brain",mapped,DOID:2316,broader,Accepted from manual/curated mapping.,dsh-ai-review-v1
+Pancreatitis,mapped,DOID:4989,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Wounds and Injuries,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Ovarian cancer,mapped,DOID:2394,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Brain Injuries, Traumatic",mapped,DOID:0081292,exact,Accepted from manual/curated mapping.,dsh-ai-review-v1
+Femur Head Necrosis,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Leukemia,mapped,DOID:1240,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Leukemia, Myelogenous, Chronic, BCR-ABL Positive",mapped,DOID:0081088,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Prostate cancer,mapped,DOID:10283,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Pneumonia, Mycoplasma",mapped,DOID:13276,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Pituitary Neoplasms,mapped,DOID:1785,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+"Aortic Aneurysm, Abdominal",mapped,DOID:7693,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Cardiotoxicity,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Esophageal squamous cell carcinoma,mapped,DOID:3748,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Wilms Tumor,mapped,DOID:2154,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Premature Birth,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Oral squamous cell carcinoma,mapped,DOID:0050866,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Myocardial Ischemia,mapped,DOID:3393,broader,DOID synonym; coronary artery disease is the broader underlying disease.,dsh-ai-review-v1
+Vascular Diseases,mapped,DOID:178,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Hepatitis B,mapped,DOID:2043,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Brain Injuries,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Keloid,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Liver Diseases,mapped,DOID:409,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Small Cell Lung Carcinoma,mapped,DOID:5409,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Cervical cancer,mapped,DOID:4362,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Fetal Growth Retardation,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Kidney Diseases,mapped,DOID:557,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Liver Injury,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Rhinitis, Allergic",mapped,DOID:4481,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Uveal melanoma,mapped,DOID:6039,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Cognition Disorders,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Lung adenocarcinoma,mapped,DOID:3910,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Neurodegenerative Diseases,mapped,DOID:1289,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Hepatoblastoma,mapped,DOID:687,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Papillary thyroid carcinoma,mapped,DOID:3969,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Heart Diseases,mapped,DOID:114,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Hypoxia,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Respiratory Distress Syndrome,mapped,DOID:11394,narrower,DOID has adult and newborn RDS; the raw string is generic. Narrower mapping to adult RDS.,dsh-ai-review-v1
+Bone Diseases,mapped,DOID:0080001,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Fatty Liver,mapped,DOID:9452,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Colitis,mapped,DOID:0060180,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Depressive Disorder, Major",mapped,DOID:1470,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Osteoporosis, Postmenopausal",mapped,DOID:11476,broader,DOID has osteoporosis; postmenopausal form is a subset.,dsh-ai-review-v1
+"Muscular Dystrophy, Duchenne",mapped,DOID:11723,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Hyperglycemia,mapped,DOID:4195,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Stroke,mapped,DOID:0051061,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Lung Injury,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Acute Coronary Syndrome,mapped,DOID:3393,broader,DOID coronary artery disease is the broader underlying disease; no ACS node.,dsh-ai-review-v1
+lung squamous cell carcinoma,mapped,DOID:3907,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Cerebral Hemorrhage,mapped,DOID:0051063,broader,DOID hemorrhagic stroke is the broader category; no cerebral hemorrhage node.,dsh-ai-review-v1
+"Renal Insufficiency, Chronic",mapped,DOID:784,exact,Chronic renal insufficiency = chronic kidney disease in DOID.,dsh-ai-review-v1
+gastric adenocarcinoma,mapped,DOID:3717,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Head and Neck Neoplasms,mapped,DOID:11934,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+Insulin Resistance,ambiguous,,,"DOID:9352 type 2 diabetes has insulin resistance as a synonym, but the concepts differ; no generic insulin resistance node.",dsh-ai-review-v1
+Epilepsy,mapped,DOID:1826,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Glaucoma,mapped,DOID:1686,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Infertility, Male",mapped,DOID:12336,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Burns,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Crohn Disease,mapped,DOID:8778,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Nerve Degeneration,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Mucocutaneous Lymph Node Syndrome,mapped,DOID:13378,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Dehydration,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+pancreatic adenocarcinoma,mapped,DOID:4074,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Abortion, Habitual",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Cartilage Diseases,mapped,DOID:1222,exact,DOID cartilage disease.,dsh-ai-review-v1
+Diabetic Cardiomyopathies,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Macular Degeneration,mapped,DOID:4448,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Hyperlipidemias,mapped,DOID:1168,narrower,DOID has only familial hyperlipidemia; generic source maps to a narrower node.,dsh-ai-review-v1
+Lupus Nephritis,mapped,DOID:0080162,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Myelodysplastic Syndromes,mapped,DOID:0050908,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+ankylosing spondylitis 1,mapped,DOID:0080603,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Carcinoma, Squamous Cell, Cutaneous",mapped,DOID:3151,exact,Cutaneous squamous cell carcinoma = DOID skin squamous cell carcinoma.,dsh-ai-review-v1
+Norrie disease,mapped,DOID:0060844,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Plaque, Atherosclerotic",mapped,DOID:1936,broader,DOID has atherosclerosis; atherosclerotic plaque is a lesion-level subset.,dsh-ai-review-v1
+"Scleroderma, Systemic",mapped,DOID:418,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+hereditary diffuse gastric cancer,mapped,DOID:0080764,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Intracranial Aneurysm,mapped,DOID:10941,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Muscular Atrophy,mapped,DOID:767,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Venous Thrombosis,mapped,DOID:0060903,broader,DOID has thrombosis; venous site is a subset.,dsh-ai-review-v1
+"Prostatic Neoplasms, Castration-Resistant",mapped,DOID:0080909,exact,"Accepted; DOID node shares the MeSH xref. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+Subarachnoid Hemorrhage,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Fractures, Bone",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Rectal Neoplasms,mapped,DOID:1993,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+"Sleep Apnea, Obstructive",mapped,DOID:0050848,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Chemical and Drug Induced Liver Injury,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Dermatitis, Atopic",mapped,DOID:3310,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Lung cancer,mapped,DOID:1324,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Myocarditis,mapped,DOID:820,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+high grade glioma,mapped,DOID:3070,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+pancreatic ductal adenocarcinoma,mapped,DOID:3498,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Amyotrophic Lateral Sclerosis,mapped,DOID:332,exact,Multiple DOID aliases; exact primary-name rule wins.,dsh-ai-review-v1
+"Carcinoma, Squamous Cell",mapped,DOID:1749,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Osteoarthritis, Knee",mapped,DOID:8398,broader,DOID has osteoarthritis; knee site is a subset.,dsh-ai-review-v1
+"Cicatrix, Hypertrophic",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Glomerulonephritis, IGA",mapped,DOID:2986,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Kidney Failure, Chronic",mapped,DOID:784,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Neurotoxicity Syndromes,unmapped,,,"DOID has toxic encephalopathy, a narrower manifestation; no syndrome-level concept.",dsh-ai-review-v1
+"Reperfusion Injury, Renal Ischemia",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Sarcopenia,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Brain Neoplasms,mapped,DOID:1319,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+Cataract,mapped,DOID:83,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Cystic Fibrosis,mapped,DOID:1485,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Medulloblastoma,mapped,DOID:0050902,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Precancerous Conditions,unmapped,,,DOID has no generic precancerous-conditions node.,dsh-ai-review-v1
+Retinal Diseases,mapped,DOID:5679,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Cerebrovascular Disorders,mapped,DOID:6713,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+"Influenza, Human",mapped,DOID:8469,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Thyroid cancer,mapped,DOID:1781,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+cervical squamous cell carcinoma,mapped,DOID:3744,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Bipolar Disorder,mapped,DOID:3312,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Preeclampsia,mapped,DOID:10591,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Systemic lupus erythematosus,mapped,DOID:9074,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Acute myeloid leukemia,mapped,DOID:9119,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Colon cancer,mapped,DOID:219,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Diabetic Neuropathies,mapped,DOID:9743,broader,DOID diabetic neuropathy is the generic parent of diabetic polyneuropathy; autonomic form is separate.,dsh-ai-review-v1
+Nervous System Diseases,mapped,DOID:863,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Pancreatic ductal adenocarcinoma,mapped,DOID:3498,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Epilepsy, Temporal Lobe",mapped,DOID:3328,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Essential Hypertension,mapped,DOID:10825,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Mesothelioma, Malignant",mapped,DOID:1790,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Tuberculosis, Pulmonary",mapped,DOID:2957,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Arthritis, Gouty",mapped,DOID:13189,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Carcinoma, Ductal, Breast",mapped,DOID:3007,exact,DOID breast ductal carcinoma.,dsh-ai-review-v1
+"Cardiomyopathy, Hypertrophic",mapped,DOID:11984,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Celiac Disease,mapped,DOID:10608,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Diabetic Foot,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Immune System Diseases,mapped,DOID:2914,exact,Plural/singular variant of DOID immune system disease.,dsh-ai-review-v1
+Lymphoma,mapped,DOID:0060058,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Neurotic Disorders,mapped,DOID:4964,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Skin Neoplasms,ambiguous,,,DOID has skin benign neoplasm (DOID:3165) and skin cancer (DOID:4159); broad Neoplasms does not license either.,dsh-ai-review-v1
+tongue squamous cell carcinoma,mapped,DOID:0050865,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Renal cell carcinoma,mapped,DOID:4450,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Testicular Germ Cell Tumor,ambiguous,,,DOID has pure (DOID:4087) and mixed (DOID:4743) testicular germ-cell tumors; no generic node.,dsh-ai-review-v1
+Anxiety Disorders,mapped,DOID:2030,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Autoimmune Diseases,mapped,DOID:417,exact,Plural/singular variant of DOID autoimmune disease.,dsh-ai-review-v1
+Carotid Stenosis,mapped,DOID:13001,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Hypertrophy,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Lymphoma, B-Cell",mapped,DOID:707,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Prostatic Hyperplasia,mapped,DOID:2883,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+"Aortic Aneurysm, Thoracic",mapped,DOID:14004,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Behcet Syndrome,mapped,DOID:13241,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Chronic Periodontitis,mapped,DOID:824,broader,DOID has periodontitis; chronic periodontitis is a narrower clinical form.,dsh-ai-review-v1
+Down Syndrome,mapped,DOID:14250,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Heart Injuries,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Hemangioma,mapped,DOID:255,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Nasopharyngeal Neoplasms,mapped,DOID:9261,exact,"Accepted; DOID node shares the MeSH xref. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+Neurogenic Inflammation,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+ST Elevation Myocardial Infarction,mapped,DOID:5844,broader,DOID has myocardial infarction; STEMI is a subtype.,dsh-ai-review-v1
+Thrombocytopenia,mapped,DOID:1588,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+esophagus adenocarcinoma,mapped,DOID:4914,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Aortic Valve Disease,mapped,DOID:62,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Arthritis,mapped,DOID:848,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Asthenozoospermia,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Atrial Premature Complexes,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Cardiomyopathy, Dilated",mapped,DOID:12930,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Dengue,mapped,DOID:12205,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Lung Diseases,mapped,DOID:850,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Mitochondrial Diseases,mapped,DOID:700,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+"Thyroid Carcinoma, Anaplastic",mapped,DOID:0080522,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Adrenocortical Carcinoma,mapped,DOID:3948,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Aortic Valve Insufficiency,mapped,DOID:57,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Duane Retraction Syndrome,mapped,DOID:12557,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Intervertebral disc degeneration,mapped,DOID:90,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Osteochondritis Dissecans,mapped,DOID:84,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Precursor T-Cell Lymphoblastic Leukemia-Lymphoma,mapped,DOID:5603,exact,WHO precursor T-lymphoblastic leukemia/lymphoma corresponds to T-cell acute lymphoblastic leukemia in DOID.,dsh-ai-review-v1
+Dmd-Associated Dilated Cardiomyopathy,mapped,DOID:0110461,exact,DOID synonym DMD-related dilated cardiomyopathy.,dsh-ai-review-v1
+Gastrointestinal Neoplasms,mapped,DOID:3119,exact,"Accepted; DOID node shares the MeSH xref. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+Gout,mapped,DOID:13189,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Ischemia,mapped,DOID:326,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Neoplasms,ambiguous,,,DOID exact aliases include disease of cellular proliferation (DOID:14566) and cancer (DOID:162); no unique choice.,dsh-ai-review-v1
+"Sarcoma, Ewing",mapped,DOID:3369,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Triple negative breast cancer,mapped,DOID:0060081,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Arthritis, Psoriatic",mapped,DOID:9008,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Bronchopulmonary Dysplasia,mapped,DOID:11650,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Cervical Intraepithelial Neoplasia,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Diabetic retinopathy,mapped,DOID:8947,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Intestinal Diseases,mapped,DOID:5295,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Migraine Disorders,mapped,DOID:6364,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Pancreatic cancer,mapped,DOID:1793,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Syphilis,mapped,DOID:4166,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Vascular Calcification,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Corneal dystrophy, epithelial basement membrane",mapped,DOID:0060447,exact,DOID primary is epithelial basement membrane dystrophy.,dsh-ai-review-v1
+Familial Mediterranean Fever,mapped,DOID:2987,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Ovarian Neoplasms, High-Grade Serous",mapped,DOID:0050933,broader,DOID ovarian serous carcinoma is broader than the high-grade serous subtype.,dsh-ai-review-v1
+Pituitary Diseases,mapped,DOID:53,exact,DOID primary is pituitary gland disease.,dsh-ai-review-v1
+Pregnancy Complications,unmapped,,,DOID placenta disease (DOID:780) is not equivalent to pregnancy complications.,dsh-ai-review-v1
+Adenomyosis,mapped,DOID:288,broader,DOID synonym; clinically distinct but historically endometriosis interna. Excluded from strict DOID by broader relation.,dsh-ai-review-v1
+Attention Deficit Disorder with Hyperactivity,mapped,DOID:1094,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Autism Spectrum Disorder,mapped,DOID:0060041,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Biliary Tract Neoplasms,mapped,DOID:4607,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+Epstein-Barr Virus Infections,mapped,DOID:2938,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+"Heart Defects, Congenital",mapped,DOID:1682,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Instent Restenosis,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Intervertebral disc disease,mapped,DOID:90,narrower,DOID has degenerative disc disease; raw term is broader than the degenerative subset.,dsh-ai-review-v1
+Irritable Bowel Syndrome,mapped,DOID:9778,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Mastitis,mapped,DOID:10690,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Rheumatoid arthritis,mapped,DOID:7148,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Venous Thromboembolism,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+late onset Parkinson's disease,mapped,DOID:0060892,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+salivary gland adenoid cystic carcinoma,mapped,DOID:4866,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Alzheimer's disease,mapped,DOID:10652,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Chordoma,mapped,DOID:3302,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Enterocolitis, Necrotizing",mapped,DOID:8677,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Gastric carcinoma,mapped,DOID:5517,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Glomerulonephritis, Membranous",mapped,DOID:10976,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Hirschsprung Disease,mapped,DOID:10487,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Meningioma,mapped,DOID:3565,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Myasthenia Gravis,mapped,DOID:437,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Nasal Polyps,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Pediatric Obesity,mapped,DOID:9970,broader,DOID has obesity; pediatric age is a qualifier.,dsh-ai-review-v1
+Psoriasis,mapped,DOID:8893,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Ventricular Premature Complexes,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Burkitt Lymphoma,mapped,DOID:8584,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Cerebral Infarction,mapped,DOID:3526,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Hamartoma Syndrome, Multiple",mapped,DOID:6457,exact,DOID synonym multiple hamartoma syndrome for Cowden syndrome.,dsh-ai-review-v1
+Laryngeal squamous cell carcinoma,mapped,DOID:2876,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Multiple myeloma,mapped,DOID:9538,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Neonatal Sepsis,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Prediabetic State,mapped,DOID:11716,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+nonpapillary renal cell carcinoma,mapped,DOID:0050387,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Encephalomyelitis, Autoimmune, Experimental",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Huntington Disease,mapped,DOID:12858,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Mycosis Fungoides,mapped,DOID:8691,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Oral mucosal melanoma,mapped,DOID:0050929,broader,DOID has mucosal melanoma; oral mucosa is a narrower site.,dsh-ai-review-v1
+Periodontal Diseases,mapped,DOID:3388,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+stomach carcinoma,mapped,DOID:5517,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Ataxia Neuropathy Spectrum,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Azoospermia,mapped,DOID:14227,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Coronary artery disease,mapped,DOID:3393,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Mental Disorders,mapped,DOID:150,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+"Abortion, Spontaneous",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Choroidal Neovascularization,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Dementia, Vascular",mapped,DOID:8725,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Hemoglobinuria, Paroxysmal",mapped,DOID:0060284,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Oligospermia,mapped,DOID:14228,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Osteoporosis-pseudoglioma syndrome,mapped,DOID:0060849,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Ovarian endometriosis,mapped,DOID:11432,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Post-Concussion Syndrome,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Skin Diseases,mapped,DOID:37,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Uterine leiomyoma,mapped,DOID:13223,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Alcoholism,mapped,DOID:0050741,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Clear cell renal cell carcinoma,mapped,DOID:4467,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Diabetic Macroangiopathy,mapped,DOID:11713,broader,DOID diabetic angiopathy is the broader category; macroangiopathy is a subtype.,dsh-ai-review-v1
+Endometrial Hyperplasia,mapped,DOID:0080365,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Hypertension, Pregnancy-Induced",ambiguous,,,DOID has pre-eclampsia but no generic pregnancy-induced hypertension; gestational hypertension/pre-eclampsia are distinct.,dsh-ai-review-v1
+"Ichthyosis, Lamellar",mapped,DOID:0060655,broader,Target is the broader autosomal recessive congenital ichthyosis group.,dsh-ai-review-v1
+"Leukemia, Myeloid",mapped,DOID:8692,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Lymphoma, Mantle-Cell",mapped,DOID:0050746,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Lymphoma, Non-Hodgkin",mapped,DOID:0060060,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Memory Disorders,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Pancreatitis, Chronic",mapped,DOID:0051065,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Peripheral Nerve Injuries,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Pulmonary Embolism,mapped,DOID:9477,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Tuberous Sclerosis,mapped,DOID:13515,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+limb ischemia,mapped,DOID:0050852,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Carcinoma,mapped,DOID:305,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Cerebral Infarction, Acute",mapped,DOID:3526,broader,DOID has cerebral infarction; acute presentation is a narrower qualifier.,dsh-ai-review-v1
+Diabetic Angiopathies,mapped,DOID:11713,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Endometritis,mapped,DOID:1002,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Gastrointestinal Stromal Tumors,mapped,DOID:9253,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+"Glaucoma, Open-Angle",mapped,DOID:1067,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Hematologic Neoplasms,mapped,DOID:2531,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+Metabolic Associated Fatty Liver  Disease,mapped,DOID:0080208,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Muscular Diseases,mapped,DOID:0080000,exact,Corrected from myopathy to the generic muscular disease node.,dsh-ai-review-v1
+Necrobiotic Disorders,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Necrosis,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Nephritis, Interstitial",mapped,DOID:1063,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Obesity, Maternal",mapped,DOID:9970,broader,DOID has obesity; maternal status is a qualifier.,dsh-ai-review-v1
+Polycystic ovary syndrome,mapped,DOID:11612,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Pulmonary tuberculosis,mapped,DOID:2957,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Severe Acute Respiratory Syndrome,mapped,DOID:2945,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Thyroid Nodule,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Tongue squamous cell carcinoma,mapped,DOID:0050865,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Uterine Cervical Diseases,mapped,DOID:2253,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Zika Virus Infection,ambiguous,,,DOID has Zika fever (DOID:0060478) and congenital Zika syndrome (DOID:0080180); no generic infection node.,dsh-ai-review-v1
+acute asthma,mapped,DOID:0080810,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Anemia, Aplastic",mapped,DOID:12449,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Aortic Dissection,mapped,DOID:0080685,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Atrophy,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Carotid Artery Diseases,mapped,DOID:3407,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Cognitive Dysfunction,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Drug Hypersensitivity,mapped,DOID:0060500,narrower,DOID has drug allergy; drug hypersensitivity is broader than allergy alone.,dsh-ai-review-v1
+Esophageal cancer,mapped,DOID:5041,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Familial Primary Pulmonary Hypertension,mapped,DOID:14557,broader,DOID has primary pulmonary hypertension; familial form is a subset.,dsh-ai-review-v1
+"Heart Failure, Chronic",mapped,DOID:6000,narrower,DOID has congestive heart failure; chronic heart failure is broader than the CHF node.,dsh-ai-review-v1
+Herpes Simplex,mapped,DOID:8566,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Kidney Neoplasms,mapped,DOID:263,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+"Lichen Planus, Oral",mapped,DOID:9201,broader,DOID has lichen planus; oral site is a subset.,dsh-ai-review-v1
+Lung squamous cell carcinoma,mapped,DOID:3907,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Opitz GBBB Syndrome, X-Linked",mapped,DOID:0080697,broader,DOID has Opitz GBBB syndrome; X-linked form is a subset.,dsh-ai-review-v1
+Peripheral Arterial Disease,mapped,DOID:0050830,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Testicular Diseases,mapped,DOID:2519,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+familial temporal lobe epilepsy 3,mapped,DOID:0060750,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Acute ischemic stroke,mapped,DOID:0051062,broader,DOID has ischemic stroke; acute qualifier is narrower.,dsh-ai-review-v1
+Aicardi-Goutieres syndrome 5,mapped,DOID:0061359,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Critical Illness,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Disease,mapped,DOID:4,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Hyperparathyroidism, Primary",mapped,DOID:11202,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Leukemia, Promyelocytic, Acute",mapped,DOID:0060318,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+"Multiple Sclerosis, Relapsing-Remitting",mapped,DOID:2378,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Neurofibromatosis 1,mapped,DOID:0111253,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Rhabdomyosarcoma,mapped,DOID:3247,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Teratoma,mapped,DOID:3307,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Autistic Disorder,mapped,DOID:12849,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Developmental Disabilities,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Diabetes Complications,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Endomyocardial Fibrosis,mapped,DOID:12932,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Graves Ophthalmopathy,mapped,DOID:0081120,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Neoplasm Metastasis,unmapped,,,No generic metastatic-neoplasm node in DOID.,dsh-ai-review-v1
+"Neoplasms, Germ Cell and Embryonal",mapped,DOID:3095,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+Neuroendocrine Tumors,mapped,DOID:169,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Osteochondrodysplasias,mapped,DOID:2256,exact,DOID osteochondrodysplasia.,dsh-ai-review-v1
+Papillomavirus Infections,mapped,DOID:11166,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Radiation Injuries,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Reperfusion Injury, Hepatic Ischemia",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Sciatic Neuropathy,mapped,DOID:11446,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Thrombosis,mapped,DOID:0060903,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Thyroid cancer, medullary",mapped,DOID:3973,exact,DOID primary is medullary thyroid carcinoma.,dsh-ai-review-v1
+Type 2 diabetes mellitus,mapped,DOID:9352,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Azoospermia, Nonobstructive",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Carcinoma, Basal Cell",mapped,DOID:2513,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Choriocarcinoma,mapped,DOID:3594,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Colorectal   Adenocarcinoma,mapped,DOID:0050861,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Dry Eye Syndromes,mapped,DOID:10140,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+"Encephalitis, Japanese",mapped,DOID:10844,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Fibrosis, Atrial",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Graft vs Host Disease,mapped,DOID:0081267,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Hypercholesterolemia,mapped,DOID:13810,narrower,DOID has familial hypercholesterolemia; generic hypercholesterolemia is broader.,dsh-ai-review-v1
+Leigh Disease,mapped,DOID:3652,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Malaria,mapped,DOID:12365,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Nasopharyngitis,mapped,DOID:10460,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Parathyroid Neoplasms,mapped,DOID:1540,narrower,Source is a broad neoplasm; DOID node is malignant parathyroid carcinoma. Narrower relation.,dsh-ai-review-v1
+Proliferative vitreoretinopathy,mapped,DOID:9719,narrower,"DOID synonym; the node is the neovascular inflammatory subtype, narrower than generic PVR.",dsh-ai-review-v1
+Pulpitis,mapped,DOID:11121,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Sveinsson Chorioretinal Atrophy,mapped,DOID:0111228,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Tongue Neoplasms,mapped,DOID:8649,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+bladder urothelial carcinoma,mapped,DOID:4006,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+familial febrile seizures 1,mapped,DOID:0111307,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+ovarian carcinoma,mapped,DOID:4001,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Aspergillosis,mapped,DOID:13564,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Dermatomyositis,mapped,DOID:10223,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Ependymoma,ambiguous,,,"DOID has benign, myxopapillary and papillary ependymoma; no generic ependymoma node.",dsh-ai-review-v1
+"Gastritis, Atrophic",mapped,DOID:8929,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Intrahepatic Cholestasis of Pregnancy,mapped,DOID:0070227,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Leukemia, Acute",mapped,DOID:12603,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Lung Diseases, Interstitial",mapped,DOID:3082,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Muscular Dystrophies,mapped,DOID:9884,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Nager acrofacial dysostosis,mapped,DOID:5768,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Porcine Reproductive and Respiratory Syndrome,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Retinal Degeneration,mapped,DOID:8466,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Retinitis,mapped,DOID:3612,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Squamous Intraepithelial Lesions,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Vitreoretinopathy, Proliferative",mapped,DOID:9719,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+beta-Thalassemia,mapped,DOID:12241,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+isolated cleft palate,mapped,DOID:0110213,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"spondyloepimetaphyseal dysplasia, Strudwick type",mapped,DOID:0080028,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Alopecia,mapped,DOID:987,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Anodontia,mapped,DOID:13714,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Arteriosclerosis Obliterans,mapped,DOID:5160,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Bulimia Nervosa,mapped,DOID:12129,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Central Nervous System Neoplasms,mapped,DOID:3620,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+Cholestasis,mapped,DOID:13580,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Chondrosarcoma,mapped,DOID:3371,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Cicatrix,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Cleft Palate,mapped,DOID:674,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Community-Acquired Pneumonia,mapped,DOID:552,broader,DOID has pneumonia; community-acquired is a qualifier.,dsh-ai-review-v1
+Coronary Stenosis,mapped,DOID:4248,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Enterovirus Infections,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Heart Arrest,mapped,DOID:0060319,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+"Heart Septal Defects, Ventricular",mapped,DOID:1657,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+"Hepatitis C, Chronic",mapped,DOID:1883,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Hodgkin Disease,mapped,DOID:8567,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Inflammatory response,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Intracranial aneurysm,mapped,DOID:10941,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Iron Metabolism Disorders,mapped,DOID:2351,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+"Keratitis, Herpetic",mapped,DOID:0080158,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Leiomyoma,mapped,DOID:127,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Liver cancer,mapped,DOID:3571,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Lymphoma, T-Cell, Cutaneous",mapped,DOID:0060061,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Mesothelioma,mapped,DOID:1790,narrower,"Corrected from benign mesothelioma (DOID:2645) to malignant mesothelioma. Generic term can include benign, hence narrower.",dsh-ai-review-v1
+Moyamoya Disease,mapped,DOID:13099,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Multiple System Atrophy,mapped,DOID:4752,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Neoplasms, Multiple Primary",unmapped,,,"A multiplicity modifier, not a disease entity; no DOID node.",dsh-ai-review-v1
+Nephrotic Syndrome,mapped,DOID:1184,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Netherton Syndrome,mapped,DOID:0050474,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Osteonecrosis,mapped,DOID:10159,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Pancreatic Diseases,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Postoperative Cognitive Complications,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Primary Graft Dysfunction,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Primary Ovarian Insufficiency,mapped,DOID:5426,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Sarcoma,mapped,DOID:1115,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Schistosomiasis,mapped,DOID:1395,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Seizures,unmapped,,,DOID has no generic seizure concept; visual epilepsy (DOID:11832) is not equivalent.,dsh-ai-review-v1
+Silicotuberculosis,mapped,DOID:10325,broader,DOID synonym; target captures silicosis but not tuberculosis.,dsh-ai-review-v1
+Spinal Cord Ischemia,mapped,DOID:326,broader,No spinal-cord-specific ischemia node; mapped to generic ischemia (DOID:326).,dsh-ai-review-v1
+"Substance Abuse, Intravenous",mapped,DOID:302,broader,DOID has substance abuse; intravenous route is a qualifier.,dsh-ai-review-v1
+Vitiligo,mapped,DOID:12306,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+acute myocardial infarction,mapped,DOID:9408,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+osteogenesis imperfecta type 1,mapped,DOID:0110334,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+uterine corpus endometrial carcinoma,mapped,DOID:0050939,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Adenocarcinoma, Follicular",mapped,DOID:3962,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Age-related cataract,mapped,DOID:9669,exact,Age-related cataract = senile cataract in DOID.,dsh-ai-review-v1
+Alveolar echinococcosis,mapped,DOID:12148,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Ameloblastoma,mapped,DOID:0050894,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Anovulation,mapped,DOID:3781,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Arthritis, Juvenile",mapped,DOID:676,exact,DOID juvenile idiopathic arthritis carries juvenile rheumatoid arthritis synonyms.,dsh-ai-review-v1
+Benign Paroxysmal Positional Vertigo,mapped,DOID:13941,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Biliary Atresia,mapped,DOID:13608,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Central Nervous System, Non-Infectious",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Coronary Occlusion,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Digestive System Neoplasms,mapped,DOID:3119,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+Drug-Induced Kidney Injury,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Dyslipidemias,mapped,DOID:3146,broader,DOID has lipid metabolism disorder; dyslipidemia is the broader clinical term.,dsh-ai-review-v1
+Ear Diseases,mapped,DOID:2742,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Erectile Dysfunction,mapped,DOID:1875,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Hemangioma, Cavernous",mapped,DOID:483,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Hepatitis E,mapped,DOID:4411,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Hypertrophy, Left Ventricular",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Hypopharyngeal carcinoma,mapped,DOID:8533,exact,DOID hypopharynx cancer.,dsh-ai-review-v1
+Kidney Calculi,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Leukemia, Biphenotypic, Acute",mapped,DOID:9953,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+"Leukemia-Lymphoma, Adult T-Cell",mapped,DOID:0050523,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Liver Diseases, Alcoholic",mapped,DOID:0070658,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Myopia,mapped,DOID:11830,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Non-obstructive azoospermia,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Oral Submucous Fibrosis,mapped,DOID:5773,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Ovarian Diseases,mapped,DOID:1100,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Pars Planitis,mapped,DOID:12731,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Peritoneal Fibrosis,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Pleural Effusion, Malignant",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Rift Valley Fever,mapped,DOID:1328,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Sars-Cov-2 Vaccination Breakthrough Infections,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Sexually Transmitted Diseases,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Shock, Hemorrhagic",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Siderosis,mapped,DOID:10328,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Tetralogy of Fallot,mapped,DOID:6419,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+prostate carcinoma,mapped,DOID:10286,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+AIDS-Related Complex,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Acute Stanford type A aortic dissection,mapped,DOID:0080685,broader,DOID has aortic dissection; Stanford type A is a narrower classification.,dsh-ai-review-v1
+Adenomatous Polyposis Coli,mapped,DOID:0050424,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Allergic Inflammation,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Aortic Valve Stenosis,mapped,DOID:1712,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Arrhythmias, Cardiac",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Arrhythmogenic Right Ventricular Dysplasia,mapped,DOID:0050431,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Arteriovenous Fistula,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Cancer Pain,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Carcinoma, Transitional Cell",mapped,DOID:2671,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Chronic Rhinosinusitis With Nasal Polyps,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Chronic hepatitis B,mapped,DOID:2043,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Chronic myeloid leukemia,mapped,DOID:8552,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Cranial Nerve Injuries,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Cumulative Trauma Disorders,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Demyelinating Diseases,mapped,DOID:3213,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Echinococcosis,mapped,DOID:1496,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Gestational diabetes mellitus,mapped,DOID:11714,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Heart failure,mapped,DOID:6000,narrower,"DOID has no generic heart failure; congestive heart failure is the closest, narrower node.",dsh-ai-review-v1
+Hemophilia A,mapped,DOID:12134,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Hepatitis, Autoimmune",mapped,DOID:2048,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Hernias, Diaphragmatic, Congenital",mapped,DOID:3827,exact,DOID congenital diaphragmatic hernia.,dsh-ai-review-v1
+Implantation Failure,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Infertility, Female",mapped,DOID:5223,broader,DOID has infertility; female infertility is a subset.,dsh-ai-review-v1
+Iris Diseases,mapped,DOID:240,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Lewy Body Disease,mapped,DOID:12217,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Mixed Connective Tissue Disease,mapped,DOID:3492,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Multiple sclerosis,mapped,DOID:2377,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Muscular Dystrophy, Facioscapulohumeral",mapped,DOID:11727,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Nonfunctioning pituitary adenomas,mapped,DOID:5715,exact,DOID functionless pituitary adenoma.,dsh-ai-review-v1
+Osteomyelitis,mapped,DOID:1019,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Osteoporotic Fractures,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Ovarian Failure, Premature",mapped,DOID:5426,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Penile Neoplasms,mapped,DOID:11615,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+Peritoneal Neoplasms,mapped,DOID:1725,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+Polymyositis,mapped,DOID:0080745,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Shock, Septic",unmapped,,,DOID has toxic shock syndrome but no septic shock; the concepts are not equivalent.,dsh-ai-review-v1
+"Stress Disorders, Post-Traumatic",mapped,DOID:2055,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Testicular Neoplasms,mapped,DOID:2998,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+"Thrombocythemia, Essential",mapped,DOID:2224,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Uterine Diseases,mapped,DOID:345,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Uveitis,mapped,DOID:13141,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Varicose Veins,mapped,DOID:799,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Virus Diseases,mapped,DOID:934,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+esophageal carcinoma,mapped,DOID:1107,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+non-alcoholic steatohepatitis,mapped,DOID:0080547,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Acute Liver Injury,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Alopecia Areata,mapped,DOID:986,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Aneuploidy,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Anorectal Malformations,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Astrocytoma,ambiguous,,,"DOID has malignant, anaplastic and pilocytic astrocytoma; no generic astrocytoma node.",dsh-ai-review-v1
+Bladder carcinoma,mapped,DOID:4007,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Blood Platelet Disorders,mapped,DOID:2218,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Bloom Syndrome,mapped,DOID:2717,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Cataract, Age-Related",mapped,DOID:9669,exact,Age-related cataract = senile cataract in DOID.,dsh-ai-review-v1
+Chronic Disease,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Chronic lymphocytic leukemia,mapped,DOID:1040,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Cleft Palate, Non-Syndromic",mapped,DOID:674,broader,DOID has cleft palate; non-syndromic form is a subset.,dsh-ai-review-v1
+Congenital central hypoventilation syndrome,mapped,DOID:0060731,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Corneal Neovascularization,mapped,DOID:11382,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Cushing Syndrome,ambiguous,,,DOID:446 primary hyperaldosteronism carries a wrong Cushing syndrome synonym. DOID has pituitary-dependent Cushing disease and ectopic Cushing syndrome but no generic Cushing syndrome.,dsh-ai-review-v1
+"Death, Sudden, Cardiac",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Endometrial cancer,mapped,DOID:1380,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Fabry Disease,mapped,DOID:14499,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Gastritis,mapped,DOID:4029,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Hemochromatosis,mapped,DOID:2352,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Hepatitis,mapped,DOID:2237,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Hidradenitis Suppurativa,mapped,DOID:2280,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Human Herpesvirus 6 encephalitis,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Hyperlipoproteinemia Type II,mapped,DOID:13810,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Hypersensitivity,mapped,DOID:1205,narrower,DOID uses allergic disease for hypersensitivity; source is broader (types I-IV).,dsh-ai-review-v1
+Large Artery  Atherosclerosis,mapped,DOID:1936,broader,DOID has atherosclerosis; large-artery distribution is a subset.,dsh-ai-review-v1
+"Leiomyosarcoma, Uterine",mapped,DOID:5289,exact,DOID uterus leiomyosarcoma.,dsh-ai-review-v1
+Lymphoproliferative Disorders,mapped,DOID:0060704,broader,DOID has lymphoproliferative syndrome; the raw term is broader.,dsh-ai-review-v1
+Moyamoya disease,mapped,DOID:13099,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Myotonic Disorders,mapped,DOID:450,broader,DOID myotonic disease is the generic parent of myotonic dystrophy type 2; paramyotonia is separate.,dsh-ai-review-v1
+Osteitis Deformans,mapped,DOID:5408,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Papillary thyroid microcarcinoma,mapped,DOID:3969,broader,DOID has papillary thyroid carcinoma; microcarcinoma is a size-defined subset.,dsh-ai-review-v1
+Primary Myelofibrosis,mapped,DOID:4971,broader,DOID has myelofibrosis; primary myelofibrosis is a narrower clinical entity.,dsh-ai-review-v1
+Proliferative diabetic retinopathy,mapped,DOID:13207,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Salivary Gland Neoplasms,mapped,DOID:8850,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+Tic Disorders,mapped,DOID:2769,exact,DOID tic disorder.,dsh-ai-review-v1
+Tuberous Sclerosis 1,mapped,DOID:0080324,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Urticaria,mapped,DOID:1555,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+acral lentiginous melanoma,mapped,DOID:6367,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+autosomal recessive congenital bilateral absence of vas deferens,mapped,DOID:0111864,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+colorectal adenocarcinoma,mapped,DOID:0050861,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+dystonia 5,mapped,DOID:0090043,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+laryngeal carcinoma,mapped,DOID:2600,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+sporatic amyotrophic lateral sclerosis,mapped,DOID:0080917,exact,DOID has sporadic amyotrophic lateral sclerosis.,dsh-ai-review-v1
+Abdominal aortic aneurysm,mapped,DOID:7693,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Acute Lymphoblastic Leukemia, T-Cell",mapped,DOID:5603,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Acute-On-Chronic Liver Failure,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Adenoma,mapped,DOID:657,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Arnold-Chiari Malformation,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Arteriosclerosis,mapped,DOID:2349,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Bacterial Infections,mapped,DOID:104,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Bicuspid Aortic Valve Disease,mapped,DOID:0080332,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Brain Diseases,mapped,DOID:936,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Breast carcinoma,mapped,DOID:3459,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Bronchiolitis Obliterans Syndrome,mapped,DOID:2799,broader,DOID has bronchiolitis obliterans; the post-transplant syndrome is a narrower entity.,dsh-ai-review-v1
+Cachexia,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Cervical carcinoma,mapped,DOID:2893,exact,DOID primary is cervix carcinoma.,dsh-ai-review-v1
+Cholesteatoma,mapped,DOID:869,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Coronary heart disease,mapped,DOID:3393,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Dwarfism, Pituitary",mapped,DOID:0060870,narrower,DOID has isolated growth hormone deficiency; pituitary dwarfism is broader.,dsh-ai-review-v1
+Epithelial ovarian cancer,mapped,DOID:2152,exact,DOID primary is ovary epithelial cancer.,dsh-ai-review-v1
+Essential hypertension,mapped,DOID:10825,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Fanconi Anemia,mapped,DOID:13636,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Fatigue Syndrome, Chronic",mapped,DOID:8544,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Genital Diseases, Female",mapped,DOID:229,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Graves Disease,mapped,DOID:12361,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Hashimoto Disease,mapped,DOID:7188,exact,Hashimoto thyroiditis is a synonym of DOID autoimmune thyroiditis.,dsh-ai-review-v1
+Heart Neoplasms,mapped,DOID:117,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+Hemolysis,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Hypopharyngeal squamous cell carcinoma,mapped,DOID:0050921,broader,DOID has pharynx squamous cell carcinoma; hypopharyngeal site is a subset.,dsh-ai-review-v1
+Idiopathic Pulmonary Fibrosis,mapped,DOID:0050156,exact,Multiple DOID aliases; exact primary-name rule wins.,dsh-ai-review-v1
+Incontinentia Pigmenti,mapped,DOID:12305,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Infantile hemangioma,mapped,DOID:2725,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Li-Fraumeni Syndrome,mapped,DOID:3012,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Lipid Metabolism Disorders,mapped,DOID:3146,exact,Plural/singular variant of DOID lipid metabolism disorder.,dsh-ai-review-v1
+Myositis,mapped,DOID:633,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Neovascularization, Pathologic",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Ossification, Heterotopic",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Pancreatic Intraductal Neoplasms,mapped,DOID:7575,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Peripheral Nervous System Diseases,mapped,DOID:574,exact,Plural/singular variant of DOID peripheral nervous system disease.,dsh-ai-review-v1
+Primary Central Nervous System Lymphoma,mapped,DOID:3234,broader,DOID has CNS lymphoma; primary CNS lymphoma is the narrower clinical entity.,dsh-ai-review-v1
+Proteinuria,mapped,DOID:576,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Respiratory Distress Syndrome, Newborn",mapped,DOID:12716,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Retinal Vein Occlusion,mapped,DOID:1727,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Seminoma,mapped,DOID:4440,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Sepsis-Associated Encephalopathy,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Sexual Dysfunctions, Psychological",mapped,DOID:1876,broader,Corrected from hypoactive sexual desire disorder (DOID:13868) to generic sexual dysfunction.,dsh-ai-review-v1
+Status Epilepticus,mapped,DOID:1824,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Urologic Neoplasms,ambiguous,,,DOID has urinary system benign neoplasm (DOID:731) and urinary system cancer (DOID:3996); broad Neoplasms does not license the cancer node.,dsh-ai-review-v1
+aortic atherosclerosis,mapped,DOID:10230,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+gastric cardia adenocarcinoma,mapped,DOID:6271,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Acromegaly,mapped,DOID:2449,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Anemia, Sickle Cell",mapped,DOID:10923,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Angina, Unstable",mapped,DOID:8805,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Aspermia,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Autism Spectrum Disorde,mapped,DOID:0060041,exact,Source has a trailing typo; DOID autism spectrum disorder is the intended concept.,dsh-ai-review-v1
+"Autoimmune polyendocrinopathy syndrome, type 1",mapped,DOID:0050167,exact,DOID primary is autoimmune polyendocrine syndrome type 1.,dsh-ai-review-v1
+"Bone Diseases, Metabolic",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Carcinoma, Small Cell",mapped,DOID:0050685,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Chagas Cardiomyopathy,mapped,DOID:12140,broader,DOID has Chagas disease; cardiomyopathy is a manifestation.,dsh-ai-review-v1
+"Cholesteatoma, Middle Ear",mapped,DOID:10964,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Colitis, Ulcerative",mapped,DOID:8577,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Colitis, Ulcerative",mapped,DOID:8577,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Colitis-Associated Neoplasms,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Colorectal Neoplasms, Hereditary Nonpolyposis",mapped,DOID:3883,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Congenital heart block,mapped,DOID:990,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Constriction, Pathologic",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Cutaneous squamous cell carcinoma,mapped,DOID:3151,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Cystadenocarcinoma, Serous, Ovarian",mapped,DOID:5746,exact,DOID ovarian serous cystadenocarcinoma.,dsh-ai-review-v1
+Epidermodysplasia Verruciformis,mapped,DOID:13777,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Exfoliation Syndrome,mapped,DOID:13641,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+FG syndrome,mapped,DOID:14711,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Fragile X Syndrome,mapped,DOID:14261,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Frontotemporal Dementia,mapped,DOID:9255,exact,Multiple DOID aliases; exact primary-name rule wins.,dsh-ai-review-v1
+"Genetic Diseases, Inborn",mapped,DOID:630,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Granulomatosis with Polyangiitis,mapped,DOID:12132,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Growth Disorders,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Heart Valve Diseases,mapped,DOID:4079,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Hematologic Diseases,mapped,DOID:74,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Hepatic steatosis,mapped,DOID:9452,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Hepatitis, Alcoholic",mapped,DOID:12351,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Hepatolenticular Degeneration,mapped,DOID:893,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Hip Fractures,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Hypogonadism,mapped,DOID:1924,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Hypoxia-Ischemia, Brain, Newborn",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Infectious pancreatic necrosis virus,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Leishmaniasis, Diffuse Cutaneous",mapped,DOID:9111,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Lichen Sclerosus et Atrophicus,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Liver Failure, Acute",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Lupus nephritis,mapped,DOID:0080162,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Lyme Disease,mapped,DOID:11729,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Megalencephalic leukoencephalopathy with subcortical cysts,mapped,DOID:0080315,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Metabolic Syndrome,mapped,DOID:0060611,exact,Corrected from subtype 1 (DOID:14221) to the generic abdominal obesity-metabolic syndrome node.,dsh-ai-review-v1
+Moebius syndrome 1,mapped,DOID:13501,broader,DOID has Moebius syndrome; type 1 is a narrower designation.,dsh-ai-review-v1
+Multiple Organ Failure,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Mycobacterium Infections, Nontuberculous",mapped,DOID:2755,narrower,DOID Mycobacterium avium complex disease is a subset of nontuberculous mycobacterial infection.,dsh-ai-review-v1
+Neurodevelopmental Disorders,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Neurosyphilis,ambiguous,,,"DOID has asymptomatic, late congenital and tertiary neurosyphilis; no generic neurosyphilis node.",dsh-ai-review-v1
+Ossification of Posterior Longitudinal Ligament,mapped,DOID:0060887,exact,DOID primary matches the full OPLL concept.,dsh-ai-review-v1
+"Osteoarthritis, Post-Traumatic",mapped,DOID:8398,broader,DOID has osteoarthritis; post-traumatic form is a subset.,dsh-ai-review-v1
+Osteolysis,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Ovarian Insufficiency, Premature",mapped,DOID:5426,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Peripheral Blood Leukocytes,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Postmenopausal osteoporosis,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Progeria,mapped,DOID:3911,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Prostatic Diseases,mapped,DOID:47,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+REM Sleep Behavior Disorder,mapped,DOID:9091,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Respiratory Syncytial Virus Infections,mapped,DOID:1273,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+"Rhinitis, Allergic, Seasonal",mapped,DOID:4481,broader,DOID has allergic rhinitis; seasonal form is a subset.,dsh-ai-review-v1
+Rotator Cuff Injuries,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Sarcoma, Kaposi",mapped,DOID:8632,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Spondylitis, Ankylosing",mapped,DOID:7147,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Steroid-induced osteonecrosis of the femoral head,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Teratozoospermia,unmapped,,,DOID spermatogenic failure 6 (DOID:0070167) is a specific genetic subtype; no generic teratozoospermia node.,dsh-ai-review-v1
+Thoracic aortic dissection,mapped,DOID:0080685,broader,DOID has aortic dissection; thoracic site is a subset.,dsh-ai-review-v1
+Trigeminal Neuralgia,mapped,DOID:12098,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Ullrich congenital muscular dystrophy,mapped,DOID:0050558,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Uremia,mapped,DOID:4676,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Vasculitis,mapped,DOID:865,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Ventricular Dysfunction, Right",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+gallbladder carcinoma,mapped,DOID:4948,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+idiopathic scoliosis,mapped,DOID:0060250,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+lung non-small cell carcinoma,mapped,DOID:3908,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+von Hippel-Lindau Disease,mapped,DOID:14175,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Acute pancreatitis,mapped,DOID:2913,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Aggressive Periodontitis,mapped,DOID:1474,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Aortic Diseases,mapped,DOID:520,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Arrest of spermatogenesis,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Asthma, Allergic",mapped,DOID:9415,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Atrial fibrillation,mapped,DOID:0060224,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Barrett Esophagus,mapped,DOID:9206,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Bone Neoplasms,mapped,DOID:184,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+"Brain Injury, Chronic",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Budd-Chiari Syndrome,mapped,DOID:11512,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Bulbospinal neuronopathy, X-linked recessive",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Carcinoma in Situ,mapped,DOID:8719,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+"Carcinoma, Adenoid Cystic",mapped,DOID:0080202,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Carcinoma, Merkel Cell",mapped,DOID:3965,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Central Nervous System Diseases,mapped,DOID:331,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Clear-cell metastatic renal cell carcinoma,mapped,DOID:4467,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Corneal Injuries,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Darier Disease,mapped,DOID:2734,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Death,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Depression, Postpartum",mapped,DOID:9478,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Edwardsiella tarda,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Ehlers-Danlos Syndrome, musculocontractural type 1",mapped,DOID:0080736,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Embolic Stroke,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Embryo Loss,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Eosinophilic Esophagitis,mapped,DOID:13922,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Eosinophilic enteropathy,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Exocrine Pancreatic Insufficiency,mapped,DOID:13316,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Facet joint osteoarthritis,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Fatty Liver, Alcoholic",mapped,DOID:9452,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Fetal Macrosomia,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Fibrous Dysplasia, Polyostotic",mapped,DOID:1858,broader,DOID McCune-Albright syndrome is the broader syndrome; polyostotic fibrous dysplasia is a component.,dsh-ai-review-v1
+Fluoride Poisoning,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Fluorosis, Dental",mapped,DOID:13711,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Gastrointestinal Diseases,mapped,DOID:77,exact,DOID primary is gastrointestinal system disease.,dsh-ai-review-v1
+"Graft Occlusion, Vascular",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Granuloma,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Growth Hormone-Secreting Pituitary Adenoma,mapped,DOID:6255,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Gynatresia,mapped,DOID:429,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Heart Diseases, Congenital",mapped,DOID:1682,exact,MeSH inverted form of congenital heart disease.,dsh-ai-review-v1
+"Hyalinosis, Systemic",mapped,DOID:0111669,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Hypopharyngeal Neoplasms,mapped,DOID:8533,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+Intrauterine Adhesion,mapped,DOID:13812,exact,DOID primary is adhesions of uterus.,dsh-ai-review-v1
+Leishmaniasis,mapped,DOID:9065,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Lipidoses,mapped,DOID:9455,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+"Liver Cirrhosis, Alcoholic",mapped,DOID:14018,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Mastocytosis, Cutaneous",mapped,DOID:3663,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Microvascular Obstruction,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Mucositis,mapped,DOID:0080178,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Myocardial Injury,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Myocardial infarction,mapped,DOID:5844,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Neoplasm, Residual",unmapped,,,No residual-neoplasm node in DOID.,dsh-ai-review-v1
+"Neoplasms, Second Primary",unmapped,,,"A multiplicity modifier, not a disease entity; no DOID node.",dsh-ai-review-v1
+"Nephrosis, Lipoid",mapped,DOID:10966,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Osteoarthropathy, Primary Hypertrophic",mapped,DOID:14283,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Otitis Media,mapped,DOID:10754,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Pain, Inflammatory",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Parkinsonian Disorders,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Pelizaeus-Merzbacher Disease,mapped,DOID:3210,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Pfeiffer type acrocephalosyndactyly,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Precursor B-Cell Lymphoblastic Leukemia-Lymphoma,mapped,DOID:0080630,exact,DOID B-lymphoblastic leukemia/lymphoma is the same WHO entity.,dsh-ai-review-v1
+Primary hepatic carcinoma,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Prolactinoma,mapped,DOID:5394,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Renal Insufficiency,mapped,DOID:1074,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Repeated implantation failure,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Respiration Disorders,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Retinal Neovascularization,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Retinopathy of Prematurity,mapped,DOID:13025,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Sarcoidosis,mapped,DOID:11335,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Seizures, Febrile",mapped,DOID:0111297,narrower,DOID has familial febrile seizures; generic febrile seizures are broader.,dsh-ai-review-v1
+"Spherocytosis, Type 1",mapped,DOID:0110916,exact,DOID hereditary spherocytosis type 1.,dsh-ai-review-v1
+Stomach Diseases,mapped,DOID:76,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Substance-Related Disorders,mapped,DOID:303,exact,DOID substance-related disorder.,dsh-ai-review-v1
+Tendinopathy,mapped,DOID:971,narrower,DOID has tendinitis; tendinopathy is the broader clinical term.,dsh-ai-review-v1
+Thymoma,mapped,DOID:3275,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Toxoplasmosis,mapped,DOID:9965,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Urothelial   Carcinoma,mapped,DOID:2671,exact,Urothelial carcinoma is transitional cell carcinoma in DOID.,dsh-ai-review-v1
+Weight Loss,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Weil Disease,mapped,DOID:2297,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+capillary hemangioma,mapped,DOID:2725,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+peripartum cardiomyopathy,mapped,DOID:9997,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+skin melanoma,mapped,DOID:8923,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Acute Pulmonary Embolism,mapped,DOID:9477,broader,DOID has pulmonary embolism; acute presentation is a narrower qualifier.,dsh-ai-review-v1
+Adrenal Cortex Neoplasms,mapped,DOID:660,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+"Aging, Premature",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Albuminuria,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Alcohol Withdrawal Delirium,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Allograft Rejection, Antibody-Mediated",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Alveolar Bone Loss,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Arteritis,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Atrial Dilatation,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Capsule Opacification,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Cardiomyopathy, Right Ventricular Dilated",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Cardiovascular disease,mapped,DOID:1287,exact,DOID primary is cardiovascular system disease.,dsh-ai-review-v1
+Cerebral Intraventricular Hemorrhage,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Cerebral Palsy,mapped,DOID:1969,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Cholangitis, Sclerosing, Primary",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Chorioamnionitis,mapped,DOID:0050697,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Chronic Pelvic Pain Syndrome,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Concussion, Sports-Related",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Coproporphyria, Hereditary",mapped,DOID:13269,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Cystadenocarcinoma, Serous",mapped,DOID:3114,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Dementia,mapped,DOID:1307,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Distal arthrogryposis type 2B,mapped,DOID:0111599,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Dysautonomia, Familial",mapped,DOID:11589,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Early-Stage Malignant Melanoma,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Emphysema,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Encephalitis,mapped,DOID:9588,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Endometrial carcinoma,mapped,DOID:2871,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Endotoxemia,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Fetal Alcohol Spectrum Disorders,mapped,DOID:0050696,exact,Plural/singular variant of DOID fetal alcohol spectrum disorder.,dsh-ai-review-v1
+Fever,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Frailty,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Friedreich Ataxia,mapped,DOID:12705,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Hand, Foot and Mouth Disease",mapped,DOID:10881,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Heart Failure, Acute",ambiguous,,,"DOID has congestive, systolic and diastolic heart failure but no generic acute heart failure node.",dsh-ai-review-v1
+"Hemorrhagic Fever, Ebola",mapped,DOID:4325,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Hemorrhagic Stroke,mapped,DOID:0051063,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Hepatic fibrosis,mapped,DOID:0061215,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Histiocytic Sarcoma,mapped,DOID:0080915,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Hpv-Induced Warts,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Hypertension, Renal",mapped,DOID:1073,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Hypertrophic scar,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Hypertrophy, Right Ventricular",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Idiopathic pulmonary fibrosis,mapped,DOID:0050156,exact,Multiple DOID aliases; exact primary-name rule wins.,dsh-ai-review-v1
+Intellectual Disability,mapped,DOID:1059,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Keratoconus,mapped,DOID:10126,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Leukemia, Prolymphocytic, T-Cell",mapped,DOID:0081042,exact,DOID T-cell prolymphocytic leukemia.,dsh-ai-review-v1
+Liver Failure,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Lubrication disorder,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+"Lymphoma, Extranodal NK-T-Cell",mapped,DOID:0080797,exact,WHO extranodal NK/T-cell lymphoma corresponds to DOID nasal-type extranodal NK/T-cell lymphoma.,dsh-ai-review-v1
+Marfan Syndrome,mapped,DOID:14323,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Microphthalmos,mapped,DOID:10629,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Muscle Weakness,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Mycobacterium avium-intracellulare Infection,mapped,DOID:2755,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Mycoses,mapped,DOID:1564,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Nephrosclerosis,mapped,DOID:11664,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Neurilemmoma,mapped,DOID:3192,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Nonsyndromic sensorineural hearing loss,mapped,DOID:10003,broader,DOID has sensorineural hearing loss; nonsyndromic form is a subset.,dsh-ai-review-v1
+"Obesity, Abdominal",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Ocular Hypertension,mapped,DOID:9282,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Optic Nerve Injuries,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Oropharyngeal Neoplasms,mapped,DOID:8557,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+"Pancreatitis, Acute Necrotizing",mapped,DOID:0080998,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Papillomavirus Infections,mapped,DOID:11166,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Paranasal Sinus Neoplasms,mapped,DOID:0050619,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+Parathyroid adenoma,mapped,DOID:7608,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Parathyroid carcinoma,mapped,DOID:1540,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Peri-Implantitis,mapped,DOID:0070770,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Perinatal Asphyxia,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Peste-des-Petits-Ruminants,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Pheochromocytoma,mapped,DOID:0050771,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Placenta Diseases,mapped,DOID:780,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Polycystic Kidney Diseases,mapped,DOID:0080322,exact,Corrected from ADPKD (DOID:898) to the generic polycystic kidney disease node.,dsh-ai-review-v1
+"Polycythemia, High Altitude",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Primary great saphenous vein varicosities,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Prostatitis,mapped,DOID:14654,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Purpura, Thrombocytopenic, Idiopathic",mapped,DOID:8924,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Rabies,mapped,DOID:11260,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Rheumatic heart disease,mapped,DOID:0050827,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Schimke immunoosseous dysplasia,mapped,DOID:0060490,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Schopf-Schulz-Passarge Syndrome,mapped,DOID:0111647,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Shock, Cardiogenic",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Small cell lung cancer,mapped,DOID:5409,exact,DOID primary is lung small cell carcinoma; same concept.,dsh-ai-review-v1
+T-cell acute lymphoblastic leukemia,mapped,DOID:5603,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Telangiectasia, Hereditary Hemorrhagic",mapped,DOID:1270,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Thyroiditis, Autoimmune",mapped,DOID:7188,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Tricuspid Valve Insufficiency,mapped,DOID:4080,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Urinary Bladder, Overactive",mapped,DOID:0070355,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Uterine Neoplasms,mapped,DOID:363,exact,"Accepted; raw name is a DOID name/synonym. MeSH neoplasm descriptor; DOID has only the malignant node; exact crosswalk retained, asymmetry flagged.",dsh-ai-review-v1
+Vascular System Injuries,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Ventricular Remodeling,unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+arteriosclerotic cardiovascular disease,mapped,DOID:2348,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+brain glioma,mapped,DOID:0060108,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+laryngeal squamous cell carcinoma,mapped,DOID:2876,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+lung carcinoma,mapped,DOID:3905,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+renal fibrosis,mapped,DOID:0050855,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+systemic primary carnitine deficiency disease,mapped,DOID:14365,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+ACTH-Secreting Pituitary Adenoma,mapped,DOID:7004,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Abnormalities, Multiple",unmapped,,,"No DOID name, synonym, or MeSH-xref match.",dsh-ai-review-v1
+Insulinoma,mapped,DOID:3892,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Myeloproliferative Disorders,mapped,DOID:4960,broader,DOID bone marrow cancer is broader than the myeloproliferative neoplasm group.,dsh-ai-review-v1
+"Neuroma, Acoustic",mapped,DOID:12689,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Papilloma, Choroid Plexus",mapped,DOID:2626,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Paraganglioma,mapped,DOID:0050773,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Smooth Muscle Tumor,mapped,DOID:4310,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Adenocarcinoma in Situ,mapped,DOID:4943,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+"Adenoma, Islet Cell",mapped,DOID:3892,narrower,Islet-cell adenoma is broader than insulinoma; no generic islet-cell adenoma node in DOID.,dsh-ai-review-v1
+"Adenoma, Pleomorphic",mapped,DOID:452,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Adrenocortical Adenoma,mapped,DOID:0050891,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Birt-Hogg-Dube Syndrome,mapped,DOID:0050676,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Multiple Endocrine Neoplasia Type 1,mapped,DOID:10017,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Neurofibromatosis 2,mapped,DOID:0111252,narrower,DOID node is vestibular schwannomatosis; NF2 is the broader syndrome.,dsh-ai-review-v1
+"Papilloma, Inverted",mapped,DOID:3179,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Craniopharyngioma,mapped,DOID:3840,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Fibroadenoma,mapped,DOID:1618,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Intracranial Arteriovenous Malformations,mapped,DOID:0060688,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Lambert-Eaton myasthenic syndrome,mapped,DOID:0050214,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Lipoma,mapped,DOID:3315,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Lymphangioleiomyomatosis,mapped,DOID:3319,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Lymphomatoid Granulomatosis,mapped,DOID:0081307,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Osteoblastoma,mapped,DOID:0060098,exact,Accepted; raw name is a DOID name/synonym.,dsh-ai-review-v1
+Osteochondromatosis,ambiguous,,,DOID synonym used for both Ollier disease (DOID:4624) and hereditary multiple exostoses (DOID:206); no unique choice.,dsh-ai-review-v1
+Solitary Pulmonary Nodule,mapped,DOID:5364,exact,Accepted; DOID node shares the MeSH xref.,dsh-ai-review-v1
+Uterine Cervical Dysplasia,ambiguous,,,"Current DOID:8991 is carcinoma in situ (CIN III), not dysplasia. DOID has no generic cervical dysplasia/CIN I-II node.",dsh-ai-review-v1

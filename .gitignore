@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.pycache/
+
+# Data: never commit raw or licensed data
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/MANIFEST.json
+data/interim/*
+!data/interim/.gitkeep
+!data/interim/disease_mapping_v1.0.csv
+data/processed/*
+!data/processed/.gitkeep
+!data/processed/MANIFEST_v0.json
+!data/processed/MANIFEST_v0.2.json
+!data/processed/RELEASE_v1.json
+!data/processed/RELEASE_v1.1-benchmark.json
+data/demo/*
+!data/demo/.gitkeep
+*.parquet
+*.feather
+
+# Generated splits
+splits/*
+!splits/.gitkeep
+
+# Local tool cache
+.mplconfig/
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+
+# Large release archive; keep outside git
+exports/*.tar.gz
+*.zip
+*.old
+data/interim/
+MHENCR/
+~$*.docx
+*.docx~
+exports/*.tar.gz
+!submission_jcb/JCB_Submission_Package.zip

@@ -1,0 +1,132 @@
+raw_disease_name,n_records_total,v0_doid,v0_relation,review_decision,review_doid,mapping_relation,change_type,review_notes
+Muscular Diseases,19,DOID:423,synonym,mapped,DOID:0080000,exact,corrected_doid,Corrected from myopathy to the generic muscular disease node.
+Mesothelioma,13,DOID:2645,synonym,mapped,DOID:1790,narrower,corrected_doid,"Corrected from benign mesothelioma (DOID:2645) to malignant mesothelioma. Generic term can include benign, hence narrower."
+Spinal Cord Ischemia,13,DOID:178,synonym,mapped,DOID:326,broader,corrected_doid,No spinal-cord-specific ischemia node; mapped to generic ischemia (DOID:326).
+"Sexual Dysfunctions, Psychological",9,DOID:13868,synonym,mapped,DOID:1876,broader,corrected_doid,Corrected from hypoactive sexual desire disorder (DOID:13868) to generic sexual dysfunction.
+Metabolic Syndrome,8,DOID:14221,synonym,mapped,DOID:0060611,exact,corrected_doid,Corrected from subtype 1 (DOID:14221) to the generic abdominal obesity-metabolic syndrome node.
+Polycystic Kidney Diseases,6,DOID:898,synonym,mapped,DOID:0080322,exact,corrected_doid,Corrected from ADPKD (DOID:898) to the generic polycystic kidney disease node.
+Neurotoxicity Syndromes,41,DOID:3602,synonym,unmapped,,,mapped_to_unmapped,"DOID has toxic encephalopathy, a narrower manifestation; no syndrome-level concept."
+Pregnancy Complications,27,DOID:780,synonym,unmapped,,,mapped_to_unmapped,DOID placenta disease (DOID:780) is not equivalent to pregnancy complications.
+Seizures,13,DOID:11832,synonym,unmapped,,,mapped_to_unmapped,DOID has no generic seizure concept; visual epilepsy (DOID:11832) is not equivalent.
+"Shock, Septic",11,DOID:14115,synonym,unmapped,,,mapped_to_unmapped,DOID has toxic shock syndrome but no septic shock; the concepts are not equivalent.
+Teratozoospermia,8,DOID:0070167,synonym,unmapped,,,mapped_to_unmapped,DOID spermatogenic failure 6 (DOID:0070167) is a specific genetic subtype; no generic teratozoospermia node.
+Insulin Resistance,58,DOID:9352,exact,ambiguous,,,mapped_to_ambiguous,"DOID:9352 type 2 diabetes has insulin resistance as a synonym, but the concepts differ; no generic insulin resistance node."
+Cushing Syndrome,10,DOID:446,exact,ambiguous,,,mapped_to_ambiguous,DOID:446 primary hyperaldosteronism carries a wrong Cushing syndrome synonym. DOID has pituitary-dependent Cushing disease and ectopic Cushing syndrome but no generic Cushing syndrome.
+Urologic Neoplasms,9,DOID:731,synonym,ambiguous,,,mapped_to_ambiguous,DOID has urinary system benign neoplasm (DOID:731) and urinary system cancer (DOID:3996); broad Neoplasms does not license the cancer node.
+Osteochondromatosis,1,DOID:4624,exact,ambiguous,,,mapped_to_ambiguous,DOID synonym used for both Ollier disease (DOID:4624) and hereditary multiple exostoses (DOID:206); no unique choice.
+Uterine Cervical Dysplasia,1,DOID:8991,synonym,ambiguous,,,mapped_to_ambiguous,"Current DOID:8991 is carcinoma in situ (CIN III), not dysplasia. DOID has no generic cervical dysplasia/CIN I-II node."
+"Carcinoma, Endometrioid",104,DOID:2871,exact,mapped,DOID:2871,broader,relation_changed,Target is the broader endometrial carcinoma; source specifies endometrioid histology.
+Myocardial Ischemia,74,DOID:3393,exact,mapped,DOID:3393,broader,relation_changed,DOID synonym; coronary artery disease is the broader underlying disease.
+Adenomyosis,26,DOID:288,exact,mapped,DOID:288,broader,relation_changed,DOID synonym; clinically distinct but historically endometriosis interna. Excluded from strict DOID by broader relation.
+"Ichthyosis, Lamellar",20,DOID:0060655,exact,mapped,DOID:0060655,broader,relation_changed,Target is the broader autosomal recessive congenital ichthyosis group.
+Parathyroid Neoplasms,15,DOID:1540,exact,mapped,DOID:1540,narrower,relation_changed,Source is a broad neoplasm; DOID node is malignant parathyroid carcinoma. Narrower relation.
+Proliferative vitreoretinopathy,15,DOID:9719,exact,mapped,DOID:9719,narrower,relation_changed,"DOID synonym; the node is the neovascular inflammatory subtype, narrower than generic PVR."
+Silicotuberculosis,13,DOID:10325,exact,mapped,DOID:10325,broader,relation_changed,DOID synonym; target captures silicosis but not tuberculosis.
+Hypersensitivity,10,DOID:1205,exact,mapped,DOID:1205,narrower,relation_changed,DOID uses allergic disease for hypersensitivity; source is broader (types I-IV).
+Primary Myelofibrosis,10,DOID:4971,exact,mapped,DOID:4971,broader,relation_changed,DOID has myelofibrosis; primary myelofibrosis is a narrower clinical entity.
+"Fibrous Dysplasia, Polyostotic",7,DOID:1858,exact,mapped,DOID:1858,broader,relation_changed,DOID McCune-Albright syndrome is the broader syndrome; polyostotic fibrous dysplasia is a component.
+"Adenoma, Islet Cell",2,DOID:3892,exact,mapped,DOID:3892,narrower,relation_changed,Islet-cell adenoma is broader than insulinoma; no generic islet-cell adenoma node in DOID.
+Neurofibromatosis 2,2,DOID:0111252,exact,mapped,DOID:0111252,narrower,relation_changed,DOID node is vestibular schwannomatosis; NF2 is the broader syndrome.
+Laryngeal Neoplasms,113,,,ambiguous,,,newly_ambiguous,DOID has larynx cancer and laryngeal benign neoplasm; broad neoplasm does not license either.
+Skin Neoplasms,35,,,ambiguous,,,newly_ambiguous,DOID has skin benign neoplasm (DOID:3165) and skin cancer (DOID:4159); broad Neoplasms does not license either.
+Testicular Germ Cell Tumor,34,,,ambiguous,,,newly_ambiguous,DOID has pure (DOID:4087) and mixed (DOID:4743) testicular germ-cell tumors; no generic node.
+Neoplasms,29,,,ambiguous,,,newly_ambiguous,DOID exact aliases include disease of cellular proliferation (DOID:14566) and cancer (DOID:162); no unique choice.
+"Hypertension, Pregnancy-Induced",20,,,ambiguous,,,newly_ambiguous,DOID has pre-eclampsia but no generic pregnancy-induced hypertension; gestational hypertension/pre-eclampsia are distinct.
+Zika Virus Infection,19,,,ambiguous,,,newly_ambiguous,DOID has Zika fever (DOID:0060478) and congenital Zika syndrome (DOID:0080180); no generic infection node.
+Ependymoma,14,,,ambiguous,,,newly_ambiguous,"DOID has benign, myxopapillary and papillary ependymoma; no generic ependymoma node."
+Astrocytoma,10,,,ambiguous,,,newly_ambiguous,"DOID has malignant, anaplastic and pilocytic astrocytoma; no generic astrocytoma node."
+Neurosyphilis,8,,,ambiguous,,,newly_ambiguous,"DOID has asymptomatic, late congenital and tertiary neurosyphilis; no generic neurosyphilis node."
+"Heart Failure, Acute",6,,,ambiguous,,,newly_ambiguous,"DOID has congestive, systolic and diastolic heart failure but no generic acute heart failure node."
+Sepsis,436,,,mapped,DOID:0040085,narrower,newly_mapped,DOID has bacterial sepsis; generic sepsis is broader (bacterial/fungal/viral).
+Precursor Cell Lymphoblastic Leukemia-Lymphoma,126,,,mapped,DOID:9952,narrower,newly_mapped,Generic precursor ALL/lymphoma umbrella; DOID acute lymphoblastic leukemia is the closest but narrower node.
+"Osteoporosis, Postmenopausal",65,,,mapped,DOID:11476,broader,newly_mapped,DOID has osteoporosis; postmenopausal form is a subset.
+Acute Coronary Syndrome,61,,,mapped,DOID:3393,broader,newly_mapped,DOID coronary artery disease is the broader underlying disease; no ACS node.
+Cerebral Hemorrhage,60,,,mapped,DOID:0051063,broader,newly_mapped,DOID hemorrhagic stroke is the broader category; no cerebral hemorrhage node.
+"Renal Insufficiency, Chronic",60,,,mapped,DOID:784,exact,newly_mapped,Chronic renal insufficiency = chronic kidney disease in DOID.
+Cartilage Diseases,52,,,mapped,DOID:1222,exact,newly_mapped,DOID cartilage disease.
+"Carcinoma, Squamous Cell, Cutaneous",50,,,mapped,DOID:3151,exact,newly_mapped,Cutaneous squamous cell carcinoma = DOID skin squamous cell carcinoma.
+"Plaque, Atherosclerotic",50,,,mapped,DOID:1936,broader,newly_mapped,DOID has atherosclerosis; atherosclerotic plaque is a lesion-level subset.
+Venous Thrombosis,47,,,mapped,DOID:0060903,broader,newly_mapped,DOID has thrombosis; venous site is a subset.
+Amyotrophic Lateral Sclerosis,43,,,mapped,DOID:332,exact,newly_mapped,Multiple DOID aliases; exact primary-name rule wins.
+"Osteoarthritis, Knee",42,,,mapped,DOID:8398,broader,newly_mapped,DOID has osteoarthritis; knee site is a subset.
+Diabetic Neuropathies,37,,,mapped,DOID:9743,broader,newly_mapped,DOID diabetic neuropathy is the generic parent of diabetic polyneuropathy; autonomic form is separate.
+"Carcinoma, Ductal, Breast",35,,,mapped,DOID:3007,exact,newly_mapped,DOID breast ductal carcinoma.
+Immune System Diseases,35,,,mapped,DOID:2914,exact,newly_mapped,Plural/singular variant of DOID immune system disease.
+Autoimmune Diseases,33,,,mapped,DOID:417,exact,newly_mapped,Plural/singular variant of DOID autoimmune disease.
+Chronic Periodontitis,32,,,mapped,DOID:824,broader,newly_mapped,DOID has periodontitis; chronic periodontitis is a narrower clinical form.
+ST Elevation Myocardial Infarction,32,,,mapped,DOID:5844,broader,newly_mapped,DOID has myocardial infarction; STEMI is a subtype.
+Precursor T-Cell Lymphoblastic Leukemia-Lymphoma,30,,,mapped,DOID:5603,exact,newly_mapped,WHO precursor T-lymphoblastic leukemia/lymphoma corresponds to T-cell acute lymphoblastic leukemia in DOID.
+Dmd-Associated Dilated Cardiomyopathy,29,,,mapped,DOID:0110461,exact,newly_mapped,DOID synonym DMD-related dilated cardiomyopathy.
+"Corneal dystrophy, epithelial basement membrane",27,,,mapped,DOID:0060447,exact,newly_mapped,DOID primary is epithelial basement membrane dystrophy.
+"Ovarian Neoplasms, High-Grade Serous",27,,,mapped,DOID:0050933,broader,newly_mapped,DOID ovarian serous carcinoma is broader than the high-grade serous subtype.
+Pituitary Diseases,27,,,mapped,DOID:53,exact,newly_mapped,DOID primary is pituitary gland disease.
+Intervertebral disc disease,26,,,mapped,DOID:90,narrower,newly_mapped,DOID has degenerative disc disease; raw term is broader than the degenerative subset.
+Pediatric Obesity,25,,,mapped,DOID:9970,broader,newly_mapped,DOID has obesity; pediatric age is a qualifier.
+Oral mucosal melanoma,23,,,mapped,DOID:0050929,broader,newly_mapped,DOID has mucosal melanoma; oral mucosa is a narrower site.
+Diabetic Macroangiopathy,20,,,mapped,DOID:11713,broader,newly_mapped,DOID diabetic angiopathy is the broader category; macroangiopathy is a subtype.
+"Cerebral Infarction, Acute",19,,,mapped,DOID:3526,broader,newly_mapped,DOID has cerebral infarction; acute presentation is a narrower qualifier.
+"Obesity, Maternal",19,,,mapped,DOID:9970,broader,newly_mapped,DOID has obesity; maternal status is a qualifier.
+Drug Hypersensitivity,18,,,mapped,DOID:0060500,narrower,newly_mapped,DOID has drug allergy; drug hypersensitivity is broader than allergy alone.
+Familial Primary Pulmonary Hypertension,18,,,mapped,DOID:14557,broader,newly_mapped,DOID has primary pulmonary hypertension; familial form is a subset.
+"Heart Failure, Chronic",18,,,mapped,DOID:6000,narrower,newly_mapped,DOID has congestive heart failure; chronic heart failure is broader than the CHF node.
+"Lichen Planus, Oral",18,,,mapped,DOID:9201,broader,newly_mapped,DOID has lichen planus; oral site is a subset.
+"Opitz GBBB Syndrome, X-Linked",18,,,mapped,DOID:0080697,broader,newly_mapped,DOID has Opitz GBBB syndrome; X-linked form is a subset.
+Acute ischemic stroke,17,,,mapped,DOID:0051062,broader,newly_mapped,DOID has ischemic stroke; acute qualifier is narrower.
+Osteochondrodysplasias,16,,,mapped,DOID:2256,exact,newly_mapped,DOID osteochondrodysplasia.
+"Thyroid cancer, medullary",16,,,mapped,DOID:3973,exact,newly_mapped,DOID primary is medullary thyroid carcinoma.
+Hypercholesterolemia,15,,,mapped,DOID:13810,narrower,newly_mapped,DOID has familial hypercholesterolemia; generic hypercholesterolemia is broader.
+Community-Acquired Pneumonia,13,,,mapped,DOID:552,broader,newly_mapped,DOID has pneumonia; community-acquired is a qualifier.
+"Substance Abuse, Intravenous",13,,,mapped,DOID:302,broader,newly_mapped,DOID has substance abuse; intravenous route is a qualifier.
+Age-related cataract,12,,,mapped,DOID:9669,exact,newly_mapped,Age-related cataract = senile cataract in DOID.
+"Arthritis, Juvenile",12,,,mapped,DOID:676,exact,newly_mapped,DOID juvenile idiopathic arthritis carries juvenile rheumatoid arthritis synonyms.
+Dyslipidemias,12,,,mapped,DOID:3146,broader,newly_mapped,DOID has lipid metabolism disorder; dyslipidemia is the broader clinical term.
+Hypopharyngeal carcinoma,12,,,mapped,DOID:8533,exact,newly_mapped,DOID hypopharynx cancer.
+Acute Stanford type A aortic dissection,11,,,mapped,DOID:0080685,broader,newly_mapped,DOID has aortic dissection; Stanford type A is a narrower classification.
+"Hernias, Diaphragmatic, Congenital",11,,,mapped,DOID:3827,exact,newly_mapped,DOID congenital diaphragmatic hernia.
+"Infertility, Female",11,,,mapped,DOID:5223,broader,newly_mapped,DOID has infertility; female infertility is a subset.
+Nonfunctioning pituitary adenomas,11,,,mapped,DOID:5715,exact,newly_mapped,DOID functionless pituitary adenoma.
+"Cataract, Age-Related",10,,,mapped,DOID:9669,exact,newly_mapped,Age-related cataract = senile cataract in DOID.
+"Cleft Palate, Non-Syndromic",10,,,mapped,DOID:674,broader,newly_mapped,DOID has cleft palate; non-syndromic form is a subset.
+Large Artery  Atherosclerosis,10,,,mapped,DOID:1936,broader,newly_mapped,DOID has atherosclerosis; large-artery distribution is a subset.
+"Leiomyosarcoma, Uterine",10,,,mapped,DOID:5289,exact,newly_mapped,DOID uterus leiomyosarcoma.
+Lymphoproliferative Disorders,10,,,mapped,DOID:0060704,broader,newly_mapped,DOID has lymphoproliferative syndrome; the raw term is broader.
+Myotonic Disorders,10,,,mapped,DOID:450,broader,newly_mapped,DOID myotonic disease is the generic parent of myotonic dystrophy type 2; paramyotonia is separate.
+Papillary thyroid microcarcinoma,10,,,mapped,DOID:3969,broader,newly_mapped,DOID has papillary thyroid carcinoma; microcarcinoma is a size-defined subset.
+Tic Disorders,10,,,mapped,DOID:2769,exact,newly_mapped,DOID tic disorder.
+sporatic amyotrophic lateral sclerosis,10,,,mapped,DOID:0080917,exact,newly_mapped,DOID has sporadic amyotrophic lateral sclerosis.
+Bronchiolitis Obliterans Syndrome,9,,,mapped,DOID:2799,broader,newly_mapped,DOID has bronchiolitis obliterans; the post-transplant syndrome is a narrower entity.
+Cervical carcinoma,9,,,mapped,DOID:2893,exact,newly_mapped,DOID primary is cervix carcinoma.
+Epithelial ovarian cancer,9,,,mapped,DOID:2152,exact,newly_mapped,DOID primary is ovary epithelial cancer.
+Hashimoto Disease,9,,,mapped,DOID:7188,exact,newly_mapped,Hashimoto thyroiditis is a synonym of DOID autoimmune thyroiditis.
+Hypopharyngeal squamous cell carcinoma,9,,,mapped,DOID:0050921,broader,newly_mapped,DOID has pharynx squamous cell carcinoma; hypopharyngeal site is a subset.
+Idiopathic Pulmonary Fibrosis,9,,,mapped,DOID:0050156,exact,newly_mapped,Multiple DOID aliases; exact primary-name rule wins.
+Lipid Metabolism Disorders,9,,,mapped,DOID:3146,exact,newly_mapped,Plural/singular variant of DOID lipid metabolism disorder.
+Peripheral Nervous System Diseases,9,,,mapped,DOID:574,exact,newly_mapped,Plural/singular variant of DOID peripheral nervous system disease.
+Primary Central Nervous System Lymphoma,9,,,mapped,DOID:3234,broader,newly_mapped,DOID has CNS lymphoma; primary CNS lymphoma is the narrower clinical entity.
+Autism Spectrum Disorde,8,,,mapped,DOID:0060041,exact,newly_mapped,Source has a trailing typo; DOID autism spectrum disorder is the intended concept.
+"Autoimmune polyendocrinopathy syndrome, type 1",8,,,mapped,DOID:0050167,exact,newly_mapped,DOID primary is autoimmune polyendocrine syndrome type 1.
+Chagas Cardiomyopathy,8,,,mapped,DOID:12140,broader,newly_mapped,DOID has Chagas disease; cardiomyopathy is a manifestation.
+"Cystadenocarcinoma, Serous, Ovarian",8,,,mapped,DOID:5746,exact,newly_mapped,DOID ovarian serous cystadenocarcinoma.
+Frontotemporal Dementia,8,,,mapped,DOID:9255,exact,newly_mapped,Multiple DOID aliases; exact primary-name rule wins.
+Moebius syndrome 1,8,,,mapped,DOID:13501,broader,newly_mapped,DOID has Moebius syndrome; type 1 is a narrower designation.
+"Mycobacterium Infections, Nontuberculous",8,,,mapped,DOID:2755,narrower,newly_mapped,DOID Mycobacterium avium complex disease is a subset of nontuberculous mycobacterial infection.
+Ossification of Posterior Longitudinal Ligament,8,,,mapped,DOID:0060887,exact,newly_mapped,DOID primary matches the full OPLL concept.
+"Osteoarthritis, Post-Traumatic",8,,,mapped,DOID:8398,broader,newly_mapped,DOID has osteoarthritis; post-traumatic form is a subset.
+"Rhinitis, Allergic, Seasonal",8,,,mapped,DOID:4481,broader,newly_mapped,DOID has allergic rhinitis; seasonal form is a subset.
+Thoracic aortic dissection,8,,,mapped,DOID:0080685,broader,newly_mapped,DOID has aortic dissection; thoracic site is a subset.
+Gastrointestinal Diseases,7,,,mapped,DOID:77,exact,newly_mapped,DOID primary is gastrointestinal system disease.
+"Heart Diseases, Congenital",7,,,mapped,DOID:1682,exact,newly_mapped,MeSH inverted form of congenital heart disease.
+Intrauterine Adhesion,7,,,mapped,DOID:13812,exact,newly_mapped,DOID primary is adhesions of uterus.
+Precursor B-Cell Lymphoblastic Leukemia-Lymphoma,7,,,mapped,DOID:0080630,exact,newly_mapped,DOID B-lymphoblastic leukemia/lymphoma is the same WHO entity.
+"Seizures, Febrile",7,,,mapped,DOID:0111297,narrower,newly_mapped,DOID has familial febrile seizures; generic febrile seizures are broader.
+"Spherocytosis, Type 1",7,,,mapped,DOID:0110916,exact,newly_mapped,DOID hereditary spherocytosis type 1.
+Substance-Related Disorders,7,,,mapped,DOID:303,exact,newly_mapped,DOID substance-related disorder.
+Urothelial   Carcinoma,7,,,mapped,DOID:2671,exact,newly_mapped,Urothelial carcinoma is transitional cell carcinoma in DOID.
+Acute Pulmonary Embolism,6,,,mapped,DOID:9477,broader,newly_mapped,DOID has pulmonary embolism; acute presentation is a narrower qualifier.
+Cardiovascular disease,6,,,mapped,DOID:1287,exact,newly_mapped,DOID primary is cardiovascular system disease.
+Fetal Alcohol Spectrum Disorders,6,,,mapped,DOID:0050696,exact,newly_mapped,Plural/singular variant of DOID fetal alcohol spectrum disorder.
+Idiopathic pulmonary fibrosis,6,,,mapped,DOID:0050156,exact,newly_mapped,Multiple DOID aliases; exact primary-name rule wins.
+"Leukemia, Prolymphocytic, T-Cell",6,,,mapped,DOID:0081042,exact,newly_mapped,DOID T-cell prolymphocytic leukemia.
+"Lymphoma, Extranodal NK-T-Cell",6,,,mapped,DOID:0080797,exact,newly_mapped,WHO extranodal NK/T-cell lymphoma corresponds to DOID nasal-type extranodal NK/T-cell lymphoma.
+Nonsyndromic sensorineural hearing loss,6,,,mapped,DOID:10003,broader,newly_mapped,DOID has sensorineural hearing loss; nonsyndromic form is a subset.
+Small cell lung cancer,6,,,mapped,DOID:5409,exact,newly_mapped,DOID primary is lung small cell carcinoma; same concept.

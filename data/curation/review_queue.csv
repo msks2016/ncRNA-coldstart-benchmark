@@ -1,0 +1,151 @@
+raw_disease_name,n_records_total,mesh_id,mesh_label,suggested_doid,suggested_name,fuzzy_score,match_method,final_disease_id
+Diabetic Nephropathies,451,D003928,Diabetic Nephropathies,,,0.6557,unmapped,MESH:D003928
+Sepsis,438,D018805,Sepsis,,,0.5295,unmapped,MESH:D018805
+Inflammation,417,D007249,Inflammation,DOID:2723,dermatitis,0.7129,fuzzy_low,MESH:D007249
+Spinal Cord Injuries,240,D013119,Spinal Cord Injuries,,,0.6806,unmapped,MESH:D013119
+Acute Lung Injury,194,D055371,Acute Lung Injury,,,0.4814,unmapped,MESH:D055371
+Myocardial Reperfusion Injury,191,D015428,Myocardial Reperfusion Injury,,,0.4938,unmapped,MESH:D015428
+Cardiomegaly,187,D006332,Cardiomegaly,,,0.0,unmapped,MESH:D006332
+Fibrosis,136,D005355,Fibrosis,,,0.6477,unmapped,MESH:D005355
+Precursor Cell Lymphoblastic Leukemia-Lymphoma,126,D054198,Precursor Cell Lymphoblastic Leukemia-Lymphoma,DOID:5603,T-cell acute lymphoblastic leukemia,0.806,fuzzy_low,MESH:D054198
+Neuralgia,125,D009437,Neuralgia,,,0.643,unmapped,MESH:D009437
+Laryngeal Neoplasms,113,D007822,Laryngeal Neoplasms,DOID:2598,laryngeal benign neoplasm,0.7775,mesh_best,MESH:D007822
+Reperfusion Injury,104,D015427,Reperfusion Injury,,,0.0,unmapped,MESH:D015427
+Mouth Neoplasms,98,D009062,Mouth Neoplasms,,,0.6477,unmapped,MESH:D009062
+"Reperfusion Injury, Cerebral Ischemia",97,,,,,0.594,unmapped,LOCAL:reperfusion injury cerebral ischemia
+Wounds and Injuries,85,D014947,Wounds and Injuries,,,0.0,unmapped,MESH:D014947
+Femur Head Necrosis,82,D005271,Femur Head Necrosis,,,0.5322,unmapped,MESH:D005271
+Cardiotoxicity,78,D066126,Cardiotoxicity,,,0.4815,unmapped,MESH:D066126
+Premature Birth,76,D047928,Premature Birth,,,0.5861,unmapped,MESH:D047928
+Keloid,73,D007627,Keloid,,,0.0,unmapped,MESH:D007627
+Brain Injuries,72,D001930,Brain Injuries,,,0.581,unmapped,MESH:D001930
+Liver Injury,71,,,,,0.55,unmapped,LOCAL:liver injury
+Fetal Growth Retardation,71,D005317,Fetal Growth Retardation,,,0.5827,unmapped,MESH:D005317
+Cognition Disorders,70,D003072,Cognition Disorders,,,0.0,unmapped,MESH:D003072
+Hypoxia,67,D000860,Hypoxia,,,0.0,unmapped,MESH:D000860
+"Osteoporosis, Postmenopausal",65,D015663,"Osteoporosis, Postmenopausal",,,0.575,unmapped,MESH:D015663
+Lung Injury,62,D055370,Lung Injury,,,0.5303,unmapped,MESH:D055370
+Acute Coronary Syndrome,61,D054058,Acute Coronary Syndrome,,,0.6901,unmapped,MESH:D054058
+Cerebral Hemorrhage,60,D002543,Cerebral Hemorrhage,,,0.5861,unmapped,MESH:D002543
+"Renal Insufficiency, Chronic",60,D051436,"Renal Insufficiency, Chronic",DOID:1074,kidney failure,0.7703,fuzzy_low,MESH:D051436
+Burns,55,D002056,Burns,,,0.0,unmapped,MESH:D002056
+Nerve Degeneration,55,D009410,Nerve Degeneration,,,0.65,unmapped,MESH:D009410
+Dehydration,53,D003681,Dehydration,,,0.5836,unmapped,MESH:D003681
+"Abortion, Habitual",52,D000026,"Abortion, Habitual",,,0.0,unmapped,MESH:D000026
+Cartilage Diseases,52,D002357,Cartilage Diseases,DOID:1222,cartilage disease,0.7481,mesh_best,MESH:D002357
+Diabetic Cardiomyopathies,52,D058065,Diabetic Cardiomyopathies,,,0.6823,unmapped,MESH:D058065
+"Carcinoma, Squamous Cell, Cutaneous",50,,,DOID:3151,skin squamous cell carcinoma,0.803,fuzzy_low,LOCAL:carcinoma squamous cell cutaneous
+"Plaque, Atherosclerotic",50,D058226,"Plaque, Atherosclerotic",,,0.4604,unmapped,MESH:D058226
+Venous Thrombosis,47,D020246,Venous Thrombosis,,,0.6565,unmapped,MESH:D020246
+Subarachnoid Hemorrhage,46,D013345,Subarachnoid Hemorrhage,,,0.628,unmapped,MESH:D013345
+"Fractures, Bone",45,D050723,"Fractures, Bone",,,0.5327,unmapped,MESH:D050723
+Chemical and Drug Induced Liver Injury,44,D056486,Chemical and Drug Induced Liver Injury,,,0.0,unmapped,MESH:D056486
+Amyotrophic Lateral Sclerosis,43,D000690,Amyotrophic Lateral Sclerosis,,,0.0,ambiguous_exact,MESH:D000690
+"Osteoarthritis, Knee",42,D020370,"Osteoarthritis, Knee",DOID:8398,osteoarthritis,0.7265,fuzzy_low,MESH:D020370
+Sarcopenia,41,D055948,Sarcopenia,,,0.5474,unmapped,MESH:D055948
+"Cicatrix, Hypertrophic",41,D017439,"Cicatrix, Hypertrophic",,,0.6306,unmapped,MESH:D017439
+"Reperfusion Injury, Renal Ischemia",41,,,,,0.468,unmapped,LOCAL:reperfusion injury renal ischemia
+Precancerous Conditions,40,D011230,Precancerous Conditions,,,0.0,unmapped,MESH:D011230
+Diabetic Neuropathies,37,D003929,Diabetic Neuropathies,,,0.7017,ambiguous_mesh,MESH:D003929
+"Carcinoma, Ductal, Breast",35,D018270,"Carcinoma, Ductal, Breast",DOID:3459,breast carcinoma,0.7012,fuzzy_low,MESH:D018270
+Diabetic Foot,35,D017719,Diabetic Foot,,,0.5635,unmapped,MESH:D017719
+Immune System Diseases,35,D007154,Immune System Diseases,DOID:2914,immune system disease,0.8099,fuzzy_low,MESH:D007154
+Skin Neoplasms,35,D012878,Skin Neoplasms,,,0.0,ambiguous_exact,MESH:D012878
+Testicular Germ Cell Tumor,34,,,DOID:4087,testicular pure germ cell tumor,0.873,fuzzy_low,LOCAL:testicular germ cell tumor
+Autoimmune Diseases,33,D001327,Autoimmune Diseases,DOID:417,autoimmune disease,0.7491,fuzzy_low,MESH:D001327
+Hypertrophy,33,D006984,Hypertrophy,DOID:205,hyperostosis,0.7046,fuzzy_low,MESH:D006984
+Chronic Periodontitis,32,D055113,Chronic Periodontitis,DOID:11269,chronic apical periodontitis,0.7905,fuzzy_low,MESH:D055113
+Heart Injuries,32,D006335,Heart Injuries,,,0.581,unmapped,MESH:D006335
+Neurogenic Inflammation,32,D020078,Neurogenic Inflammation,,,0.5971,unmapped,MESH:D020078
+ST Elevation Myocardial Infarction,32,D000072657,ST Elevation Myocardial Infarction,,,0.6852,unmapped,MESH:D000072657
+Asthenozoospermia,31,D053627,Asthenozoospermia,,,0.5107,unmapped,MESH:D053627
+Atrial Premature Complexes,31,D018880,Atrial Premature Complexes,,,0.4631,unmapped,MESH:D018880
+Precursor T-Cell Lymphoblastic Leukemia-Lymphoma,30,D054218,Precursor T-Cell Lymphoblastic Leukemia-Lymphoma,DOID:5603,T-cell acute lymphoblastic leukemia,0.8661,fuzzy_high,MESH:D054218
+Neoplasms,29,D009369,Neoplasms,,,0.0,ambiguous_exact,MESH:D009369
+Dmd-Associated Dilated Cardiomyopathy,29,,,DOID:0110461,dilated cardiomyopathy 3B,0.7776,fuzzy_low,LOCAL:dmd associated dilated cardiomyopathy
+Cervical Intraepithelial Neoplasia,28,,,,,0.6989,unmapped,LOCAL:cervical intraepithelial neoplasia
+Vascular Calcification,28,D061205,Vascular Calcification,,,0.6367,unmapped,MESH:D061205
+"Corneal dystrophy, epithelial basement membrane",27,,,DOID:0060447,epithelial basement membrane dystrophy,0.8681,fuzzy_high,LOCAL:corneal dystrophy epithelial basement membrane
+Instent Restenosis,27,,,,,0.5383,unmapped,LOCAL:instent restenosis
+"Ovarian Neoplasms, High-Grade Serous",27,,,,,0.556,unmapped,LOCAL:ovarian neoplasms high grade serous
+Pituitary Diseases,27,D010900,Pituitary Diseases,DOID:53,pituitary gland disease,0.7481,fuzzy_low,MESH:D010900
+Intervertebral disc disease,26,,,DOID:90,degenerative disc disease,0.7587,fuzzy_low,LOCAL:intervertebral disc disease
+Venous Thromboembolism,26,D054556,Venous Thromboembolism,,,0.5167,unmapped,MESH:D054556
+Ventricular Premature Complexes,25,D018879,Ventricular Premature Complexes,,,0.4646,unmapped,MESH:D018879
+Pediatric Obesity,25,D063766,Pediatric Obesity,,,0.6042,unmapped,MESH:D063766
+Nasal Polyps,25,D009298,Nasal Polyps,,,0.4667,unmapped,MESH:D009298
+Neonatal Sepsis,24,D000071074,Neonatal Sepsis,,,0.5933,unmapped,MESH:D000071074
+"Encephalomyelitis, Autoimmune, Experimental",23,D004681,"Encephalomyelitis, Autoimmune, Experimental",,,0.4977,unmapped,MESH:D004681
+"Lichen Planus, Oral",23,D017676,"Lichen Planus, Oral",DOID:9201,lichen planus,0.7785,fuzzy_low,MESH:D017676
+Oral mucosal melanoma,23,,,DOID:0050929,mucosal melanoma,0.7955,fuzzy_low,LOCAL:oral mucosal melanoma
+Ataxia Neuropathy Spectrum,22,,,,,0.5108,unmapped,LOCAL:ataxia neuropathy spectrum
+Human Cytomegalovirus Infections,21,,,DOID:0080827,human cytomegalovirus infection,0.8147,fuzzy_low,LOCAL:human cytomegalovirus infections
+Post-Concussion Syndrome,21,D038223,Post-Concussion Syndrome,,,0.689,unmapped,MESH:D038223
+Choroidal Neovascularization,21,D020256,Choroidal Neovascularization,,,0.6944,unmapped,MESH:D020256
+"Abortion, Spontaneous",21,D000022,"Abortion, Spontaneous",,,0.4938,unmapped,MESH:D000022
+"Hypertension, Pregnancy-Induced",20,D046110,"Hypertension, Pregnancy-Induced",DOID:10591,pre-eclampsia,0.7165,fuzzy_low,MESH:D046110
+Memory Disorders,20,D008569,Memory Disorders,,,0.0,unmapped,MESH:D008569
+"Obesity, Maternal",20,,,,,0.5707,unmapped,LOCAL:obesity maternal
+Peripheral Nerve Injuries,20,D059348,Peripheral Nerve Injuries,DOID:574,peripheral nervous system disease,0.7056,fuzzy_low,MESH:D059348
+Diabetic Macroangiopathy,20,,,,,0.6911,unmapped,LOCAL:diabetic macroangiopathy
+"Cerebral Infarction, Acute",19,,,DOID:3526,cerebral infarction,0.7947,fuzzy_low,LOCAL:cerebral infarction acute
+Necrobiotic Disorders,19,D017441,Necrobiotic Disorders,,,0.0,unmapped,MESH:D017441
+Necrosis,19,D009336,Necrosis,,,0.6702,unmapped,MESH:D009336
+Thyroid Nodule,19,D016606,Thyroid Nodule,,,0.5933,unmapped,MESH:D016606
+Zika Virus Infection,19,D000071243,Zika Virus Infection,,,0.7905,ambiguous_mesh,MESH:D000071243
+Familial Primary Pulmonary Hypertension,18,D065627,Familial Primary Pulmonary Hypertension,DOID:14557,primary pulmonary hypertension,0.8277,fuzzy_low,MESH:D065627
+"Heart Failure, Chronic",18,,,DOID:784,chronic kidney disease,0.7321,fuzzy_low,LOCAL:heart failure chronic
+"Opitz GBBB Syndrome, X-Linked",18,,,DOID:0080697,Opitz GBBB syndrome,0.7355,fuzzy_low,LOCAL:opitz gbbb syndrome x linked
+Drug Hypersensitivity,18,D004342,Drug Hypersensitivity,DOID:1205,allergic disease,0.7372,fuzzy_low,MESH:D004342
+Atrophy,18,D001284,Atrophy,,,0.6539,unmapped,MESH:D001284
+Cognitive Dysfunction,18,D060825,Cognitive Dysfunction,,,0.624,unmapped,MESH:D060825
+Critical Illness,17,D016638,Critical Illness,,,0.6759,unmapped,MESH:D016638
+Acute ischemic stroke,17,,,DOID:0051062,ischemic stroke,0.775,fuzzy_low,LOCAL:acute ischemic stroke
+Developmental Disabilities,16,D002658,Developmental Disabilities,,,0.5137,unmapped,MESH:D002658
+Diabetes Complications,16,D048909,Diabetes Complications,,,0.5833,unmapped,MESH:D048909
+Neoplasm Metastasis,16,D009362,Neoplasm Metastasis,,,0.5794,unmapped,MESH:D009362
+Osteochondrodysplasias,16,D010009,Osteochondrodysplasias,DOID:2256,osteochondrodysplasia,0.6349,mesh_best,MESH:D010009
+"Reperfusion Injury, Hepatic Ischemia",16,,,,,0.0,unmapped,LOCAL:reperfusion injury hepatic ischemia
+"Thyroid cancer, medullary",16,,,DOID:1781,thyroid cancer,0.7123,fuzzy_low,LOCAL:thyroid cancer medullary
+Radiation Injuries,16,D011832,Radiation Injuries,,,0.5861,unmapped,MESH:D011832
+"Azoospermia, Nonobstructive",15,,,,,0.5615,unmapped,LOCAL:azoospermia nonobstructive
+"Fibrosis, Atrial",15,,,,,0.6546,unmapped,LOCAL:fibrosis atrial
+Hypercholesterolemia,15,D006937,Hypercholesterolemia,DOID:13810,familial hypercholesterolemia,0.7056,fuzzy_low,MESH:D006937
+Ependymoma,14,D004806,Ependymoma,,,0.675,ambiguous_mesh,MESH:D004806
+Porcine Reproductive and Respiratory Syndrome,14,D019318,Porcine Reproductive and Respiratory Syndrome,,,0.55,unmapped,MESH:D019318
+Squamous Intraepithelial Lesions,14,D000081483,Squamous Intraepithelial Lesions,,,0.5956,unmapped,MESH:D000081483
+"Substance Abuse, Intravenous",13,D015819,"Substance Abuse, Intravenous",,,0.6976,unmapped,MESH:D015819
+Primary Graft Dysfunction,13,D055031,Primary Graft Dysfunction,,,0.5307,unmapped,MESH:D055031
+"Neoplasms, Multiple Primary",13,D009378,"Neoplasms, Multiple Primary",DOID:162,cancer,0.7252,fuzzy_low,MESH:D009378
+Postoperative Cognitive Complications,13,D000079690,Postoperative Cognitive Complications,,,0.49,unmapped,MESH:D000079690
+Pancreatic Diseases,13,D010182,Pancreatic Diseases,,,0.5956,unmapped,MESH:D010182
+Cicatrix,13,D002921,Cicatrix,,,0.0,unmapped,MESH:D002921
+Enterovirus Infections,13,D004769,Enterovirus Infections,,,0.4805,unmapped,MESH:D004769
+Community-Acquired Pneumonia,13,D000098968,Community-Acquired Pneumonia,,,0.5108,unmapped,MESH:D000098968
+Inflammatory response,13,,,,,0.5869,unmapped,LOCAL:inflammatory response
+Hypopharyngeal carcinoma,12,,,,,0.6975,unmapped,LOCAL:hypopharyngeal carcinoma
+Sexually Transmitted Diseases,12,D012749,Sexually Transmitted Diseases,,,0.0,unmapped,MESH:D012749
+Sars-Cov-2 Vaccination Breakthrough Infections,12,,,,,0.5439,unmapped,LOCAL:sars cov 2 vaccination breakthrough infections
+"Pleural Effusion, Malignant",12,D016066,"Pleural Effusion, Malignant",,,0.6857,unmapped,MESH:D016066
+Peritoneal Fibrosis,12,D056627,Peritoneal Fibrosis,,,0.664,unmapped,MESH:D056627
+Non-obstructive azoospermia,12,,,,,0.536,unmapped,LOCAL:non obstructive azoospermia
+Kidney Calculi,12,D007669,Kidney Calculi,,,0.5981,unmapped,MESH:D007669
+"Shock, Hemorrhagic",12,D012771,"Shock, Hemorrhagic",,,0.6738,unmapped,MESH:D012771
+"Hypertrophy, Left Ventricular",12,D017379,"Hypertrophy, Left Ventricular",,,0.6909,unmapped,MESH:D017379
+Drug-Induced Kidney Injury,12,,,,,0.5463,unmapped,LOCAL:drug induced kidney injury
+Coronary Occlusion,12,D054059,Coronary Occlusion,,,0.5827,unmapped,MESH:D054059
+"Central Nervous System, Non-Infectious",12,,,,,0.6871,unmapped,LOCAL:central nervous system non infectious
+"Arthritis, Juvenile",12,D001171,"Arthritis, Juvenile",DOID:676,systemic juvenile rheumatoid arthritis,0.7312,fuzzy_low,MESH:D001171
+Age-related cataract,12,,,DOID:0110244,cataract 28,0.7198,fuzzy_low,LOCAL:age related cataract
+Dyslipidemias,12,D050171,Dyslipidemias,,,0.624,unmapped,MESH:D050171
+Cranial Nerve Injuries,11,D020209,Cranial Nerve Injuries,,,0.689,unmapped,MESH:D020209
+Osteoporotic Fractures,11,D058866,Osteoporotic Fractures,,,0.0,unmapped,MESH:D058866
+Nonfunctioning pituitary adenomas,11,,,,,0.6781,unmapped,LOCAL:nonfunctioning pituitary adenomas
+"Infertility, Female",11,D007247,"Infertility, Female",DOID:12336,male infertility,0.7284,fuzzy_low,MESH:D007247
+Implantation Failure,11,,,,,0.5289,unmapped,LOCAL:implantation failure
+"Hernias, Diaphragmatic, Congenital",11,D065630,"Hernias, Diaphragmatic, Congenital",,,0.6496,unmapped,MESH:D065630
+Fever,11,D005334,Fever,DOID:11100,Q fever,0.7167,fuzzy_low,MESH:D005334
+Cumulative Trauma Disorders,11,D012090,Cumulative Trauma Disorders,,,0.0,unmapped,MESH:D012090
+Arteriovenous Fistula,11,D001164,Arteriovenous Fistula,,,0.5789,unmapped,MESH:D001164
+Chronic Rhinosinusitis With Nasal Polyps,11,,,,,0.0,unmapped,LOCAL:chronic rhinosinusitis with nasal polyps
+Cancer Pain,11,D000072716,Cancer Pain,,,0.6338,unmapped,MESH:D000072716

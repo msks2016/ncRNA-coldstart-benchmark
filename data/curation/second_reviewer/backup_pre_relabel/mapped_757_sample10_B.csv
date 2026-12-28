@@ -1,0 +1,77 @@
+raw_disease_name,human_decision,human_doid,human_relation,human_notes,reviewer_id,reviewed_at
+Acute Coronary Syndrome,unmapped,,,Acute coronary syndrome is a category spanning DOID:8805 (unstable angina/intermediate coronary syndrome) and DOID:9408 (acute myocardial infarction); DOID has no ACS node and DOID:3393 coronary artery disease is the parent category.,Moinul Islam,2026-11-12
+Adenocarcinoma of Lung,mapped,DOID:3910,synonym,DOID:3910 lung adenocarcinoma matches synonym 'adenocarcinoma of lung' (MeSH D000077192); DOID:7168 occult adenocarcinoma is a narrower variant.,Moinul Islam,2026-11-12
+Ameloblastoma,mapped,DOID:0050894,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Anodontia,mapped,DOID:13714,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Arteriosclerosis Obliterans,mapped,DOID:5160,exact,DOID primary name match.,Moinul Islam,2026-11-12
+"Arthritis, Psoriatic",mapped,DOID:9008,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Autism Spectrum Disorde,mapped,DOID:0060041,exact,"DOID:0060041 autism spectrum disorder exact name match (source has a typo, 'Disorde'; MeSH D000067877).",Moinul Islam,2026-11-12
+Blood Platelet Disorders,mapped,DOID:2218,synonym,DOID:2218 blood platelet disease carries EXACT synonym 'platelet disorder' (MeSH D001791).,Moinul Islam,2026-11-12
+Breast Neoplasms,mapped,DOID:1612,narrower,"DOID:1612 breast cancer is the node xref'd to MeSH D001943 (Breast Neoplasms); benign DOID:0060082 exists but carries no neoplasm synonym or MeSH xref, so only the malignant node exists for this term (asymmetry).",Moinul Islam,2026-11-12
+Bronchiolitis Obliterans Syndrome,mapped,DOID:2799,broader,"DOID:2799 bronchiolitis obliterans (MeSH D001989) is the only obliterative bronchiolitis node; post-transplant bronchiolitis obliterans syndrome is clinically this lesion, but DOID has no BOS-specific node, so the mapping is broader.",Moinul Islam,2026-11-12
+"Carcinoma, Endometrioid",mapped,DOID:2871,synonym,"DOID:2871 endometrial carcinoma carries EXACT synonym 'endometrioid carcinoma' and is the node xref'd to MeSH D018269 (Carcinoma, Endometrioid); DOID:2870/DOID:5828 are narrower site/histology variants.",Moinul Islam,2026-11-12
+Cartilage Diseases,mapped,DOID:1222,exact,DOID:1222 cartilage disease exact name match (source is plural); MeSH D002357.,Moinul Islam,2026-11-12
+Cerebral Infarction,mapped,DOID:3526,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Cervical cancer,mapped,DOID:4362,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Chagas Cardiomyopathy,unmapped,,,"DOID has no Chagas cardiomyopathy node: DOID:12140 Chagas disease has no children and no cardiomyopathy synonym, so mapping would be to the infectious parent and lose the cardiac-manifestation qualifier.",Moinul Islam,2026-11-12
+Colonic Neoplasms,ambiguous,,,Competing DOIDs: MeSH D003110 (Colonic Neoplasms) is xref'd by both DOID:235 colonic benign neoplasm (EXACT synonym 'colon neoplasm') and DOID:219 colon cancer (also DOID:234 colon adenocarcinoma); benign vs malignant cannot be resolved from the string.,Moinul Islam,2026-11-12
+"Colorectal Neoplasms, Hereditary Nonpolyposis",mapped,DOID:3883,synonym,DOID:3883 Lynch syndrome carries EXACT synonyms 'hereditary nonpolyposis colorectal cancer' and 'HNPCC' (MeSH D003123).,Moinul Islam,2026-11-12
+Congenital central hypoventilation syndrome,mapped,DOID:0060731,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Corneal Neovascularization,mapped,DOID:11382,exact,DOID primary name match.,Moinul Islam,2026-11-12
+"Dementia, Vascular",mapped,DOID:8725,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Demyelinating Diseases,mapped,DOID:3213,exact,DOID:3213 demyelinating disease exact name match (source is plural); MeSH D003711.,Moinul Islam,2026-11-12
+Diabetic Neuropathies,mapped,DOID:9743,exact,DOID:9743 diabetic neuropathy exact name match (source is plural); MeSH D003929.,Moinul Islam,2026-11-12
+"Enterocolitis, Necrotizing",mapped,DOID:8677,synonym,DOID:8677 perinatal necrotizing enterocolitis carries EXACT synonyms 'necrotizing enterocolitis'/'ENTEROCOLITIS NECROTIZING' (MeSH D020345); the 'perinatal' name qualifier reflects the neonatal disease.,Moinul Islam,2026-11-12
+Familial Primary Pulmonary Hypertension,mapped,DOID:14557,broader,"DOID:14557 primary pulmonary hypertension is the only PPH node (no familial-specific child; its MIM 178600/265400 and ORDO:422 xrefs cover the heritable form), so the DOID concept is broader than 'familial'.",Moinul Islam,2026-11-12
+"Fatty Liver, Alcoholic",unmapped,,,Rejected DOID:9452: steatotic liver disease is the aetiology-neutral umbrella (children are MASLD DOID:0080208 and MetALD DOID:0070508) even though it lists 'alcoholic fatty liver' as an EXACT synonym and xrefs MeSH D005235; no alcohol-specific steatosis node exists (DOID:0070658 is the broader ALD branch).,Moinul Islam,2026-11-12
+Graves Disease,mapped,DOID:12361,synonym,DOID:12361 Graves' disease carries EXACT synonym 'Graves disease' (MeSH D006111).,Moinul Islam,2026-11-12
+Graves Ophthalmopathy,mapped,DOID:0081120,exact,DOID primary name match.,Moinul Islam,2026-11-12
+"Heart Defects, Congenital",mapped,DOID:1682,synonym,DOID:1682 congenital heart disease: exact synonym 'Congenital Heart Defects' (MeSH-inverted source) and MESH:D006330 confirm same concept; no narrower node needed.,Moinul Islam,2026-11-12
+"Heart Diseases, Congenital",mapped,DOID:1682,synonym,"MeSH D006330 variant of 125: DOID:1682 congenital heart disease carries exact synonym 'Congenital Heart Defects'; 'Heart Diseases, Congenital' is the same descriptor entry term.",Moinul Islam,2026-11-12
+Hepatitis,mapped,DOID:2237,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Hepatitis E,mapped,DOID:4411,exact,DOID primary name match.,Moinul Islam,2026-11-12
+"Hepatitis, Autoimmune",mapped,DOID:2048,exact,DOID primary name match.,Moinul Islam,2026-11-12
+"Hyalinosis, Systemic",mapped,DOID:0111669,synonym,"DOID:0111669 hyaline fibromatosis syndrome: exact synonym 'systemic hyalinosis' plus MESH:D057770 (MeSH Hyalinosis, Systemic); same ANTXR2 disease, so the synonym hit is genuine.",Moinul Islam,2026-11-12
+"Hyperparathyroidism, Primary",mapped,DOID:11202,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Hypopharyngeal carcinoma,mapped,DOID:8533,broader,"DOID:8533 hypopharynx cancer (MESH:D007012); DOID has no hypopharyngeal carcinoma/SCC node (children are subsites only), so carcinoma maps to the broader site cancer.",Moinul Islam,2026-11-12
+Incontinentia Pigmenti,mapped,DOID:12305,synonym,"DOID:12305 Bloch-Sulzberger syndrome: exact synonym 'Incontinentia pigmenti' and MESH:D007184 (MeSH Incontinentia Pigmenti); eponymous, same disease.",Moinul Islam,2026-11-12
+Intervertebral Disc Degeneration,mapped,DOID:90,synonym,DOID:90 degenerative disc disease: exact synonym 'intervertebral disc degeneration'; definition is dehydration and tears of the intervertebral disc.,Moinul Islam,2026-11-12
+Intervertebral disc degeneration,mapped,DOID:90,synonym,"Case variant of uid 134: DOID:90 degenerative disc disease, exact synonym 'intervertebral disc degeneration'.",Moinul Islam,2026-11-12
+Intracranial aneurysm,mapped,DOID:10941,exact,DOID primary name match.,Moinul Islam,2026-11-12
+"Leiomyosarcoma, Uterine",mapped,DOID:5289,exact,"DOID:5289 uterus leiomyosarcoma; source is the MeSH-inverted form of the DOID name ('uterine' = 'uterus'), no broader/narrower gap.",Moinul Islam,2026-11-12
+Li-Fraumeni Syndrome,mapped,DOID:3012,exact,DOID primary name match.,Moinul Islam,2026-11-12
+"Lupus Erythematosus, Systemic",mapped,DOID:9074,exact,DOID primary name match.,Moinul Islam,2026-11-12
+"Lymphoma, Mantle-Cell",mapped,DOID:0050746,exact,DOID:0050746 mantle cell lymphoma exact name match (MeSH D020522); no other node competes.,Moinul Islam,2026-11-12
+Mesothelioma,ambiguous,,,"Competing DOIDs: DOID:2645 benign mesothelioma (carries MESH:D008654, the xref of the source term 'Mesothelioma') vs DOID:1790 malignant mesothelioma (usual clinical referent, MeSH D000086002); DOID has no generic mesothelioma node.",Moinul Islam,2026-11-12
+Metabolic Associated Fatty Liver  Disease,mapped,DOID:0080208,synonym,DOID:0080208 metabolic dysfunction-associated steatotic liver disease: exact synonyms 'metabolic-associated fatty liver disease' and 'MAFLD' (source has a double space); MESH:D065626.,Moinul Islam,2026-11-12
+Multiple System Atrophy,mapped,DOID:4752,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Muscular Dystrophies,mapped,DOID:9884,exact,DOID:9884 muscular dystrophy (plural of the DOID name; MESH:D009136 is MeSH 'Muscular Dystrophies'); group-level node exists and covers the term.,Moinul Islam,2026-11-12
+"Mycobacterium Infections, Nontuberculous",unmapped,,,"DOID has no nontuberculous mycobacterial infection node; only the specific DOID:2755 Mycobacterium avium complex disease (and immunodeficiency terms) - a member of the category, not the category itself.",Moinul Islam,2026-11-12
+Myeloproliferative Disorders,mapped,DOID:2226,synonym,"DOID:2226 myeloproliferative neoplasm = MeSH 'Myeloproliferative Disorders' (older name; exact synonym 'chronic myeloproliferative disease'); the MESH:D009196 xref DOID:4960 bone marrow cancer is a category, not the disease.",Moinul Islam,2026-11-12
+Nager acrofacial dysostosis,mapped,DOID:5768,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Nephrosclerosis,mapped,DOID:11664,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Nonsyndromic sensorineural hearing loss,ambiguous,,,"Competing DOIDs: DOID:0050563 nonsyndromic deafness (exact synonyms 'nonsyndromic hearing loss'/'nonsyndromic hereditary hearing loss', but no sensorineural qualifier) vs DOID:10003 sensorineural hearing loss (MESH:D006319, but no nonsyndromic qualifier); no node combines both.",Moinul Islam,2026-11-12
+Obesity,mapped,DOID:9970,exact,DOID primary name match.,Moinul Islam,2026-11-12
+"Osteoarthritis, Knee",mapped,DOID:8398,broader,"DOID:8398 osteoarthritis has no site-specific children (no knee node anywhere in DOID), so the knee qualifier is unmodelled and the DOID node is broader.",Moinul Islam,2026-11-12
+Osteochondrodysplasias,mapped,DOID:2256,exact,DOID:2256 osteochondrodysplasia (plural of the DOID name; MESH:D010009 = MeSH 'Osteochondrodysplasias'); definition is defective cartilage/bone development.,Moinul Islam,2026-11-12
+"Ovarian Failure, Premature",mapped,DOID:5426,synonym,"DOID:5426 primary ovarian insufficiency: exact synonym 'premature ovarian failure' and MESH:D016649 (MeSH Primary Ovarian Insufficiency); MeSH-inverted source, same entity.",Moinul Islam,2026-11-12
+"Ovarian Neoplasms, High-Grade Serous",mapped,DOID:0050933,broader,"DOID:0050933 ovarian serous carcinoma has no children and no grade distinction, so 'high-grade serous' ovarian neoplasm maps to this broader node.",Moinul Islam,2026-11-12
+Ovarian endometriosis,mapped,DOID:11432,synonym,DOID:11432 endometriosis of ovary has EXACT synonym 'ovarian endometriosis' (ICD10 N80.1).,Moinul Islam,2026-11-12
+Pancreatic Carcinoma,mapped,DOID:4905,exact,DOID primary name match.,Moinul Islam,2026-11-12
+"Pancreatitis, Chronic",mapped,DOID:0051065,exact,DOID primary name match.,Moinul Islam,2026-11-12
+"Papilloma, Choroid Plexus",mapped,DOID:2626,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Periodontitis,mapped,DOID:824,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Pheochromocytoma,mapped,DOID:0050771,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Primary Ovarian Insufficiency,mapped,DOID:5426,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Retinal Degeneration,mapped,DOID:8466,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Rift Valley Fever,mapped,DOID:1328,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Salivary Gland Neoplasms,mapped,DOID:8850,narrower,"DOID:8850 salivary gland cancer (malignant neoplasm of salivary gland); DOID has no salivary-gland neoplasm node covering benign tumours, so the malignant node is narrower than 'Neoplasms' - asymmetry noted.",Moinul Islam,2026-11-12
+"Sleep Apnea, Obstructive",mapped,DOID:0050848,exact,DOID primary name match.,Moinul Islam,2026-11-12
+"Substance Abuse, Intravenous",mapped,DOID:302,broader,"DOID:302 substance abuse (maladaptive substance use); the intravenous route is not modelled and no IV drug abuse node exists, so the DOID node is broader.",Moinul Islam,2026-11-12
+Toxoplasmosis,mapped,DOID:9965,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Tricuspid Valve Insufficiency,mapped,DOID:4080,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Uremia,mapped,DOID:4676,exact,DOID primary name match.,Moinul Islam,2026-11-12
+Wilms Tumor,mapped,DOID:2154,synonym,"DOID:2154 nephroblastoma: synonym 'Wilms' tumor' (RELATED) and MESH:D009396 (MeSH Wilms Tumor); DOID:5176 renal Wilms' tumor is a narrower subtype, not the generic term.",Moinul Islam,2026-11-12
+arteriosclerotic cardiovascular disease,mapped,DOID:2348,exact,DOID primary name match.,Moinul Islam,2026-11-12
+osteogenesis imperfecta type 1,mapped,DOID:0110334,exact,DOID primary name match.,Moinul Islam,2026-11-12
+salivary gland adenoid cystic carcinoma,mapped,DOID:4866,exact,DOID primary name match.,Moinul Islam,2026-11-12

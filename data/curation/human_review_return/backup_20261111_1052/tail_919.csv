@@ -1,0 +1,920 @@
+"raw_disease_name","n_records_total","n_HMDD","n_LncRNADisease","n_CircR2Disease","human_decision","human_concept","human_doid","human_relation","human_notes","reviewer_id","reviewed_at"
+"ACTH Syndrome, Ectopic",3,3,0,0,"mapped",,"DOID:0060890","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"AIDS Dementia Complex",2,2,0,0,"ambiguous",,,,"conf=2; AIDS dementia complex has no active DOID class; DOID:1305 is deprecated (obsolete); DOID:9004086 is an RGD secondary term not active; active concepts are MeSH D015526, MONDO:0020689, EFO:0002608/0007948","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"AIDS-Associated Nephropathy",1,1,0,0,"ambiguous",,,,"conf=2; AIDS-associated nephropathy has no active DOID class; DOID:1311 is deprecated (obsolete); DOID:9008782 is an RGD secondary term not active; active concepts are MONDO:0005798 and MeSH D016263","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Abnormalities, Drug-Induced",2,2,0,0,"ambiguous",,,,"conf=2; abnormalities drug-induced has no active DOID class; DOID:9007828 is an RGD secondary term not active; active concept is MeSH D000014 (congenital abnormality category, C16.131.042), a generic heading not a specific disease","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Abortion",4,4,0,0,"ambiguous",,,,"conf=2; abortion is a reproductive system symptom (SYMP:0000197) and generic MeSH heading D000028, not an active DOID disease class; DOID:11946 is deprecated (obsolete habitual abortion); specific types exist only as RGD secondary entries (DOID:9003281 spontaneous, DOID:9003743 septic, DOID:9007547 incomplete), none active and none covering the generic concept","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Abortion, Septic",2,2,0,0,"ambiguous",,,,"conf=2; septic abortion has no active DOID class; DOID:2910 is deprecated (obsolete); DOID:9003743 is an RGD secondary term not active; active concepts are MeSH D000031, EFO:1001177, SNOMED CT 30260009","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Absent corpus callosum cataract immunodeficiency",1,1,0,0,"mapped",,"DOID:0060356","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Achard-Thiers syndrome",1,1,0,0,"ambiguous",,,,"conf=2; Achard-Thiers syndrome has no active DOID class; DOID:9005861 is an RGD secondary term not active; MeSH C536013 is a supplementary concept; active concepts are MONDO:0021752, SNOMED CT 34041001, MedGen C0271732","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Acidosis",5,5,0,0,"ambiguous",,,,"conf=2; acidosis is a pathologic condition (MeSH D000138, NCIt C83504 Finding, NDF-RT Disease/Finding), not a specific disease entity; active DOID has only specific subtypes (DOID:0050758 metabolic acidosis, DOID:3650 lactic acidosis, DOID:1837 diabetic ketoacidosis), no general acidosis class","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Acidosis, Respiratory",1,1,0,0,"ambiguous",,,,"conf=2; respiratory acidosis has no active DOID class; DOID:9003954 is an RGD secondary term not active; MeSH D000142 is a pathologic condition, NCIt C50728 is a Finding; active DOID has only metabolic acidosis DOID:0050758, lactic acidosis DOID:3650, diabetic ketoacidosis DOID:1837, not respiratory acidosis","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Actinic cheilitis",4,4,0,0,"ambiguous",,,,"conf=2; actinic cheilitis has no active DOID class; DOID:9001995 is an RGD secondary term not active; MeSH C535669 is a supplementary concept; active concepts are SNOMED CT 46795000 and MONDO:0043300; pre-malignant condition, not a malignant neoplasm","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Acute  Kidney Injury",1,1,0,0,"mapped",,"DOID:3021","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Acute Aortic   Dissection",2,2,0,0,"mapped",,"DOID:0080685","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Acute Coronary Syndrome, Non-St  Elevation",3,3,0,0,"ambiguous",,,,"conf=2; acute coronary syndrome non-ST elevation (NSTE-ACS/NSTEMI) has no active DOID class; general ACS exists only as RGD secondary DOID:9001686 (MeSH D054058, EFO:0005672); active DOID has only the broader DOID:5844 myocardial infarction, which does not capture the non-ST-elevation qualifier","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Acute Disease",4,4,0,0,"ambiguous",,,,"conf=2; acute disease has no active DOID class; DOID:9003630 is an RGD secondary term not active; MeSH D000208 (C23.550.291.125) is a generic indexing heading describing disease course, not a specific disease entity","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Acute Heart Failure",1,1,0,0,"ambiguous",,,,"conf=2; acute heart failure has no active DOID class; DOID:6000 congestive heart failure is the general class and loses the acute qualifier; DOID:9651 systolic and DOID:9775 diastolic are functional subtypes, not acute; acute heart failure exists as NCIt C0264714, SNOMED CT 56675007, MONDO:0005252 (same as unmapped_208 row 94 and blockers_16 row 13)","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Acute Lung Injury, Hyperoxic",2,2,0,0,"ambiguous",,,,"conf=2; acute lung injury hyperoxic has no active DOID class; DOID:9004237 Hyperoxic Lung Injury is an RGD secondary term not active; MeSH models it via D055371 Acute Lung Injury + D018496 Hyperoxia; active DOID has no combined class","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Acute Uterine Injury",1,1,0,0,"ambiguous",,,,"conf=2; acute uterine injury has no active DOID class; used in research literature for LPS-induced experimental models of intrauterine injury, not a clinical disease class; active concepts are SNOMED CT 125637003 Injury of uterus (Injury or Poisoning) and MedDRA 10061401; DOID has only the secondary DOID:9002523 Uterine Perforation (specific injury type, not active)","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Adenocarcinoma Of Esophagus",5,3,2,0,"mapped",,"DOID:4914","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Adenocarcinoma, Sebaceous, Eyelid",1,1,0,0,"mapped",,"DOID:4839","broader","conf=2","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Adenocarcinoma, Sebaceous, Ocular",2,2,0,0,"mapped",,"DOID:4839","broader","conf=2","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Adenocarcinoma, Sinonasal Intestinal",1,1,0,0,"ambiguous",,,,"conf=2; sinonasal intestinal-type adenocarcinoma has no active DOID class; NCIt C3898709 is the active concept; MONDO has no ITAC class (closest MONDO:0002418 ethmoid sinus adenocarcinoma is site-specific, not ITAC); active DOID has only site-specific sinus adenocarcinomas (DOID:2766 ethmoid, DOID:7684 maxillary) and the broader DOID:0050619 paranasal sinus cancer, none capturing the intestinal-type histology","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Adenoviridae Infections",4,4,0,0,"ambiguous",,,,"conf=2; adenoviridae infections has no active DOID class; DOID:9000873 is an RGD secondary term not active; active concepts are MeSH D000257 and MONDO:0043479 (adenoviridae infectious disease); EFO:1001259 cross-references the secondary DOID","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Adrenocortical Carcinoma, Pediatric",4,4,0,0,"mapped",,"DOID:3948","broader","conf=2","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Aging",2,0,2,0,"ambiguous",,,,"conf=2; aging is a biological process/physiological phenomenon (MeSH D000375 under Biological Sciences G07.345.124, GO:0007568), not a disease entity; DOID:9007997 is an RGD secondary term not active; active DOID has only specific age-related diseases, no general aging class","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Airway Inflammation",5,5,0,0,"ambiguous",,,,"conf=2; airway inflammation is a pathological process, not a disease entity in active DOID; it is a defining feature of asthma (DOID:2841) and chronic asthma (DOID:0080809) but has no standalone class; MeSH indexes it under Inflammation D007249 and the specific airway diseases","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Airway Obstruction",1,1,0,0,"ambiguous",,,,"conf=2; airway obstruction is a MeSH finding category (D000402, C08.618.085; NCIt C50463 Finding), not a specific disease entity; DOID:2320 obstructive lung disease is the disease category defined by airway obstruction, closely related but a disease class rather than the general finding","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Alcohol Induced Neurogenic Inflammation",1,1,0,0,"ambiguous",,,,"conf=2; alcohol-induced neurogenic inflammation is a mechanistic/pathological process, not a disease entity in active DOID; neurogenic inflammation itself is an RGD secondary term DOID:9001579 (MeSH D020078, pathologic process); ethanol-induced neurogenic inflammation via TRPV1 is documented in the literature for airways, trigeminovascular system, and pancreas, but has no active DOID class","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Alcohol Withdrawal Syndrome",1,1,0,0,"mapped",,"DOID:0060001","broader","conf=2","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Allergic Airway Inflammation",1,1,0,0,"ambiguous",,,,"conf=2; allergic airway inflammation is the IgE-mediated pathological process underlying allergic asthma and allergic rhinitis, not a disease entity in active DOID; DOID models the diseases (DOID:4481 allergic rhinitis, asthma DOID:2841) and the allergy category (DOID:0060496 respiratory allergy with airway allergy synonym), not the inflammation process itself","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Altitude Sickness",2,2,0,0,"ambiguous",,,,"conf=2; altitude sickness has no active DOID class; DOID:9005785 is an RGD secondary term not active; MeSH D000532 (Respiratory Tract Diseases, C08.618.020) is the active descriptor; MONDO:0006625 and EFO:1000782 are the active ontology classes; NCIt C0002351 classifies it as Injury or Poisoning","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"American Tegumentary Leishmaniasis",1,1,0,0,"mapped",,"DOID:9155","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Amyotrophic lateral sclerosis",3,0,0,3,"mapped",,"DOID:332","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Anaphylaxis",2,2,0,0,"mapped",,"DOID:0060056","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Anemia, Refractory, with Excess of Blasts",1,1,0,0,"ambiguous",,,,"conf=2; refractory anemia with excess of blasts (RAEB) has no active DOID class; DOID:9005969 is an RGD secondary term not active; active concepts are MeSH D000754, NCIt C7506 (Myelodysplastic Syndrome with Excess Blasts, Malignant Neoplastic Process), MONDO:0019454; nearest active DOID is DOID:0050908 myelodysplastic syndrome (broader parent)","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Angina Pectoris",2,2,0,0,"ambiguous",,,,"conf=2; angina pectoris is a symptom/clinical syndrome (MeSH D000787, under Cardiovascular Diseases and Signs/Symptoms C23.888.592.612.233.500), not a specific disease entity in active DOID; DOID:9000483 is an RGD secondary term not active; the only active DOID candidate is DOID:0111151 Prinzmetal angina, a specific variant, not the general concept","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Angiogenesis",1,0,0,1,"ambiguous",,,,"conf=2; angiogenesis is a biological process (GO:0001525, MeSH D000935 under Biological Sciences/Physiological Phenomena), not a disease entity; no active DOID class; active DOID has only diseases featuring pathological angiogenesis (e.g. DOID:9719 neovascular inflammatory vitreoretinopathy), not the process itself","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Anhedonia",2,2,0,0,"ambiguous",,,,"conf=2; anhedonia is a symptom/phenotype (MeSH D059445 under Nervous System Diseases/Signs and Symptoms/Behavior Mechanisms, HPO HP:0012154, MedGen C0178417 Mental or Behavioral Dysfunction), not a disease entity; DOID:9006604 is an RGD secondary term not active; active DOID has only the psychiatric diseases featuring anhedonia (depressive disorder, schizophrenia), not the symptom itself","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Ankle Fractures",1,1,0,0,"ambiguous",,,,"conf=2; ankle fractures has no active DOID class; DOID:9006786 is an RGD secondary term not active; active concepts are MeSH D064386 (Wounds and Injuries, C26.404.014), NCIt C26989 (Finding), EFO:0009615; active DOID has only the secondary bone fractures DOID:9002589, not the ankle-specific concept","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Anterior Cruciate Ligament Injuries",3,3,0,0,"ambiguous",,,,"conf=2; anterior cruciate ligament injuries has no active DOID class; DOID:9000920 is an RGD secondary term not active; active concept is MeSH D000070598 (Wounds and Injuries, C26.558.554.213, introduced 2017); EFO models the broader ligament rupture EFO:1002012, and RGD carries secondary DOID:9007994 ligament rupture, none active in DOID","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Aortic Valve, Calcification of",2,0,2,0,"ambiguous",,,,"conf=2; aortic valve calcification has no active DOID class; DOID:9004397 is an RGD secondary term not active; MeSH C562942 is a supplementary concept; active concepts are MONDO:0005463, SNOMED CT 250978003 (Acquired Abnormality), and EFO:0005239 is deprecated (replaced by MONDO)","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Aortic valve calcification",1,0,0,1,"ambiguous",,,,"conf=2; aortic valve calcification has no active DOID class; DOID:9004397 is an RGD secondary term not active; MeSH C562942 is a supplementary concept; active concepts are MONDO:0005463, SNOMED CT 250978003 (Acquired Abnormality), and EFO:0005239 is deprecated (replaced by MONDO)","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Aortopathies",2,2,0,0,"mapped",,"DOID:520","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Ape Diseases",1,1,0,0,"ambiguous",,,,"conf=2; ape diseases is an animal disease category (MeSH D018420 under Animal Diseases/Primate Diseases C22.735.050), not a human disease entity; DOID:9002837 is an RGD secondary term not active; active concept is MONDO:0025152 (non-human ape disease)","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Apparent mineralocorticoid excess",2,2,0,0,"mapped",,"DOID:4367","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Arene Oxide Detoxification Defect",1,1,0,0,"ambiguous",,,,"conf=2; arene oxide detoxification defect is a pharmacogenetic susceptibility trait (epoxide hydrolase/EPHX1-related), not a disease entity; DOID:9008528 is an RGD secondary term not active; MeSH C565043 is a supplementary concept mapped to Metabolism, Inborn Errors; NCIt C1851507 classifies it as Disease or Syndrome; GTR lists it as a synonym of Phenytoin toxicity","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Aristolochic Acid Induced Nephropathy",1,1,0,0,"mapped",,"DOID:3052","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Arm Lymphedema",2,2,0,0,"ambiguous",,,,"conf=2; arm lymphedema has no active DOID class; DOID:4977 is the general lymphedema concept without arm location; SNOMED CT 312830007 Lymphedema of arm is retired (2012), active replacement 449621009 is upper-arm-specific; MeSH D000072656 Breast Cancer Lymphedema is the treatment-related arm/shoulder concept, not general arm lymphedema","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Arrhythmogenic Heart Diseases",1,1,0,0,"ambiguous",,,,"conf=2; arrhythmogenic heart diseases is an umbrella clinical term covering arrhythmogenic right ventricular cardiomyopathy (DOID:0050431), arrhythmogenic biventricular cardiomyopathy (DOID:0070535), and arrhythmogenic left ventricular cardiomyopathy (DOID:0070534); no active DOID class for the general category; the candidates are specific subtypes, none covering the umbrella","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Arsenic Poisoning",1,1,0,0,"ambiguous",,,,"conf=2; arsenic poisoning has no active DOID class; DOID:9007964 is an RGD secondary term not active; MeSH D020261 is the active descriptor (Nervous System Diseases/Neurotoxicity Syndromes C10.720.475.150, Chemically-Induced Disorders/Poisoning C25.723.098); NCIt C0311375 classifies it as Injury or Poisoning","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Arteriovenous Malformations",1,1,0,0,"mapped",,"DOID:11294","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Arthritis, Gouty, Chronic",3,3,0,0,"ambiguous",,,,"conf=2; chronic gouty arthritis has no active DOID class; active concepts are SNOMED CT 68451005 (Chronic arthritis due to gout) and NCIt C0268108 (Chronic gouty arthritis); MeSH D015210 Arthritis, Gouty distinguishes acute from chronic; active DOID has only the general DOID:13189 gout, which does not capture the chronic arthritis manifestation","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Arthritis, Temporomandibular",1,1,0,0,"ambiguous",,,,"conf=2; arthritis of temporomandibular joint has no active DOID class; active concept is SNOMED CT 91944005 (Arthritis of temporomandibular joint, classified under Arthritis and TMJ disorder); MeSH D013705 Temporomandibular Joint Disorders is the broader category; DOID has only RGD secondary entries DOID:9006281 (TMJ Disorders, broader) and DOID:9008022 (TMJ Osteoarthritis, different subtype), neither active","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Arthrogryposis and ectodermal dysplasia",1,1,0,0,"ambiguous",,,,"conf=2; arthrogryposis and ectodermal dysplasia has no active DOID class; DOID:9002687 is an RGD secondary term not active; active concepts are OMIM 601701 (Alves syndrome/TODV syndrome/trichooculodermovertebral syndrome), MONDO:0011131, SNOMED CT 786039009, and NCIt C1866427; MeSH C537441 is a supplementary concept","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Ascites",1,1,0,0,"ambiguous",,,,"conf=2; ascites is a symptom (SYMP:0000526) and MeSH pathologic process (D001201, C23.550.081), NCIt C143300 Finding, not a disease entity; DOID:9006095 is an RGD secondary term not active; active DOID has only specific diseases featuring ascites (e.g. DOID:0080560), not the symptom itself","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Asphyxia",3,3,0,0,"ambiguous",,,,"conf=2; general asphyxia has no active DOID class; DOID:9001041 is an RGD secondary term not active; active concepts are MeSH D001237, NCIt C50465, EFO:0009446; DOID:11088 is asphyxia neonatorum (newborn-specific, narrower than the general string); asphyxiating thoracic dystrophy candidates are unrelated","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Asthma, Allergic, Seasonal",2,2,0,0,"ambiguous",,,,"conf=2; seasonal allergic asthma has no active DOID class; DOID:9415 allergic asthma is the broader class covering all inhaled allergens (pollen, dust mite, pet dander, mold) without the seasonal qualifier; active concept is SNOMED CT 445427006 Seasonal asthma (disorder); MeSH D012130 Respiratory Hypersensitivity is the broader category","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Asthma, Severe",1,1,0,0,"mapped",,"DOID:0080824","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Asthma-Chronic Obstructive Pulmonary Disease Overlap Syndrome",3,3,0,0,"ambiguous",,,,"conf=2; asthma-COPD overlap syndrome (ACOS) has no active DOID class; DOID:9007595 is an RGD secondary term not active; active concepts are MeSH D000080445 (introduced 2020), SNOMED CT 10692761000119107, and MedGen C4038730 (Disease or Syndrome)","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Asymptomatic Infections",4,4,0,0,"ambiguous",,,,"conf=2; asymptomatic infections has no active DOID class; DOID:9003908 is an RGD secondary term not active; MeSH D058345 (Infections C01.125, Pathologic Processes C23.550.291.187.500) is a generic infection category covering subclinical/inapparent/presymptomatic infections, not a specific disease entity; NCIt C0275522 cross-references the same concept","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Ataxia with vitamin E deficiency",5,5,0,0,"mapped",,"DOID:0090028","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Atopic Asthma",1,1,0,0,"mapped",,"DOID:0080811","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Atrial Fibrillation-Valvular Heart Disease",1,1,0,0,"ambiguous",,,,"conf=2; atrial fibrillation-valvular heart disease has no active DOID class; active concept is SNOMED CT 313377641000119105 (Atrial fibrillation due to heart valve disorder, synonym Valvular atrial fibrillation, Disease or Syndrome); active DOID has separate DOID:0060224 atrial fibrillation and DOID:4079 heart valve disease, but no combined class","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Atrial Myosins",2,2,0,0,"ambiguous",,,,"conf=2; atrial myosins is a MeSH chemical/protein descriptor (D024743, myosin type II isoforms in atrial muscle), not a disease entity; DOID models diseases, not proteins; related disease concepts exist for genes encoding atrial myosins (MYH6: atrial septal defect 3 DOID:0110108, dilated cardiomyopathy 1EE DOID:0110453; MYL4: familial atrial fibrillation 18 DOID:9005256), but the protein family itself has no DOID class","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Atypical Squamous Cells of the Cervix",3,3,0,0,"ambiguous",,,,"conf=2; atypical squamous cells of the cervix is a cytological finding (MeSH D065309, C23.149.500, C04.834.818.249; NCIt C8434 Finding) on Pap smear, not a specific disease entity; DOID:9007111 is an RGD secondary term not active; active DOID has only the specific cervical lesions it may indicate (CIN, squamous cell carcinoma), not the finding itself","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Autographa californica multiple nuclear polyhedrosis virus",1,1,0,0,"ambiguous",,,,"conf=2; Autographa californica multiple nuclear polyhedrosis virus is a virus species (ICTV: Alphabaculovirus aucalifornicae, formerly A. californica multiple nucleopolyhedrovirus), not a disease; MeSH C000623720 is a supplementary concept mapped to Nucleopolyhedroviruses; NCIt C1629281 semantic type Virus; DOID models diseases, not viruses, so no DOID class exists","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Autoimmune enteropathy",1,1,0,0,"ambiguous",,,,"conf=2; autoimmune enteropathy has no active DOID class; DOID:9006986 is an RGD secondary term not active; MeSH C538273 is a supplementary concept; active concept is MONDO:0019787; candidates DOID:0111946 (immunodeficiency 31C, STAT1 GOF) and DOID:0090110 (IPEX, FOXP3) are specific genetic syndromes featuring autoimmune enteropathy, narrower than the general concept","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Autolysis",1,1,0,0,"ambiguous",,,,"conf=2; autolysis is a post-mortem pathologic process (MeSH D000069577, Pathologic Processes C23.550.076; NCIt C16226 Pathologic Function), not a disease entity; DOID:9000934 is an RGD secondary term not active; active DOID models diseases, not post-mortem tissue breakdown processes","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Avian Leukosis",2,2,0,0,"ambiguous",,,,"conf=2; avian leukosis is a non-human animal disease (MeSH D001353 under Animal Diseases/Bird Diseases C22.131.094, transmissible viral diseases of chickens and turkeys; SNOMED CT 407505002, NCIt C0004421 Neoplastic Process); RGD carries a secondary DOID entry not active; MONDO:0005583 non-human animal disease is the active ontology parent; DOID models human diseases, so no active DOID class exists","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Avitaminosis",2,2,0,0,"ambiguous",,,,"conf=2; avitaminosis has no active DOID class; DOID:8450 is a legacy/obsolete identifier rejected by the local ontology check; active concept is MONDO:0024298 (vitamin deficiency disorder, with avitaminosis as exact synonym); MeSH D001361 is the active descriptor","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Avulavirus Infections",1,1,0,0,"ambiguous",,,,"conf=2; avulavirus infections has no active DOID class; DOID:9002653 is an RGD secondary term not active; MeSH D045463 (Virus Diseases, C01.925.782.580.600.080) is the active descriptor; MONDO:0005896 Paramyxoviridae infectious disease is the active parent class listing avulavirus infections as a subtype; NCIt C1258034 Disease or Syndrome","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Axial spondyloarthritis",1,0,0,1,"ambiguous",,,,"conf=2; axial spondyloarthritis has no active DOID class; it is a clinical spectrum encompassing non-radiographic axSpA and radiographic axSpA (ankylosing spondylitis DOID:7147); active DOID has the broader DOID:1123 spondyloarthropathy (includes peripheral forms) and the narrower DOID:7147 ankylosing spondylitis, but no class for the axial-specific concept; MONDO:0005095/EFO:0000706 are the broader spondyloarthropathy classes","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Basal Ganglia Hemorrhage",1,1,0,0,"ambiguous",,,,"conf=2; basal ganglia hemorrhage has no active DOID class; DOID:9002599 is an RGD secondary term not active; MeSH D020145 (Nervous System Diseases, Cardiovascular Diseases, Pathologic Processes) is the active descriptor; active DOID has only the broader parent DOID:10991 basal ganglia cerebrovascular disease, which covers hemorrhage, infarction, and ischemia, not the hemorrhage-specific concept","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Bird Diseases",1,1,0,0,"ambiguous",,,,"conf=2; bird diseases is an animal disease heading (MeSH D001715 under Animal Diseases C22.131), not a human disease entity; RGD secondary DOID entry not active; active ontology parent is MONDO:0005583 non-human animal disease; DOID models human diseases, so no active DOID class exists","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Birth Weight",1,1,0,0,"ambiguous",,,,"conf=2; birth weight is a physiological measurement (MeSH D001724 under Physiological Phenomena/Body Weights and Measures G07.345.249.500; NCIt C81299 Clinical Attribute; LOINC 8339-4), not a disease entity; DOID models diseases, so no DOID class exists; diseases defined by abnormal birth weight (e.g. fetal macrosomia) are separate concepts","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Bisphosphonate-Associated Osteonecrosis of the Jaw",3,3,0,0,"ambiguous",,,,"conf=2; bisphosphonate-associated osteonecrosis of the jaw (BRONJ) has no active DOID class; DOID:900xxxx RGD secondary term not active; MeSH D059266 (introduced 2012, C05.116.852.087, C05.500.086, C07.320.086, C23.550.717.732.183) is the active descriptor; clinical terminology updated to Medication-Related Osteonecrosis of the Jaw (MRONJ) in 2014 to include denosumab/antiangiogenics; active DOID has only the broader DOID:10159 osteonecrosis, not the jaw-specific drug-associated concept","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Bisphosphonate-Associated Osteonecrosis Of The Jaw",1,1,0,0,"ambiguous",,,,"conf=2; bisphosphonate-associated osteonecrosis of the jaw (BRONJ) has no active DOID class; DOID:900xxxx RGD secondary term not active; MeSH D059266 (introduced 2012, C05.116.852.087, C05.500.086, C07.320.086, C23.550.717.732.183) is the active descriptor; clinical terminology updated to Medication-Related Osteonecrosis of the Jaw (MRONJ) in 2014 to include denosumab/antiangiogenics; active DOID has only the broader DOID:10159 osteonecrosis, not the jaw-specific drug-associated concept (same as row 76, capitalization variant)","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Bk Virus Infections",1,1,0,0,"ambiguous",,,,"conf=2; BK virus infections has no active DOID class; DOID:9000386 Polyomavirus Infections is an RGD secondary term not active; MeSH D027601 Polyomavirus Infections is the broader active descriptor; active DOID has only DOID:0040086 Polyomavirus-associated nephropathy (PVAN), the BK-virus renal disease specifically, which is narrower than the general infection string","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Bladder Fibrosis",1,1,0,0,"ambiguous",,,,"conf=2; bladder fibrosis has no active DOID class; active concepts are SNOMED CT 95587009 (Fibrosis of urinary bladder, with Bladder fibrosis as synonym) and MedDRA 10005042 (Acquired Abnormality); MP:0011769 models it as urinary bladder fibrosis (pathological process); active DOID has only the broader DOID:365 bladder disease, not the fibrosis concept; note DOID:754 bladder tuberculosis results in bladder wall fibrosis but is a distinct infectious disease","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Blast Crisis",4,4,0,0,"ambiguous",,,,"conf=2; blast crisis has no active DOID class; DOID:9002473 is an RGD secondary term not active; MeSH D001752 (Leukemia, Myelogenous, Chronic, BCR-ABL Positive C04.557.337.539.250.100; Neoplastic Processes C23.550.727.098.500.110) is the active descriptor; SNOMED CT 413656006 Blastic phase chronic myeloid leukemia (Neoplastic Process); EFO:1000131 is obsolete, replaced by MONDO:0006115; active DOID has only the parent DOID:0081088 CML BCR-ABL1 positive, not the blast-crisis phase","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Blood Coagulation Disorders, Traumatic, Acute",1,1,0,0,"ambiguous",,,,"conf=2; blood coagulation disorders traumatic acute (ATC/ACOTS) has no active DOID class; DOID:9002314 Acute Traumatic Coagulopathy is an RGD secondary term not active; its exact synonyms include ACOTS, ATC, Coagulopathy of trauma, trauma-induced coagulopathy; MeSH indexes it via Blood Coagulation Disorders D001778 + Wounds and Injuries + Acute Disease; clinical literature defines ATC as early post-trauma haemostatic impairment distinct from the broader TIC","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Body Integrity Identity Disorder",2,2,0,0,"ambiguous",,,,"conf=2; body integrity identity disorder (BIID) has no active DOID class; MeSH D000081042 (introduced 2020, Mental Disorders F03.875.225) is the active descriptor; active clinical terminology is Body integrity dysphoria (BID) — MedGen C4546282 Mental or Behavioral Dysfunction, SNOMED CT 762532001, MONDO:0850100, Orphanet 623789, ICD-11 6C21; GSSO cross-references DOID:4737 somatoform disorder as the broader parent, not a specific BIID class","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Body Weight",1,1,0,0,"ambiguous",,,,"conf=2; body weight is a physiological measurement (MeSH D001835 under Physiological Phenomena/Body Weights and Measures G07.345.249; NCIt C25208 Clinical Attribute; LOINC 29463-7), not a disease entity; DOID models diseases, so no DOID class exists; diseases defined by abnormal body weight (obesity DOID:9970, cachexia) are separate concepts","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Bone Diseases, Developmental",1,1,0,0,"ambiguous",,,,"conf=2; bone diseases developmental has no active DOID class; DOID:1765 is a legacy/obsolete identifier rejected by the local ontology check; active concept is MeSH D001848 (Bone Diseases, Developmental, C05.116.099); CLO/BioPortal carry DOID:1765 as a derived mapping, not an active DO term","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Bone Marrow Myelofibrosis",1,1,0,0,"mapped",,"DOID:4971","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Bone Pain",1,1,0,0,"ambiguous",,,,"conf=2; bone pain is a sign/symptom (MeSH D000071415 under Signs and Symptoms/Pain C23.888.592.612.841.100; NCIt C27032 Sign or Symptom; SNOMED CT 90655000 finding; DO Symptom SYMP:0000559), not a disease entity; RGD secondary DOID entry not active; active DOID has only the diseases featuring bone pain (bone cancer, osteomyelitis, fracture), not the symptom itself","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Bone Regeneration",1,1,0,0,"ambiguous",,,,"conf=2; bone regeneration is a physiological/regenerative process (MeSH D016372 under Musculoskeletal Physiological Phenomena G11.427.102.500 and Regenerative Medicine; GO:0061026; NCIt C19339 Organ or Tissue Function), not a disease entity; RGD secondary DOID entry not active; active DOID has only diseases of abnormal bone remodeling (osteopetrosis, Paget's disease), not the normal regenerative process","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Bone-Associated Metastatic Breast Cancer",1,1,0,0,"ambiguous",,,,"conf=2; bone-associated metastatic breast cancer has no active DOID class; active concept is NCIt C36303 (Metastatic Breast Carcinoma in the Bone, Neoplastic Process); MONDO:0024884 is the broader metastatic carcinoma in the bone class; DOID has only the secondary RGD term DOID:9007482 Bone Metastasis (general, not breast-specific) which is not active","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Bone-Invasive Pituitary Adenomas",1,0,1,0,"ambiguous",,,,"conf=2; bone-invasive pituitary adenomas (BIPA) has no active DOID class; it is a clinical/radiological subtype of pituitary adenoma defined by bone infiltration (6-8% of pituitary adenomas, associated with lower GTR and higher recurrence); active DOID anchor is the broader DOID:3829 pituitary adenoma (and DOID:5395 functioning pituitary adenoma), neither encoding the bone-invasive qualifier; BIPA is studied in the literature via TNFα/PKCθ/Cathepsin K mechanisms but is not a DOID class","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Bovine Virus Diarrhea-Mucosal Disease",1,1,0,0,"ambiguous",,,,"conf=2; bovine virus diarrhea-mucosal disease is a cattle disease (MeSH D001912 under Animal Diseases/Cattle Diseases C22.196.106 and Virus Diseases C01.925.782.350.675.106), not a human disease entity; active DOID identifier DOID:5115 is deprecated (obsolete), and DOID:9008210 is an RGD secondary term not active; NCIt C0006075 is the MeSH-derived Disease or Syndrome record","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Brachial Plexus Avulsion",2,2,0,0,"mapped",,"DOID:8443","broader","conf=2","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Brachial Plexus Injury",1,1,0,0,"mapped",,"DOID:8443","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Bradycardia",2,2,0,0,"ambiguous",,,,"conf=2; bradycardia is a cardiovascular symptom (SYMP:0000231, HPO HP:0001662 phenotype, NCIt C37920 clinical finding), not a disease entity; DOID:9007001 is an RGD secondary term not active; MeSH D001919 (Cardiovascular Diseases C14.280.067.319, Pathologic Processes C23.550.073.300) is the active descriptor; active DOID has only diseases featuring bradycardia (e.g. DOID:0050823 third-degree AV block, DOID:0111700 ankyrin-B-related cardiac arrhythmia), not the symptom itself","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Brain   Ventricle Enlargement",2,2,0,0,"ambiguous",,,,"conf=2; brain ventricle enlargement is a morphological finding/clinical concept (SNOMED CT 413808003 Cerebral ventriculomegaly, morphology Enlargement; NCIt CL1380302 Disease or Syndrome), not an active DOID disease class; DOID:9009131 Ventriculomegaly is an RGD secondary term not active; active DOID has only DOID:10908 hydrocephalus (carries ventriculomegaly as a synonym but is a specific CSF-accumulation disease, not the general finding)","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Brain Damage, Chronic",3,3,0,0,"ambiguous",,,,"conf=2; brain damage chronic has no active DOID class; MeSH D001925 (Nervous System Diseases C10.228.140.140, Pathologic Processes C23.550.291.500.063) is the active descriptor; SNOMED CT 78689005 Chronic brain syndrome and MONDO:0020069 are the active clinical/ontology concepts; RGD secondary DOID entry not active; active DOID has only DOID:0081291 chronic traumatic encephalopathy, a specific tauopathy, not the general chronic brain damage concept","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Brain Death",2,2,0,0,"ambiguous",,,,"conf=2; brain death is a clinical determination of death (MeSH D001926 under Death C23.550.260.175; NCIt C28442 Finding; SNOMED CT 17012005 finding; LOINC 8336-0 observation), not a disease entity; RGD secondary DOID entry not active; DOID models diseases, not death determinations","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Brain Injury, Ischemic",5,5,0,0,"mapped",,"DOID:2316","synonym","conf=2","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Brain Ischemia, Acute",1,1,0,0,"mapped",,"DOID:2316","broader","conf=2","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Breast Cancer Lung Metastasis",1,0,1,0,"ambiguous",,,,"conf=2; breast cancer lung metastasis has no active DOID class; DOID:2158 lung metastasis is deprecated (obsolete); NCIt C36300 Metastatic Breast Carcinoma in the Lung (Neoplastic Process, UMLS C1332626) is the active concept with exact synonyms Breast Carcinoma Metastatic to the Lung; RGD secondary DOID:9009121 lung metastasis is general, not breast-specific, and not active; active DOID has only DOID:1612 breast cancer and DOID:3459 breast carcinoma, no combined metastasis class","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Breast Neoplasms, Basal Cell",4,4,0,0,"ambiguous",,,,"conf=2; breast neoplasms basal cell is a combination of MeSH Breast Neoplasms D001943 + Neoplasms, Basal Cell D018295 (basal cell = epidermis-derived skin tumor, scope note explicitly excludes stratum basale); active concepts are SNOMED CT 15950141000119105/15950101000119108 (Primary basal cell carcinoma of skin of breast, left/right); distinct from basal-like breast carcinoma (NCIt C53558, triple-negative molecular subtype); no active DOID class for the combination","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Bronchiectasis With Or Without Elevated Sweat Chloride 1",1,1,0,0,"mapped",,"DOID:0080526","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"CLAPO Syndrome",1,1,0,0,"ambiguous",,,,"conf=2; CLAPO syndrome has no active DOID class; DOID:9006394 is an RGD secondary term not active (exact synonyms include Lopez-Gutierrez syndrome, capillary malformation of lower lip with lymphatic malformation, asymmetry, overgrowth); active concepts are MONDO:0013125, OMIM 613089, Orphanet 168984, SNOMED CT 717765001, MeSH C567763; PIK3CA-related overgrowth spectrum (PROS) disorder","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Campomelia Cumming type",3,3,0,0,"ambiguous",,,,"conf=2; campomelia Cumming type has no active DOID class; DOID:9003267 is an RGD secondary term not active; active concepts are MONDO:0008896, OMIM 211890, Orphanet 1318, SNOMED CT 720599002, MeSH supplementary C537966; candidates DOID:0050463 campomelic dysplasia and DOID:0061155 kyphomelic dysplasia are distinct skeletal dysplasias, not Cumming syndrome","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Camptocormia",1,1,0,0,"ambiguous",,,,"conf=2; camptocormia has no active DOID class; DOID:9004493 is an RGD secondary term not active; MeSH C537968 is a supplementary concept; active concepts are MONDO:0015271 (idiopathic camptocormia, with camptocormia as related synonym), Orphanet 1320, SNOMED CT 13534001, and UMLS C0264162","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cancer-Associated Cachexia",4,4,0,0,"ambiguous",,,,"conf=2; cancer-associated cachexia has no active DOID class; NCIt C1391732 Cancer cachexia (Neoplastic Process) is the active concept; international consensus definition (Fearon 2011) defines it as multifactorial skeletal muscle loss not reversible by nutrition, diagnostic criterion weight loss >5% or >2% with BMI<20/sarcopenia; general Cachexia is RGD secondary DOID:9007346 (MeSH D002100) not active and not cancer-specific; active DOID has only DOID:162 cancer, no combined cachexia class","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Canine Mammary Carcinoma",1,1,0,0,"ambiguous",,,,"conf=2; canine mammary carcinoma is a veterinary disease (NCIt C124249 Neoplastic Process, UMLS C4086114; MONDO:0700143 canine mammary carcinoma) with no active DOID class; RGD secondary DOID:9000403 Animal Mammary Neoplasms is not active and is the broader animal category, not the canine-specific concept; DOID models human diseases","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cap Myopathy",1,1,0,0,"ambiguous",,,,"conf=2; cap myopathy has no active DOID class; DOID:9000552 is an RGD secondary term not active; active concept is MONDO:0015753 (cap myopathy, very rare congenital myopathy with facial/respiratory weakness, craniofacial/thoracic deformities), cross-referenced to Orphanet 171881, SNOMED CT 703532002, MeSH C579969; candidate DOID:0110932 is congenital myopathy 23 / CAP myopathy 2 (TPM2-related), a specific genetic subtype, not the general concept; CAP myopathy 1 is DOID:0110926 (TPM3-related)","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Carcinogenesis",5,3,0,2,"ambiguous",,,,"conf=2; carcinogenesis is a biological process (MeSH D063646 under Biological Sciences/Oncogenic Processes G01.750.687.500; NCIt C18078 Molecular Function; GO:0007828 oncogenesis; EFO:0009608), not a disease entity; RGD secondary DOID entry not active; active DOID has only the cancers resulting from the process, not carcinogenesis itself","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Carcinoma, Adenoid Cystic, Lacrimal Gland",1,1,0,0,"mapped",,"DOID:4870","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Carcinoma, Basal Cell, Skin",1,1,0,0,"mapped",,"DOID:2513","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Carcinoma, Brown-Pearce",1,1,0,0,"ambiguous",,,,"conf=2; carcinoma Brown-Pearce is a transplantable epithelial cell neoplasm of rabbits (MeSH D002284, Neoplasms, Experimental C04.619.124), not a human disease; DOID:9006869 is an RGD secondary term not active; active concepts are EFO:1001278 and MONDO:0020764; historic experimental tumor model first described by Brown and Pearce in 1923","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Carcinoma, Cutaneous, Squamous Cell",1,1,0,0,"mapped",,"DOID:3151","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Carcinoma, Intraductal, Noninfiltrating",1,1,0,0,"mapped",,"DOID:0060074","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Carcinoma, Lewis Lung",1,1,0,0,"ambiguous",,,,"conf=2; carcinoma Lewis Lung is a transplantable mouse lung carcinoma (C57BL mouse, 1951, Dr Margaret R. Lewis) used as an experimental model, not a human disease; DOID:9003690 is an RGD secondary term not active; MeSH D018827 is the active descriptor (Neoplasms, Experimental C04.619.230); NCIt C0243038 semantic types Experimental Model of Disease / Neoplastic Process; EFO:1001770 is the active ontology class","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Carcinoma, Squamous Cell, Epidermal",1,1,0,0,"mapped",,"DOID:3151","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Carcinoma, Squamous Cell, Skin",5,5,0,0,"mapped",,"DOID:3151","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cardiac Allograft Vasculopathy",1,1,0,0,"ambiguous",,,,"conf=2; cardiac allograft vasculopathy has no active DOID class; DOID:9000612 is an RGD secondary term not active (definition: development of coronary artery disease in the arteries of the transplanted heart; synonyms CAV, cardiac transplant vasculopathy); active concepts are ICD-10-CM T86.290 and MeSH Graft Occlusion Vascular D006083 + Heart Transplantation; CAV is classified by ISHLT grade CAV0-CAV3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cardiac Complexes",1,1,0,0,"ambiguous",,,,"conf=2; cardiac complexes is an electrocardiographic concept (MeSH D016285, Cardiovascular Diseases/Arrhythmias C14.280.067.198.250, defined as the ECG deflections and waves), not a disease entity; DOID:9007180 is an RGD secondary term not active; the related premature cardiac complexes concept (MeSH D005117) is also a finding, not an active DOID class","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cardiac Complexes, Premature",1,1,0,0,"ambiguous",,,,"conf=2; cardiac complexes premature is a MeSH arrhythmia category (D005117, Cardiac Arrhythmias/Pathologic Processes) covering both atrial and ventricular premature beats, not a specific disease entity; NDF-RT Disease/Finding, CTDbase phenotype; the specific ventricular form is RGD secondary DOID:9007033 (MESH:D018879) not active; active DOID has no general class","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cardiac Dysfunction",1,1,0,0,"ambiguous",,,,"conf=2; cardiac dysfunction is a broad functional category (MedDRA/NCIt C3277906 Disease or Syndrome, primary path Cardiac disorders signs and symptoms NEC), not a specific disease entity in active DOID; EFO:0003144 heart failure lists cardiac dysfunction as a synonym (MONDO:0005252, MeSH D006333), but clinical literature distinguishes cardiac dysfunction from cardiac failure (altered performance without systemic failure); active DOID has DOID:6000 congestive heart failure, the formal disease class, not the general functional descriptor","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cardiac Fibrosis",1,0,1,0,"ambiguous",,,,"conf=2; cardiac fibrosis is a pathological process/phenotype (NCIt C178564, HPO HP:0001685, MP:0003141), not a specific disease entity in active DOID; DOID:9003139 is an RGD secondary term not active; active DOID has only the specific disease DOID:12932 endomyocardial fibrosis (a distinct restrictive cardiomyopathy), not the general fibrosis process","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cardiac Microvascular Inflammation",1,1,0,0,"ambiguous",,,,"conf=2; cardiac microvascular inflammation is a pathophysiological mechanism (coronary microvascular endothelial inflammation) implicated in HFpEF pathogenesis and diabetic cardiovascular complications, not a specific disease entity in active DOID; no active DOID class exists; nearest active DOID concepts are DOID:6000 congestive heart failure and DOID:9352 type 2 diabetes mellitus, neither capturing the inflammation process itself","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cardiac Mitophagy",1,0,1,0,"ambiguous",,,,"conf=2; cardiac mitophagy is a cellular/molecular biological process (heart-specific mitophagy, related to GO:0000422 autophagy of mitochondrion), not a disease entity; DOID models diseases, not cellular processes; cardiac mitophagy is studied mechanistically in ischemia-reperfusion injury, heart failure, and diabetic cardiomyopathy, but none of these is the process itself; no active DOID class exists","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cardiac hypertrophy",1,0,0,1,"ambiguous",,,,"conf=2; cardiac hypertrophy has no active DOID class; DOID:9003936 Cardiomegaly is an RGD secondary term not active (synonyms include Cardiac Hypertrophy); active concepts are EFO:0002503 (cardiac hypertrophy, MeSH D006332), MedGen C1383860, and HPO HP:0031319 cardiomyocyte hypertrophy (phenotype); active DOID has only specific diseases featuring hypertrophy (e.g. DOID:0112169 Noonan syndrome 11), not the general concept","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cardio-Renal Syndrome",1,1,0,0,"ambiguous",,,,"conf=2; cardio-renal syndrome has no active DOID class; DOID:9007325 is an RGD secondary term not active; MeSH D059347 (introduced 2012, Cardiovascular Diseases C14.280.434.156) is the active descriptor; active concepts are MONDO:0044079 (cardio-renal syndrome, defined as heart-kidney dysfunction where one induces the other), NCIt C123225, SNOMED CT 445236007, MedGen 453248 (Disease or Syndrome)","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cardiomyocyte Hypoxia/Reoxygenation Injury",1,0,1,0,"ambiguous",,,,"conf=2; cardiomyocyte hypoxia/reoxygenation injury is an in vitro experimental model simulating myocardial ischemia-reperfusion injury (hypoxia followed by reoxygenation in cultured cardiomyocytes), not a clinical disease entity; MeSH indexes it under Myocardial Reperfusion Injury D015428 and Cell Hypoxia D000069598; the general Reperfusion Injury is RGD secondary DOID:9004009 (not active) and myocardial reperfusion injury DOID:9007838 (also not active); no active DOID class exists","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cardiomyopathies, Uremic",1,1,0,0,"ambiguous",,,,"conf=2; cardiomyopathies uremic (uremic cardiomyopathy) has no active DOID class; DOID:9007892 is an RGD secondary term not active; active concept is NCIt C191253 (Uremic Cardiomyopathy, Disease or Syndrome); MeSH indexes it under Cardiomegaly D006332 + Kidney Diseases D007674/Chronic Kidney Disease D007676, not a standalone descriptor; UCM is characterized by LV hypertrophy, diffuse interstitial fibrosis, and diastolic/systolic dysfunction in CKD/ESRD without ischemic or valvular heart disease; active DOID has only DOID:4676 uremia and DOID:0050700 cardiomyopathy, neither capturing the uremic-specific syndrome","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cardiomyopathy dilated with woolly hair and keratoderma",2,2,0,0,"mapped",,"DOID:0090128","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cardiomyopathy, Dilated, with Left Ventricular Noncompaction",3,3,0,0,"ambiguous",,,,"conf=2; cardiomyopathy dilated with left ventricular noncompaction has no active DOID class; DOID:9000497 is an RGD secondary term not active; MeSH C565277 is a Supplementary Concept (2012) mapped to the separate headings Cardiomyopathy Dilated D002311 and Isolated Noncompaction of the Ventricular Myocardium D056830; active DOID has the separate components DOID:12930 dilated cardiomyopathy and DOID:0060480 left ventricular noncompaction, but no combined class; NCIt/MedGen C1853863 Disease or Syndrome","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cardiovascular And   Cerebrovascular Diseases",2,2,0,0,"ambiguous",,,,"conf=2; cardiomyopathy dilated with left ventricular noncompaction has no active DOID class; DOID:9000497 is an RGD secondary term not active; MeSH C565277 is a Supplementary Concept (2012) mapped to the separate headings Cardiomyopathy Dilated D002311 and Isolated Noncompaction of the Ventricular Myocardium D056830; active DOID has the separate components DOID:12930 dilated cardiomyopathy and DOID:0060480 left ventricular noncompaction, but no combined class; NCIt/MedGen C1853863 Disease or Syndrome","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cardiovascular Complications",1,1,0,0,"ambiguous",,,,"conf=2; cardiovascular complications is a generic complication category (MeSH indexes it as a check tag combination of Cardiovascular Diseases D002318 + Complications), not a specific disease entity; it is a relational descriptor for cardiovascular events occurring as a consequence of another condition (diabetes, COVID-19, CKD, etc.); active DOID has only specific cardiovascular diseases (DOID:1287 cardiovascular system disease), not the generic relational category","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Carotid Artery Injuries",2,2,0,0,"ambiguous",,,,"conf=2; carotid artery injuries is a MeSH injury category (D020212, Wounds and Injuries C26.120.135, Cardiovascular Diseases C14.907.253.330; scope note: damage from blunt force or penetrating trauma), not a specific disease entity in active DOID; NCIt C79599 classifies it as a finding; active DOID has only DOID:3407 carotid artery disease (the chronic disease category, atherosclerosis/stenosis), which is distinct from traumatic injury; RGD secondary entry not active","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cartilage Degradation",2,2,0,0,"ambiguous",,,,"conf=2; cartilage degradation is a pathological process (progressive loss of articular cartilage driven by MMPs, aggrecanases, and inflammatory cytokines; the central mechanism of osteoarthritis progression), not a specific disease entity in active DOID; MeSH indexes it under Cartilage Articular D002358 + Osteoarthritis D010003, not a standalone descriptor; active DOID has only the diseases featuring it (DOID:8398 osteoarthritis, DOID:13357 chondromalacia patellae, chondrodysplasias), not the degradation process itself","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cataract, Age-Related Nuclear",4,4,0,0,"mapped",,"DOID:13963","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cataract, Congenital Zonular, with Sutural Opacities",4,4,0,0,"mapped",,"DOID:0110258","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cataract, posterior polar, 3",3,3,0,0,"mapped",,"DOID:0110265","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cell Transformation, Neoplastic",2,2,0,0,"ambiguous",,,,"conf=2; cell transformation neoplastic is a MeSH neoplastic process (D002471, Neoplasms/Neoplastic Processes/Carcinogenesis C04.697.098.500 and Pathologic Processes C23.550.727.098.500), not a specific disease entity in active DOID; RGD secondary DOID:9007608 Neoplastic Cell Transformation is not active; NDF-RT classifies it as Disease/Finding but no active DOID disease class exists; DOID models the cancers resulting from the transformation, not the process itself","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cellular senescence",1,0,0,1,"ambiguous",,,,"conf=2; cellular senescence is a biological process (MeSH D016922 under Biological Sciences/Cell Physiological Phenomena G04.299.139.500 and Genetic Phenomena G05.113.500; GO:0090398), not a disease entity; DOID:9000122 is an RGD secondary term not active; active DOID models the diseases in which senescence is implicated (cancers, aging-related diseases), not the process itself","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Central Nervous System Bacterial Infections",1,1,0,0,"ambiguous",,,,"conf=2; central nervous system bacterial infections is a MeSH category (D020806, introduced 2000, Bacterial Infections C01.150.252.223/C01.207.180 and CNS Diseases C10.228.228.180; scope note: bacterial infections of brain, spinal cord, and meninges), not a specific disease entity in active DOID; RGD secondary DOID:9000467 is not active; NDF-RT Disease/Finding N0000004196, SNOMED CID 128119004; active DOID has only specific subtypes (DOID:9470 bacterial meningitis, DOID:10073 syphilitic meningitis, DOID:0080176 meningococcal meningitis), not the general category","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cerebral Cortical Thinning",1,1,0,0,"ambiguous",,,,"conf=2; cerebral cortical thinning is a MeSH finding/neuroimaging biomarker (D000082643, introduced 2021, Nervous System Diseases C10.597.210, Pathological Conditions C23.300.220, Signs and Symptoms C23.888.592.206; scope note: decrease in cerebral cortical thickness), not a specific disease entity in active DOID; DOID:9008416 is an RGD secondary term not active; HPO HP:0002120 cerebral cortical atrophy is the related phenotype; cortical thinning occurs in healthy aging as well as neurodegenerative disease and is not a disease class","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cerebral Hemorrhage, Age-Related",2,2,0,0,"ambiguous",,,,"conf=2; cerebral hemorrhage age-related has no active DOID class; the age qualifier is epidemiological (ICH incidence rises steeply with age, 3.0/100k <45y vs 220.3/100k ≥85y), not a taxonomic subclass; active concepts are MeSH D002543 Cerebral Hemorrhage and DOID:0051063 hemorrhagic stroke (the MONDO:1060199 cross-reference), neither encoding the age-related qualifier; no dedicated DOID or MeSH class exists for the age-specific concept","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cerebral Hemorrhage, Spontaneous",1,1,0,0,"ambiguous",,,,"conf=2; cerebral hemorrhage spontaneous has no active DOID class; it is a clinical subcategory defined as intracerebral bleeding not caused by trauma (PubMed definition), not a distinct taxonomic disease class; MeSH D002543 Cerebral Hemorrhage covers both spontaneous and traumatic forms without distinguishing them; SNOMED CT 291511000119103 Spontaneous hemorrhage of deep cerebral hemisphere is an active clinical concept; active DOID has only the broader DOID:0051063 hemorrhagic stroke (MONDO:1060199 cross-ref), not the spontaneous-specific concept","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cerebral Hemorrhage, Traumatic",1,1,0,0,"ambiguous",,,,"conf=2; cerebral hemorrhage traumatic has no active DOID class; MeSH D020202 (introduced 2000, C10.228.140.199.275.300, C10.228.140.300.535.200.200, C26.915.300.200.175.300) is the active descriptor, defined as bleeding into one or both cerebral hemispheres due to trauma; RGD secondary DOID entry not active; active DOID has only DOID:0051063 hemorrhagic stroke (general) and DOID:0081292 traumatic brain injury (broader), neither capturing the traumatic cerebral hemorrhage concept","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cerebral Infarction, Lacunar",1,1,0,0,"ambiguous",,,,"conf=2; cerebral infarction lacunar has no active DOID class; DOID:3454 brain infarction is deprecated (replaced by MONDO:0005394, with which it was previously merged; lists Lacunar Infarction as a synonym); DOID:9002788 Lacunar Strokes is an RGD secondary term not active (primary_id MESH:D059409); active concepts are MeSH D059409 Stroke, Lacunar (2012) and SNOMED CT 230698000 Lacunar infarction (disorder)","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cerebral Ischaemia/Reperfusion Injury",4,0,4,0,"ambiguous",,,,"conf=2; cerebral ischemia/reperfusion injury has no active DOID class; it is a pathophysiological process (CIRI) studied as secondary brain injury after ischemic stroke, modeled in XCO as an experimental condition (XCO:0001300); general Reperfusion Injury exists only as secondary DOID:9004009 (MeSH D015427, EFO:0002687); active DOID has only stroke DOID:0051061, brain ischemia DOID:2316, and transient cerebral ischemia DOID:224, none capturing the reperfusion-specific injury (same as unmapped_208 row 176)","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cerebral Ischemia/Reperfusion Injury",5,0,5,0,"ambiguous",,,,"conf=2; cerebral ischemia/reperfusion injury has no active DOID class; it is a pathophysiological process (CIRI) studied as secondary brain injury after ischemic stroke, modeled in XCO as an experimental condition (XCO:0001300); general Reperfusion Injury exists only as secondary DOID:9004009 (MeSH D015427, EFO:0002687); active DOID has only stroke DOID:0051061, brain ischemia DOID:2316, and ischemic stroke DOID:0051062, none capturing the reperfusion-specific injury (US-spelling variant of row 145; same decision as unmapped_208 row 176)","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cerebral Small Vessel Diseases",5,5,0,0,"mapped",,"DOID:0112313","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cerebrovascular Occlusive Diseases",1,1,0,0,"ambiguous",,,,"conf=2; cerebrovascular occlusive diseases is a generic clinical category covering occlusion/stenosis of the cerebral arteries (carotid, MCA, etc.), not a specific disease entity in active DOID; MeSH D002561 Cerebrovascular Disorders lists Cerebrovascular Occlusion as a narrower concept but has no standalone descriptor for the plural category; active DOID has only specific occlusive diseases (DOID:10127 cerebral artery occlusion, DOID:13099 Moyamoya disease, site-specific occlusions), not the general category","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Ceroid lipofuscinosis, neuronal 5",2,2,0,0,"mapped",,"DOID:0110728","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cervial Cancer",3,3,0,0,"mapped",,"DOID:4362","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cervical   Spondylomyelopathy",3,3,0,0,"ambiguous",,,,"conf=2; cervical spondylomyelopathy (wobbler syndrome) is a veterinary disease of the cervical spine in large/giant breed dogs (Doberman Pinschers, Great Danes), characterized by dynamic and static spinal cord compression, not a human disease entity; the dog-specific ontology assigns DDTO:0000447, but human DOID has no class; the human analogue cervical spondylotic myelopathy is HPO HP:0002318, and the closest human DOID concept is DOID:2247 spondylosis (vertebral degeneration), neither of which is the canine CSM concept","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cervical Cancer, Hpv Infected",2,2,0,0,"ambiguous",,,,"conf=2; cervical cancer HPV infected has no active DOID class; the HPV-specific cervical cancer DOID:7834 is deprecated (obsolete human papilloma virus related cervical squamous cell carcinoma); active DOID has only DOID:4362 cervical cancer (general, no HPV qualifier) and DOID:11166 human papillomavirus infectious disease (the infection, not the cancer); Vaccine Ontology VO:0007653 HPV associated cancer is a placeholder pending DOID term request; HPV causes virtually all cervical cancers (HPV16/18 ~70%) but the combined descriptor is not a distinct DOID class","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cervical Rib Syndrome",1,1,0,0,"ambiguous",,,,"conf=2; cervical rib syndrome has no active DOID class; DOID:3102 is deprecated (obsolete cervical rib syndrome) and DOID:9004134 is an RGD secondary term not active; MeSH D002573 (introduced 1991, C10.668.829.550.850.200, C14.907.863.200, C16.131.621.174) is the active descriptor, defined as brachial plexus/subclavian vessel compression at the thoracic outlet by an anomalous cervical rib; a special subtype of thoracic outlet syndrome","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cestode Infections",1,1,0,0,"ambiguous",,,,"conf=2; cestode infections is a MeSH category (D002590, introduced 1965, Parasitic Diseases/Helminthiasis C01.610.335.190, defined as infections with true tapeworms of the subclass Cestoda), not a specific disease entity in active DOID; DOID:9006970 is an RGD secondary term not active; active concept is MONDO:0042488 Cestode infectious disease (MeSH D002590, EFO:1001287, SCTID 86133004); active DOID has only specific cestode diseases (DOID:0050253 mesocestoidiasis, DOID:0050596 taeniasis, DOID:10079 cysticercosis, DOID:0050251 coenurosis), not the general category","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Chills",1,1,0,0,"ambiguous",,,,"conf=2; chills is a sign/symptom (MeSH D023341, introduced 2012, Pathological Conditions/Signs and Symptoms C23.888.592.180, defined as the sudden sensation of being cold possibly with shivering; NCIt C50639 Sign or Symptom; SNOMED CT 43724002 Chill finding; DO Symptom SYMP:0000603), not a disease entity; no active DOID disease class exists; active DOID has only the diseases in which chills occur (malaria, sepsis, influenza), not the symptom itself","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Chlamydia Infections",3,3,0,0,"mapped",,"DOID:11263","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Chlorophyll A",2,0,2,0,"ambiguous",,,,"conf=2; chlorophyll A is a chemical compound/photosynthetic pigment (MeSH D000077194 under Chemicals and Drugs/Heterocyclic Compounds/Pyrroles and Biological Factors/Pigments; NCIt C68300 Organic Chemical), not a disease entity; DOID models diseases, not chemicals, so no DOID class exists; the candidate DOID:0040050 tetrachlorophthalic anhydride allergic asthma is an unrelated stem match","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cholangitis, Biliary, Primary",5,5,0,0,"mapped",,"DOID:12236","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cholestatic Liver Injury",1,1,0,0,"ambiguous",,,,"conf=2; cholestatic liver injury is a pathological process/clinical descriptor (bile acid accumulation causing hepatocyte injury, fibrosis, and progression to cirrhosis), not a specific disease entity in active DOID; active DOID has DOID:13580 cholestasis (the general impaired bile flow concept, MeSH D002779, MONDO:0001751) and specific cholestatic diseases (DOID:12236 primary biliary cholangitis, DOID:1852 intrahepatic cholestasis, PFIC subtypes), but no class for the injury descriptor itself","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Chondrocyte Hypertrophy",1,1,0,0,"ambiguous",,,,"conf=2; chondrocyte hypertrophy is a cellular/developmental process (the terminal differentiation stage of growth-plate chondrocytes driving endochondral ossification, GO:0003426), not a disease entity; it is pathologically recapitulated in osteoarthritis where hypertrophic-like chondrocytes contribute to cartilage degradation, but that is a process within the disease, not the disease itself; MeSH indexes it under Chondrocytes D019902 + Osteogenesis D010012 + Osteoarthritis D010003, not a standalone descriptor; no active DOID class exists","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Chondrocyte apoptosis",1,0,0,1,"ambiguous",,,,"conf=2; chondrocyte apoptosis is a cellular process (programmed cell death of chondrocytes, a subtype of GO:0006915 apoptotic process), not a disease entity; it is the mechanism underlying chondrocyte loss in osteoarthritis and cartilage degeneration, where apoptotic chondrocytes correlate with disease severity and matrix depletion, but it is a process within the disease, not the disease itself; MeSH indexes it under Chondrocytes D019902 + Apoptosis D017209, not a standalone disease descriptor; no active DOID class exists","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Choroidal Melanoma",3,3,0,0,"mapped",,"DOID:6438","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Chromate Resistance",2,2,0,0,"ambiguous",,,,"conf=2; chromate resistance is a microbial metal-resistance phenotype (bacterial ability to survive hexavalent chromium, mediated by chromate efflux transporters such as ChrA; studied in environmental microbiology and bioremediation), not a human disease entity; MeSH indexes it under Drug Resistance, Bacterial D024881 + Chromates D002804, not a disease descriptor; DOID models human diseases, so no DOID class exists; the candidate stems (achromatopsia, warfarin resistance, Leydig cell hypoplasia) are unrelated","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Chromosome Aberrations",3,3,0,0,"ambiguous",,,,"conf=2; chromosome aberrations is a MeSH cytogenetic/pathologic process (D002869, C23.550.210 and G05.365.590.175, defined as abnormal number or structure of chromosomes), not a specific disease entity in active DOID; DOID:9004814 is an RGD secondary term not active; active DOID has DOID:0080014 chromosomal disease, the disease consequence of extra/missing/rearranged chromosomes, which is distinct from the aberration concept itself","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Chromosome Duplication",1,1,0,0,"ambiguous",,,,"conf=2; chromosome duplication is a MeSH cytogenetic phenomenon (D058674, introduced 2011, Genetic Phenomena/Mutation/Chromosome Aberrations G05.365.590.175.165; scope note: aberration in which a portion of a chromosome is duplicated), not a disease entity in active DOID; DOID:9007884 is an RGD secondary term not active; active DOID has the disease consequences (DOID:0060853 Potocki-Lupski syndrome, DOID:0111763 46,XX sex reversal 2, DOID:0080014 chromosomal disease, DOID:0080712 gene duplication disease) but not the duplication phenomenon itself","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Chronic   Pelvic Pain Syndrome",3,3,0,0,"ambiguous",,,,"conf=2; chronic pelvic pain syndrome (CP/CPPS, NIH prostatitis category III) has no active DOID class; DOID:9008215 is an RGD secondary term not active; MeSH D011472 Prostatitis covers it as category III (IIIA inflammatory, IIIB noninflammatory); the term was chosen by NIH consensus because CPPS is not demonstrably a primary prostate disease or inflammatory process (syndrome of exclusion); active DOID has only DOID:14654 prostatitis (general inflammation), not the chronic pelvic pain syndrome specifically","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Chronic  Rhinosinusitis With Nasal Polyps",4,4,0,0,"ambiguous",,,,"conf=2; chronic rhinosinusitis with nasal polyps (CRSwNP) has no active DOID class; DOID:9007575 is an RGD secondary term not active; active concepts are EFO:1002029 (CRSwNP), SNOMED CT 1285576009 (Chronic rhinosinusitis with multiple nasal polyps), and MedDRA 10080060; active DOID has only DOID:9312 chronic ethmoidal sinusitis (site-specific) and DOID:9005941 Rhinosinusitis (secondary, not active), neither capturing the CRSwNP concept","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Chronic Constipation",1,1,0,0,"ambiguous",,,,"conf=2; chronic constipation is a symptom/phenotype (DO Symptom SYMP:0019180 constipation; MeSH D003248 under Signs and Symptoms C23.888.821.150; NCIt C37930 Sign or Symptom; SNOMED CT 236069009 Chronic constipation; HPO HP:0012450), not a disease entity in active DOID; no active DOID disease class exists; active DOID has only the diseases in which constipation occurs, not the symptom itself","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Chronic Gastritis",3,3,0,0,"mapped",,"DOID:4029","broader","conf=2","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Chronic Inflammation",1,1,0,0,"ambiguous",,,,"conf=2; chronic inflammation is a pathological process (prolonged-duration inflammation with concurrent active inflammation, tissue destruction, and repair; a temporal variant of MeSH D007249 Inflammation under Pathologic Processes C23.550.470, indexed with Chronic Disease D002908), not a disease entity in active DOID; no generic DOID class exists; active DOID has only specific chronic inflammatory diseases (DOID:4032 chronic gastritis, DOID:12236 primary biliary cholangitis, inflammatory bowel disease), not the general process","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Chronic Limb-Threatening Ischemia",1,1,0,0,"ambiguous",,,,"conf=2; chronic limb-threatening ischemia (CLTI) has no active DOID class; MeSH D000089802 (introduced 2022, entry term Critical Limb Ischemia, tree numbers C14.907.137.126.307.500.500 and C23.550.513.178) is the active descriptor, defined as severe peripheral artery disease with chronic ischemic rest pain, ulceration, or gangrene; active DOID has only the broader DOID:0050830 peripheral artery disease and DOID:0050852 limb ischemia, neither capturing the chronic limb-threatening severity qualifier; CLTI is a clinical syndrome defined by hemodynamic criteria, not a distinct DOID disease class","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Chronic Pain",4,4,0,0,"ambiguous",,,,"conf=2; chronic pain has no active DOID class; DOID:9008520 is an RGD secondary term not active (primary_id MESH:D059350, EFO:0010099); MeSH D059350 is a symptom/sign category (C23.888.592.612.274, F02.830.816.444.433, G11.561.790.444.461); DO Symptom SYMP:0000837 models it as a symptom; the active disease-syndrome class is MONDO:0024317 chronic pain syndrome (UMLS C1298685, ICD9 338.4, ICD10CM G89.4, SCTID 373621006); ICD-11 classifies chronic pain as a health condition (chronic primary pain) or secondary to underlying disease, defined as pain persisting/recurring >3 months; active DOID has only the diseases featuring chronic pain, not the symptom/syndrome itself","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Chronic Renal  Injury",1,1,0,0,"mapped",,"DOID:784","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Chronic Rhinosinusitis With Nasal  Polyps",2,2,0,0,"ambiguous",,,,"conf=2; chronic rhinosinusitis with nasal polyps (CRSwNP) has no active DOID class; DOID:9007575 is an RGD secondary term not active; active concepts are EFO:1002029 (CRSwNP), SNOMED CT 1285576009 (Chronic rhinosinusitis with multiple nasal polyps), and MedDRA 10080060; active DOID has only DOID:9312 chronic ethmoidal sinusitis (site-specific) and DOID:9005941 Rhinosinusitis (secondary, not active), neither capturing the CRSwNP concept (double-space variant of row 167; same decision)","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cirrhotic Cardiomyopathy",3,3,0,0,"ambiguous",,,,"conf=2; cirrhotic cardiomyopathy (CCM) has no active DOID class; DOID:900xxxx is an RGD secondary term not active; active ontology class is MONDO:0018932 (cirrhotic cardiomyopathy, defined as abnormal heart structure/function in cirrhosis with systolic and diastolic dysfunction and electrophysiological changes), and Orphanet 57777 classifies it as a Disorder (UMLS C4511053); clinical definition: cardiac dysfunction in cirrhosis without preexisting heart disease, diagnosed by 2020 CCC criteria (LVEF ≤50% or GLS <18%, diastolic dysfunction); active DOID has only DOID:5082 liver cirrhosis and DOID:0050700 cardiomyopathy, neither capturing the combined syndrome","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Classical Swine Fever",2,2,0,0,"ambiguous",,,,"conf=2; classical swine fever (hog cholera) is a swine disease (MeSH D006691, Animal Diseases/Swine Diseases C22.905.170 and Virus Diseases C01.925.782.350.675.200; acute highly contagious disease caused by classical swine fever virus), not a human disease entity; DOID:5573 is deprecated (obsolete classical swine fever), and DOID:9004638 is an RGD secondary term not active; active ontology class is MONDO:0025087 (parent MONDO:0005583 non-human animal disease)","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cocaine-Related Disorders",5,5,0,0,"ambiguous",,,,"conf=2; cocaine-related disorders is a MeSH category (D019970, introduced 1998, Chemically-Induced Disorders C25.775.300 and Mental Disorders F03.900.300; entry terms Cocaine Abuse, Cocaine Addiction, Cocaine Dependence), not a specific disease entity in active DOID; DOID:9005632 is an RGD secondary term not active; NDF-RT Disease/Finding N0000003981, SNOMED CT 46975003; active DOID has only the specific subtypes DOID:809 cocaine abuse and DOID:9975 cocaine dependence, narrower than the general category","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cognitive Impairment, Vascular",1,1,0,0,"ambiguous",,,,"conf=2; cognitive impairment vascular (vascular cognitive impairment, VCI) is an umbrella term for all cognitive disorders associated with cerebrovascular disease, spanning mild cognitive impairment to dementia, not a specific disease entity in active DOID; active concept is MedDRA/NCIt C3805043 (Vascular cognitive impairment, Disease or Syndrome); active DOID has only DOID:8725 vascular dementia (the severe end of the VCI spectrum) and DOID:1561 cognitive disorder (broader parent), neither capturing the umbrella concept","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Colonic Polyps",3,3,0,0,"ambiguous",,,,"conf=2; colonic polyps is a MeSH morphological category (D003111, introduced 1984, C23.300.825.411.235, defined as discrete tissue masses protruding into the colon lumen, connected by stalk or broad base), not a specific disease entity in active DOID; DOID:9004271 is an RGD secondary term not active; active ontology concept is MONDO:0021400 polyp of colon (MeSH D003111, SCTID 68496003, ICD10CM K63.5, NCIt C2954); active DOID has only specific subtypes (DOID:0050912 colon adenoma, DOID:9006354 colon inflammatory polyp secondary/not active, hamartomatous polyps in DOID:3852 Peutz-Jeghers), not the general polyp category","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Colorectal Cancer Liver Metastasis",1,0,1,0,"ambiguous",,,,"conf=2; colorectal cancer liver metastasis has no active DOID class; the combined concept is not modeled in DOID; active DOID has DOID:9256 colorectal cancer (the primary tumor) and the secondary RGD term DOID:9006618 Liver Metastasis (transfer of a neoplasm to the liver, not active); NCIt C4758 Metastatic Malignant Neoplasm in the Liver is the active clinical concept for liver metastasis generally, and NCIt C96767 Metastatic Carcinoma in the Liver covers the carcinoma-specific form, but neither is a DOID class for the colorectal-specific metastasis","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Colorectal Cancer Patients With Type 2 Diabetes",1,0,1,0,"ambiguous",,,,"conf=2; colorectal cancer patients with type 2 diabetes is a patient-population/comorbidity descriptor (a study cohort of patients with both conditions), not a disease entity; the two component diseases have active DOIDs (DOID:9256 colorectal cancer, DOID:9352 type 2 diabetes mellitus), but the combination is a comorbidity intersection in a population, not a distinct disease class; no DOID class exists or should exist for it; the literature treats it as a subgroup for analysing diabetes effects on cancer outcomes","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Common Variable Immunodeficiency 2@En",4,4,0,0,"mapped",,"DOID:0081145","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Condylar Hyperplasia",1,1,0,0,"ambiguous",,,,"conf=2; condylar hyperplasia has no active DOID class; active ontology class is MONDO:0018793 primary condylar hyperplasia (rare TMJ anomaly with progressive asymmetrical non-neoplastic overgrowth of a mandibular condyle; Orphanet 477781, UMLS C5568570, GARD 0021966); SNOMED CT 1186726000 Primary hyperplasia of mandibular condyle and 109718000 Condylar hyperplasia with mandibular asymmetry are active Disease or Syndrome concepts; no active DOID class exists; the candidate stems (epicondylitis, anogenital wart, anal Buschke-Lowenstein tumor, mastocytosis, etc.) are unrelated","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cone Dystrophy 3",1,1,0,0,"mapped",,"DOID:0080314","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Congenital Abnormalities",1,1,0,0,"ambiguous",,,,"conf=2; congenital abnormalities is a MeSH generic heading (D000013, C16.131, defined as malformations of organs or body parts during development in utero; annotation: general only, prefer specifics or /abnorm with specific anatomical term), not a specific disease entity; DOID:759 is deprecated (obsolete congenital disorder, with congenital abnormality as exact synonym); the active DOID DOID:0080015 physical disorder carries congenital disorder as a synonym but is broader; MONDO:0000839 congenital abnormality is obsolete, and MONDO:0021147 disorder of development or morphogenesis is the active parent category","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Congenital Pulmonary Airway Malformations",3,3,0,0,"ambiguous",,,,"conf=2; congenital pulmonary airway malformations (CPAM, formerly CCAM) has no active DOID class; active concepts are MONDO:0016580 (congenital pulmonary airway malformation, defined as multicystic adenomatous overgrowth of terminal bronchioles with reduced alveoli), MeSH D015615 (2027 heading Congenital Pulmonary Airway Malformation, previously Cystic Adenomatoid Malformation of Lung, Congenital), SNOMED CT 111318005 (active, with CPAM as synonym), Orphanet 2444, and NCIt C98892; the cross-referenced DOID:2610 is not confirmed active and DOID:9008072 is an RGD secondary term not active","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Conotruncal cardiac defects",2,2,0,0,"ambiguous",,,,"conf=2; conotruncal cardiac defects is a secondary RGD annotation term (DOID:9007617, exact synonyms conotruncal heart malformations, CTHM, truncus arteriosus communis; primary_id MESH:C535464, xref EFO:0005679, MONDO:0016581), not an active DOID class; active ontology class is MONDO:0016581 conotruncal heart malformations (group of congenital cardiac outflow tract anomalies including tetralogy of Fallot, pulmonary atresia with VSD, DORV, truncus arteriosus, TGA; Orphanet 2445, UMLS C1857586, OMIM 217095, SNOMED CT 218728005); active DOID has only the specific defects (e.g. DOID:6406 double outlet right ventricle), not the umbrella category","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Constipation",2,2,0,0,"ambiguous",,,,"conf=2; constipation is a sign/symptom (MeSH D003248 under Signs and Symptoms C23.888.821.150, defined as infrequent or difficult evacuation of feces; NCIt C37930 Sign or Symptom; SNOMED CT 14760008 disorder; DO Symptom SYMP:0019180), not a disease entity in active DOID; no active DOID disease class exists; active DOID has only the diseases in which constipation occurs (Hirschsprung disease, hypothyroidism), not the symptom itself","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Contrast Induced Nephropathy",1,1,0,0,"ambiguous",,,,"conf=2; contrast induced nephropathy (CIN/CI-AKI) has no active DOID class; DOID:9005666 is an RGD secondary term not active (exact synonyms CIN, contrast nephropathy; primary_id RDO:9000018); active clinical concept is defined as impairment of renal function within 48-72 hours of intravenous contrast (≥25% serum creatinine increase or absolute 0.5 mg/dL increase); UMLS C4055183 is classified as Disease or Syndrome (DisGeNET), ICD-10-CM N99.0 and ICD-9 586 are active codes; no active DOID class exists","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Corneal Allograft Rejection",1,1,0,0,"ambiguous",,,,"conf=2; corneal allograft rejection has no active DOID class; DOID:9003223 is an RGD secondary term not active (definition: transplant recipient's immune system attacks the transplanted cornea, each layer can undergo rejection, endothelial most severe; synonym corneal transplant rejection); active concepts are SNOMED CT 314002005 Corneal allograft rejection (Disease or Syndrome, NCI C0339303) and the broader 95742008 Corneal graft rejection (Disease or Syndrome), with children corneal epithelial/subepithelial/endothelial allograft rejection; no active DOID class exists","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Corneal Endothelium   Failure",3,3,0,0,"ambiguous",,,,"conf=2; corneal endothelium failure has no active DOID class; it is a clinical descriptor for failure of the corneal endothelium to maintain detumescence, manifesting as corneal edema/opacity; active clinical concept is NCIt C50507 Corneal Decompensation (Disease or Syndrome, UMLS C0948284, synonym Corneal Endothelial Decompensation) and SNOMED CT 425540008; the underlying process is MeSH D055954 Corneal Endothelial Cell Loss (usually after intraocular surgery or due to Fuchs dystrophy, angle-closure glaucoma, iritis, or aging); active DOID has only specific endothelial dystrophies (DOID:11554 Chandler syndrome, DOID:11555 Fuchs' endothelial dystrophy, DOID:0060443 corneal endothelial dystrophy), not the general failure concept","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Coronary Artery Calcification",1,1,0,0,"ambiguous",,,,"conf=2; coronary artery calcification has no active DOID class; DOID:9008778 is an RGD secondary term not active (definition: calcification of coronary arteries involves early deposition of calcium in atherosclerotic plaque; synonym CAC); active concepts are HPO HP:0001717 (phenotype), NCIt C187665 (Pathologic Function, UMLS C4229127), SNOMED CT 445512009, and MedDRA 10064747 (Pathologic Function); no active DOID class exists","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Coronary Microcirculation Dysfunction",1,1,0,0,"ambiguous",,,,"conf=2; coronary microcirculation dysfunction (coronary microvascular dysfunction, CMD) has no active DOID class; active clinical concept is MedGen C3696962 (Disease or Syndrome, SNOMED CT 697976003, synonym Microvascular ischemia of myocardium); NCIt C84478 Coronary Microvascular Disease (synonyms CMD, Microvascular angina, Cardiac Syndrome X; disorder affecting the smallest coronary arteries); MONDO:0044875 coronary microvascular disorder; defined as functional/structural abnormalities of the coronary microvasculature causing dysregulated coronary blood flow and myocardial ischemia; no active DOID class exists","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Coronary Slow Flow Endothelial Dysfunction",1,0,1,0,"ambiguous",,,,"conf=2; coronary slow flow endothelial dysfunction is a compound descriptor combining the Coronary Slow Flow Phenomenon (CSFP) finding with its proposed endothelial mechanism, not a distinct disease entity in active DOID; CSFP is an active SNOMED CT finding (766825002) and NCIt finding (C165530/CL558913), defined as delayed contrast progression into distal epicardial vessels without significant coronary artery disease; endothelial dysfunction is a pathophysiological component of CSFP, not the disease itself; no active DOID class exists for CSFP or for the combined descriptor","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Coxsackievirus Infections",2,2,0,0,"ambiguous",,,,"conf=2; coxsackievirus infections is a heterogeneous group of infections produced by coxsackieviruses (including herpangina, aseptic meningitis, common-cold-like syndrome, non-paralytic poliomyelitis-like syndrome, epidemic pleurodynia, and myocarditis), not a specific disease entity in active DOID; DOID:10545 and DOID:9000220 are secondary/obsolete cross-references, not active; active concepts are MONDO:0005721 coxsackievirus infectious disease, MeSH D003384 (introduced 1979, Enterovirus Infections C01.925.782.687.359.213), NCIt C0010246 Disease or Syndrome, and SNOMED CT 186658007; EFO:0007226 is deprecated (replaced by MONDO:0005721); active DOID has only the specific coxsackievirus diseases (DOID:10881 hand foot and mouth disease, DOID:10883 herpangina, DOID:11227 acute hemorrhagic conjunctivitis), not the general category","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Craniocerebral Trauma",5,5,0,0,"ambiguous",,,,"conf=2; craniocerebral trauma has no active DOID class; DOID:9007621 is an RGD secondary term not active; MeSH D006259 (introduced 2000, C10.900.300, C26.915.300) is the active descriptor, defined as traumatic injuries involving the cranium and intracranial structures (brain, cranial nerves, meninges), classified by skull penetration or associated hemorrhage; NDF-RT N0000001417 Disease/Finding (SNOMED CT 82271004, UMLS C0018674); MeSH annotation warns do not confuse with BRAIN INJURIES; the nearest active DOID is DOID:0081292 traumatic brain injury, which is narrower than the craniocerebral trauma category","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Craniofacial Abnormalities",2,2,0,0,"ambiguous",,,,"conf=2; craniofacial abnormalities is a MeSH congenital abnormality category (D019465, introduced 1998, C05.660.207 and C16.131.240.400, defined as congenital structural defects of the cranium and the face), not a specific disease entity in active DOID; DOID:9007895 is an RGD secondary term not active; active DOID has only the specific syndromes featuring craniofacial abnormalities (DOID:0111845 Mullegama-Klein-Martinez syndrome, DOID:0070714 neurodevelopmental disorder with structural brain and craniofacial abnormalities, DOID:0111979 immunodeficiency 49), not the general category","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Craniosynostosis radial aplasia syndrome",3,3,0,0,"mapped",,"DOID:0050654","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Creutzfeldt-Jakob Disease, Sporadic",4,4,0,0,"ambiguous",,,,"conf=2; sporadic Creutzfeldt-Jakob disease (sCJD) has no active DOID class; DOID:9000794 is an RGD secondary term not active (primary_id MESH:C565143, xref EFO:1000656); MeSH C565143 is a Supplementary Concept (2012) defined as the most common CJD type (85%) with no known risk factors; the active DOID is DOID:11949 Creutzfeldt-Jakob disease, the general class covering all forms (sporadic, familial, variant, iatrogenic) without the sporadic-specific qualifier; active clinical concept is NCI Metathesaurus CL601955 Sporadic CJD (Disease or Syndrome)","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cryptosporidium Parvum Infection",1,0,1,0,"mapped",,"DOID:1733","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cylindromatosis",1,1,0,0,"ambiguous",,,,"conf=2; cylindromatosis has no active DOID class; DOID:9004464 is an RGD secondary term not active (familial cylindromatosis, OMIM 132700, CYLD susceptibility gene); the active ontology class is MONDO:0007565 familial cylindromatosis (Orphanet 211, MeSH C536611, NCIt C43352, OMIM 132700, UMLS C1851526); clinically part of the CYLD cutaneous syndrome / Brooke-Spiegler spectrum, characterized by multiple skin appendage tumors (cylindromas, spiradenomas, trichoepitheliomas) that are usually benign but can undergo malignant transformation; active DOID has only the specific skin appendage tumors, not the syndrome","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cyprinid Herpesvirus 3",1,1,0,0,"ambiguous",,,,"conf=2; Cyprinid herpesvirus 3 (CyHV-3) is a virus species (ICTV: Cyvirus cyprinidallo3, formerly Cyprinid herpesvirus 3; NCBI taxon 180230, family Alloherpesviridae, genus Cyvirus), not a disease; MeSH C000623727 is a Supplementary Concept (2017) and NCIt C1205378 semantic type Virus; the disease it causes is Koi herpesvirus disease (KHVD), a highly contagious lethal disease of common carp and koi with 80-100% mortality at 18-28 °C, OIE-notifiable; DOID models diseases, not viruses, so no DOID class exists","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cystadenocarcinoma, Serous, Endometrial",1,1,0,0,"mapped",,"DOID:5750","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cystoid Macular Edema, Diabetic",4,4,0,0,"ambiguous",,,,"conf=2; cystoid macular edema diabetic has no active DOID class as a combined concept; active DOID anchors are DOID:4447 cystoid macular edema (autosomal dominant form, OMIM 153880, NCI C34794, SNOMED CT 193387007, UMLS C0024440), DOID:4449 macular retinal edema (general, scope note lists diabetic retinopathy as a common associated condition and describes the petaloid cystoid appearance), and DOID:8947 diabetic retinopathy (the underlying disease); active clinical concept is SNOMED CT 870421009 Cystoid macular edema due to diabetes mellitus (disorder); no DOID class combines the cystoid morphology with the diabetic etiology","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cysts",2,2,0,0,"ambiguous",,,,"conf=2; cysts is a MeSH generic pathological category (D003560, introduced 1966, Neoplasms C04.182 and Pathological Conditions/Signs and Symptoms C23.300.306; scope note: any fluid-filled closed cavity or sac lined by epithelium, can be of normal, abnormal, non-neoplastic, or neoplastic tissues), not a specific disease entity in active DOID; NDF-RT N0000000896 Disease/Finding (SNOMED CT 367643001, UMLS C0010709); active DOID has only specific cyst diseases (DOID:12164 Blessig's cysts, DOID:0111556 steatocystoma multiplex, DOID:0060975 polycystic liver disease 2), not the general category","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Cytokine Release Syndrome",1,1,0,0,"ambiguous",,,,"conf=2; cytokine release syndrome (CRS) has no active DOID class; DOID:9004535 is an RGD secondary term not active; MeSH D000080424 (introduced 2018, Pathologic Processes and Chemically-Induced Disorders) is the active descriptor; active ontology class is MONDO:0600008 cytokine release syndrome (NCIt C78251 Disease or Syndrome, UMLS C0948245, ICD-10 D89.83); SNOMED CT 710027002 Cytokine release syndrome is deprecated (2026-06-01) and replaced by 891589671000119104 Cytokine storm syndrome; no active DOID class exists","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"DNA Repair-Deficiency Disorders",1,1,0,0,"ambiguous",,,,"conf=2; DNA repair-deficiency disorders is a MeSH category (D049914, introduced 2006, C18.452.284, defined as disorders resulting from defective DNA repair processes or associated cellular responses to DNA damage; annotation: general, prefer specifics), not a specific disease entity in active DOID; DOID:9008840 is an RGD secondary term not active; active ontology class is MONDO:0021190 DNA repair disease (defined as a disease with basis in disruption of DNA repair; NCIt C7757, EFO:0008499, MedGen 82774); NDF-RT N0000171675 Disease/Finding; active DOID has only the specific diseases in this group (Fanconi anemia DOID:0111083, xeroderma pigmentosum DOID:0050427, Cockayne syndrome DOID:0050529, ataxia-telangiectasia DOID:12704), not the umbrella category","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Death, Sudden",1,1,0,0,"ambiguous",,,,"conf=2; death sudden is a MeSH death category/finding (D003645, introduced 1966, Pathological Conditions/Death C23.550.260.560, defined as abrupt cessation of all vital bodily functions; NCIt C50634 Finding; SNOMED CT 128437004 Sudden death finding), not a specific disease entity in active DOID; DOID:9001644 is an RGD secondary term not active; active DOID has only the specific causes of sudden death (e.g. DOID:9007 sudden infant death syndrome), not the general death category","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Decompression Sickness",1,1,0,0,"ambiguous",,,,"conf=2; decompression sickness (DCS, the bends, caisson disease) has no active DOID class; active ontology class is MONDO:0020797 decompression sickness (MeSH D003665, SCTID 89684003, UMLS C0011119, ICD9 993.3), defined as a condition from rapid fall in ambient pressure where nitrogen bubbles form in body fluid and blood, impairing tissue oxygenation and causing disorientation, severe pain, and potentially death; SNOMED CT 89684003 is the active clinical concept; no active DOID class exists","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Deglutition Disorders",1,1,0,0,"ambiguous",,,,"conf=2; deglutition disorders is a MeSH sign/symptom category (D003680, introduced 1978, Signs and Symptoms/Digestive System Signs and Symptoms C23.888.821.370, defined as disorders of swallowing due to abnormalities of mouth, pharynx, larynx, or esophagus; synonyms Deglutition Disorder, Dysphagia, Swallowing Disorders), not a disease entity in active DOID; DOID:9004586 is an RGD secondary term not active; NCIt/MedDRA C2982 Dysphagia is a Sign or Symptom, SNOMED CT 40739000 Dysphagia, DO Symptom SYMP:0000591; active DOID has only the diseases in which dysphagia occurs (esophageal cancer, stroke, achalasia), not the symptom itself","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Delayed Graft Function",5,5,0,0,"ambiguous",,,,"conf=2; delayed graft function (DGF) has no active DOID class; DOID:900xxxx is an RGD secondary term not active; MeSH D051799 (introduced 2006, Pathologic Processes C23.550.277) is the active descriptor, defined as general dysfunction of an organ immediately following transplantation, most frequently renal dysfunction after kidney transplantation; clinically defined as the need for dialysis within the first week post-transplant, affecting 20-40% of DNDD and 40-60% of DCDD kidney recipients; active DOID has only DOID:557 kidney disease (general), not the DGF-specific concept","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Delayed Tooth Eruption",1,1,0,0,"ambiguous",,,,"conf=2; delayed tooth eruption is a dental finding/phenotype (HPO HP:0000684 Delayed eruption of teeth), not a specific disease entity in active DOID; no active DOID class exists; DOID:0111341 primary failure of tooth eruption is a distinct disorder (failure of eruption mechanism, not delayed timing) and is not the general concept; the candidate stems (SADDAN, STAD syndrome, GAPO syndrome, ICHAD syndrome, SHORT syndrome, adermatoglyphia) are unrelated","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Deltaretrovirus Infections",5,5,0,0,"ambiguous",,,,"conf=2; deltaretrovirus infections has no active DOID class; DOID:616 is a legacy identifier surviving only as an EFO cross-reference (EFO:1001303), and DOID:9001509 is an RGD secondary term (primary_id MESH:D006800, xref EFO:1001303), neither active; the active ontology class is MONDO:0021184 deltaretrovirus infections (MeSH D006800, EFO:1001303, MedGen 9320, UMLS C0020091), defined as infections caused by HTLV or BLV deltaretroviruses including adult T-cell leukemia/lymphoma","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Depression, Post Stroke",5,5,0,0,"ambiguous",,,,"conf=2; post-stroke depression (PSD) has no active DOID class; it is a well-defined neuropsychiatric complication affecting approximately one-third of stroke survivors, but is not modeled as a distinct DOID entity; active concept is MedDRA/NCIt 10070606 Post stroke depression (Disease or Syndrome); the nearest active DOID anchors are DOID:1596 depressive disorder (general) and DOID:0051061 stroke, neither capturing the post-stroke-specific concept; the candidate stems (Perry syndrome, SHORT syndrome, bipolar disorder, neurotic disorder, postpartum depression, croup, asthma, tetanus, scotoma, botulism) are unrelated","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Dermatitis, Atopic, 1",1,1,0,0,"ambiguous",,,,"conf=2; dermatitis atopic 1 is a genetic susceptibility locus (ATOD1) for atopic dermatitis at chromosome 3q21, defined by MedGen as an inherited susceptibility or predisposition to developing atopic dermatitis, not the disease itself; DOID:9004414 is an RGD secondary term not active (primary_id MESH:C566404); MONDO:0100181 models the susceptibility locus separately; the active DOID is DOID:3310 atopic dermatitis (the disease, candidate 6), which OMIM 603165 cross-references as DO 3310; the locus itself has no active DOID class","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Diabetes Mellitus, Experimental",1,1,0,0,"ambiguous",,,,"conf=2; delayed tooth eruption is a phenotype/finding (HPO HP:0000684, defined as tooth eruption more than 2 SD beyond the mean eruption age; SNOMED CT 5639000 Late tooth eruption, UMLS C0239174), not a specific disease entity in active DOID; no active DOID class exists; DOID:0111341 primary failure of tooth eruption is a distinct genetic disease (PTHR1 mutation, incomplete eruption despite a clear pathway), not the delayed-timing concept; the candidate stems (SADDAN, STAD syndrome, GAPO syndrome, ICHAD syndrome, SHORT syndrome, adermatoglyphia) are unrelated","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Diabetes Of The Exocrine Pancreas",3,3,0,0,"ambiguous",,,,"conf=2; diabetes of the exocrine pancreas (DEP, type 3c diabetes) has no active DOID class for the general category; it is a clinical umbrella term for diabetes secondary to exocrine pancreatic disease (chronic pancreatitis, pancreatic cancer, cystic fibrosis, haemochromatosis, pancreatic surgery), explicitly ""not a single entity"" in the literature; the only related active DOID is DOID:0111105 maturity-onset diabetes of the young type 8 (MODY8, CEL VNTR frameshift, synonyms diabetes and pancreatic exocrine dysfunction / DPED), which is a specific monogenic subtype, not the general DEP/type 3c concept","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Diabetic Cardiac Fibrosis",1,0,1,0,"ambiguous",,,,"conf=2; diabetic cardiac fibrosis has no active DOID class; it is a pathological process (accumulation of fibrotic tissue in the diabetic myocardium driven by hyperglycaemia, inflammation, and oxidative stress), studied as a contributor to diabetic cardiomyopathy, not a distinct disease entity; MeSH indexes it as a Supplementary Concept and the concept appears in the experimental literature, not as a DOID disease class; the nearest active DOID anchors are DOID:9351 diabetes mellitus and the general cardiac fibrosis concepts, neither capturing the diabetic-specific fibrosis process","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Diabetic Ischemia Complication",1,1,0,0,"ambiguous",,,,"conf=2; diabetic ischemia complication is a composite clinical descriptor combining the diabetic etiology with the ischemia complication, not a distinct disease entity in active DOID; the active DOID concepts are the separate components DOID:9351 diabetes mellitus and the ischemia classes (DOID:326 ischemia, DOID:0050852 limb ischemia, DOID:2316 brain ischemia, DOID:0051062 ischemic stroke, DOID:0060181 ischemic colitis, DOID:12510 retinal ischemia), none capturing the diabetic-specific ischemia complication; in the clinical literature this maps to diabetic peripheral arterial disease / critical limb ischemia in diabetes, which are also not distinct DOID classes","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Diabetic Ischemic Stroke",1,0,1,0,"ambiguous",,,,"conf=2; diabetic ischemic stroke is a composite clinical descriptor combining diabetes mellitus (DOID:9351) with ischemic stroke (DOID:0051062), not a distinct disease entity in active DOID; diabetes is a major risk factor for ischemic stroke and diabetic stroke has distinct pathophysiology, but the combination is a complication phenotype, not a DOID disease class; the active DOID concepts are the separate components, and no combined diabetic-ischemic-stroke class exists","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Diabetic Keratopathy",1,1,0,0,"ambiguous",,,,"conf=2; diabetic keratopathy has no active DOID class; it is a well-defined ocular surface complication of diabetes (neurotrophic epitheliopathy with reduced corneal sensitivity, delayed epithelial wound healing, and recurrent erosions, affecting roughly 47-64% of diabetic patients), not a distinct disease entity; the active DOID anchors are DOID:9351 diabetes mellitus and DOID:2283 keratopathy (the general corneal disease category, candidate 7), neither capturing the diabetic-specific complication; no combined diabetic-keratopathy class exists","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Diabetic Lung",1,0,1,0,"ambiguous",,,,"conf=2; diabetic lung has no active DOID class; it is a clinical concept describing the pulmonary complications of diabetes (reduced lung volumes, impaired diffusion capacity, increased respiratory infection risk, and obstructive patterns, sometimes termed diabetic lung disease or diabetic pneumopathy), a complication phenotype rather than a distinct disease entity; the active DOID anchors are DOID:9351 diabetes mellitus and the general lung disease classes, neither capturing the diabetic-specific pulmonary complication; no combined class exists","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Diabetic Lung Disease",1,0,1,0,"ambiguous",,,,"conf=2; diabetic lung disease has no active DOID class; it is a clinical concept describing the pulmonary complications of diabetes (reduced lung volumes, impaired diffusion capacity, increased respiratory infection risk, and obstructive patterns, sometimes termed diabetic lung or diabetic pneumopathy), a complication phenotype rather than a distinct disease entity; the active DOID anchors are DOID:9351 diabetes mellitus and the general lung disease classes, neither capturing the diabetic-specific pulmonary complication; no combined class exists (variant of row 222 Diabetic Lung; same decision)","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Diabetic Nephropathies, Proliferative",3,3,0,0,"ambiguous",,,,"conf=2; diabetic nephropathies proliferative has no active DOID class; ""proliferative"" refers to mesangial proliferative lesions on renal biopsy, a histopathological pattern within diabetic nephropathy (mesangial proliferative diabetic nephropathy), not a distinct disease entity; the general disease DOID:9002165 Diabetic Nephropathies is a secondary RGD annotation term not active, and the active ontology class is MONDO:0005016 diabetic kidney disease; no active DOID class exists for the proliferative-specific pattern","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Diabetic Wound",1,1,0,0,"ambiguous",,,,"conf=2; diabetic wound is a clinical descriptor for a wound occurring in a person with diabetes (most often a diabetic foot ulcer or a poorly healing skin wound), not a distinct disease entity in active DOID; impaired wound healing in diabetes is driven by hyperglycaemia, neuropathy, peripheral arterial disease, and immune dysfunction, studied as a complication mechanism rather than a taxonomic disease class; the active DOID anchors are DOID:9351 diabetes mellitus and DOID:0050847 foot ulcer (the clinical ulcer concept), neither capturing the diabetic-specific wound descriptor","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Diabetic cardiomyopathy",1,0,0,1,"ambiguous",,,,"conf=2; diabetic cardiomyopathy has no active DOID class; DOID:9006945 is an RGD secondary term not active (primary_id MESH:D058065, xref EFO:1001458); MeSH D058065 (introduced 2011, C14.280.238.235 and C19.246.099.625) is the active descriptor, defined as diabetes complications with ventricular remodeling in the absence of coronary atherosclerosis and hypertension resulting in cardiac dysfunction, typically left ventricular dysfunction; EFO:1001458 is the active ontology class (diabetic cardiomyopathy exists only if there is no coronary artery disease to explain the heart muscle disorder); NDF-RT N0000182204 Disease/Finding; no active DOID class exists","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Diabetic foot ulcer",1,0,0,1,"ambiguous",,,,"conf=2; diabetic foot ulcer has no active DOID class; the active clinical concept is NCIt C1456868 Diabetic foot ulcer (Disease or Syndrome) and SNOMED CT 371087003 Ulcer of foot due to diabetes mellitus, a complication of diabetes caused by neuropathy, peripheral vascular disease, and immunosuppression affecting ~15% of diabetic patients; the general foot ulcer DOID:9009049 is an RGD secondary term not active (primary_id MESH:D016523), and the diabetic-specific concept is a SNOMED subtype of the general foot ulcer, not a distinct active DOID class","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Diabetic kidney disease",1,0,0,1,"unmapped",,,,"conf=2; nd: diabetic kidney disease has no active DOID concept; exact-phrase search returned nothing, and alternative-name searches for diabetic glomerulosclerosis and Kimmelstiel also returned nothing; the only exact synonym hit is DOID:557 kidney disease, the generic parent, which the string is more specific than (rule 4: do not map subtype to parent for coverage); active ontology class is MONDO:0005016 diabetic kidney disease (MeSH D003928), and DOID:2370 is deprecated while DOID:9002165 is an RGD secondary term, neither active","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Diabetic nephropathy",5,0,0,5,"unmapped",,,,"conf=2; nd: diabetic nephropathy has no active DOID concept; same concept as row 228 Diabetic kidney disease, where exact-phrase and alternative-name searches (diabetic kidney disease, diabetic glomerulosclerosis, Kimmelstiel) all returned nothing; the only exact synonym hit is DOID:557 kidney disease, the generic parent, which the string is more specific than (rule 4: do not map subtype to parent for coverage); active ontology class is MONDO:0005016 diabetic kidney disease (MeSH D003928), and DOID:2370 is deprecated while DOID:9002165 is an RGD secondary term, neither active","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Diarrhea 5, With Tufting Enteropathy, Congenital",4,4,0,0,"mapped",,"DOID:0060776","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Diarrhea, Bacterial",1,1,0,0,"unmapped",,,,"conf=2; nd: bacterial diarrhea has no active DOID concept; exact-phrase searches for bacterial diarrhea and bacterial gastroenteritis both returned nothing; the candidate stems (diarrhea, dysentery, acute/osmotic/secretory/congenital diarrhea, bacteriuria, bacterial sepsis, etc.) are the general symptom or unrelated concepts, not the bacterial-specific diarrheal disease; the string is more specific than DOID:13250 diarrhea (rule 4: do not map subtype to parent for coverage)","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Diffuse Alveolar Hemorrhage, Autoimmune-Mediated",1,1,0,0,"unmapped",,,,"conf=2; nd: diffuse alveolar hemorrhage autoimmune-mediated has no active DOID concept; exact-phrase searches for diffuse alveolar hemorrhage and pulmonary capillaritis both returned nothing; the autoimmune-mediated qualifier is a causal descriptor, not a distinct disease class; the active ontology class is MONDO:0019540 diffuse alveolar hemorrhage (SNOMED CT 829972004, Orphanet 90060, HPO HP:0025420), which is not an active DOID class; the string is more specific than the general hemorrhage concepts (rule 4: do not map subtype to parent for coverage)","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Diffuse Malignant Peritoneal Mesothelioma",1,1,0,0,"mapped",,"DOID:1788","s","conf=3; QC correction: row 233; DOID:1788 peritoneal mesothelioma, diffuse malignant is an exact synonym; prior save was DOID:10518 beach ear, a stem-table candidate used by mistake after an s search","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Digestive System Diseases",1,1,0,0,"mapped",,"DOID:77","s","conf=3; QC correction: row 234; DOID:77 gastrointestinal system disease is the general digestive system disease class; prior save was DOID:1788 from a mis-targeted correction","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Digitorenocerebral Syndrome",1,1,0,0,"unmapped",,,,"conf=2; nd: digitorenocerebral syndrome has no active DOID concept; exact-phrase searches for digitorenocerebral and DRC syndrome both returned nothing; the syndrome is a rare multiple congenital anomaly disorder reported in a small number of families (digital, renal, and cerebral anomalies) and is not modeled as an active DOID class; no stem candidates were available for this row","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Diminished  Ovarian Reserve",1,1,0,0,"unmapped",,,,"conf=2; nd: diminished ovarian reserve (DOR) has no active DOID concept; exact-phrase searches for digitorenocerebral and DRC syndrome were for row 235, and for this row the active concept is SNOMED CT 31351000119105 Diminished ovarian reserve (Disease or Syndrome, MedGen C3839507, NCI C3839507); DOID models specific primary ovarian insufficiency subtypes (e.g. DOID:0080872 POI 15) but not the general DOR concept; the stem candidates (clubfoot, ovarian cyst, ovary sarcoma, struma ovarii, ovarian cancer, etc.) are unrelated or broader, and the string is more specific than the general ovarian disorder classes (rule 4: do not map subtype to parent for coverage)","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Disease Progression",3,3,0,0,"unmapped",,,,"conf=3; np: disease progression is not a disease concept; it is a MeSH process descriptor (D018450, Pathological Conditions/Signs and Symptoms/Pathologic Processes, defined as the worsening of a disease over time), not a disease entity; NCIt C19388 classifies it with semantic type Functional Concept; DOID models the diseases that progress, not the progression process itself","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Disorders of Sex Development",1,1,0,0,"mapped",,"DOID:1923","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Dissection, Thoracic Aorta",5,0,5,0,"unmapped",,,,"conf=2; nd: thoracic aortic dissection has no active DOID concept; exact-phrase search returned nothing; DOID:9008195 Dissection of Thoracic Aorta is an RGD secondary term not active (primary_id MESH:D000094629, xref EFO:0005678); the only active DOID is DOID:0080685 aortic dissection, the general class that does not distinguish thoracic from abdominal; the string is more specific than the parent (rule 4: do not map subtype to parent for coverage); the active ontology class is MONDO:0019631 thoracic aortic dissection (MeSH D000094629)","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Doxorubicin-Induced cardiotoxicity",1,0,0,1,"unmapped",,,,"conf=2; nd: thoracic aortic dissection has no active DOID concept; DOID:9008195 is an RGD secondary term (MESH:D000094629); only active DOID is DOID:0080685 aortic dissection, the general class; string is more specific (rule 4)","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Drug Resistant Epilepsy",3,3,0,0,"unmapped",,,,"conf=2; nd: drug resistant epilepsy has no active DOID concept; DOID:9004798 is an RGD secondary term (MESH:D000069279); only active DOID is DOID:1826 epilepsy, the general parent; string is more specific (rule 4)","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Drug-Related Side Effects and Adverse Reactions",5,5,0,0,"unmapped",,,,"conf=2; nd: drug-related side effects and adverse reactions has no active DOID; DOID:9006810 is an RGD secondary term (MESH:D064420); MeSH classifies it as C25.100 (general/unspecified only); no active DOID class","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Duck Hepatitis A Virus Type 1 (Dhav-1)",1,0,1,0,"unmapped",,,,"conf=3; np: Duck Hepatitis A Virus Type 1 (DHAV-1) is a virus, not a disease; the disease it causes is duck hepatitis A (duck viral hepatitis), a picornavirus infection of ducklings, not modeled in human DOID","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Dwarfism",2,2,0,0,"unmapped",,,,"conf=2; nd: dwarfism has no active DOID; search returned only specific dwarfism syndromes (Seckel, Robinow, Desbuquois, etc.), no general class; MeSH D004392 is the active general descriptor","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Dyspepsia",5,5,0,0,"unmapped",,,,"conf=2; nd: dyspepsia has no active DOID; DOID:2321 is obsolete (doid/symp duplicate, moved to Symptom Ontology); DOID:9001204 is an RGD secondary term (MESH:D004415); MeSH classifies it as a symptom (C23.888.821.236)","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Dyssegmental dysplasia, Rolland-Desbuquois type",1,1,0,0,"unmapped",,,,"conf=2; nd: dyssegmental dysplasia Rolland-Desbuquois type has no active DOID; DOID:9001457 is an RGD secondary term (MESH:C537999); active concepts are MONDO:0009139 and Orphanet 156731","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Early Embryonic Arrestdagger",1,1,0,0,"unmapped",,,,"conf=2; nd: early embryonic arrest has no active DOID as a general class; DOID has only specific oocyte/zygote/embryo maturation arrest subtypes (OZEMA12 FBXO43 DOID:0061314, OZEMA18 NLRP2 DOID:0061320, OZEMA26 MEI1 DOID:0061334, OZEMA28 CDC23 DOID:0061339), each a distinct monogenic disease; KEGG models the general concept as Preimplantation embryonic lethality H02335; the general phenotype is not a DOID class (rule 4: do not map the general string to one subtype)","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Early allograft dysfunction",2,0,0,2,"unmapped",,,,"conf=2; nd: early allograft dysfunction has no active DOID; it is a clinical outcome measure after liver transplantation defined by lab criteria (bilirubin, INR, aminotransferases); MeSH indexes it under Primary Graft Dysfunction D055031, not a standalone DOID class","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Ectrodactyly-cleft lip-palate syndrome",1,1,0,0,"mapped",,"DOID:0060782","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Edema",3,3,0,0,"unmapped",,,,"conf=2; nd: edema has no active DOID; it is a sign/symptom (MeSH D004487, C23.888.592.152; DO Symptom SYMP:0000617); search returned only specific edema types (myxedema, angioedema, lymphedema, papilledema, brain/corneal/retinal/pulmonary edema), none the general category","MOHAMMAD SHAHINUR KARIM","2026-11-10"
+"Electrocardiography, Ambulatory",1,1,0,0,"unmapped",,,,"conf=3; np: electrocardiography ambulatory is a diagnostic procedure (Holter monitoring), not a disease concept; MeSH D015716 is a procedure descriptor; no DOID class","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Elliptocytosis 2",3,3,0,0,"unmapped",,,,"conf=2; nd: elliptocytosis 2 (EL2, SPTA1-related) has no active DOID; DOID:9000941 is an RGD secondary term (MESH:C565058); active concepts are MONDO:0007533 and OMIM 130600; the only active DOID is DOID:2373 hereditary elliptocytosis, the general parent (rule 4: do not map subtype to parent)","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Emergence Delirium",2,2,0,0,"unmapped",,,,"conf=2; nd: emergence delirium has no active DOID; DOID:9006358 is an RGD secondary term (MESH:D000071257); MeSH D000071257 (introduced 2017) is the active descriptor, defined as delirium after general anesthesia","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Encephalitis Virus, Japanese",1,1,0,0,"mapped",,"DOID:10844","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Encephalocele",5,5,0,0,"unmapped",,,,"conf=2; nd: encephalocele has no active DOID; MeSH D004677 is the active descriptor (C10.500.680.488, C16.131.666.680.488, C23.300.707.186); active ontology class is MONDO:0016057 isolated encephalocele (Orphanet 199647); DOID models only syndromes featuring encephalocele (Meckel syndrome, midface dysplasia), not the general concept","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Encephalocraniocutaneous lipomatosis",1,1,0,0,"unmapped",,,,"conf=2; nd: encephalocraniocutaneous lipomatosis (ECCL, Fishman syndrome, Haberland syndrome) has no active DOID; DOID:9007632 is an RGD secondary term; active concepts are MONDO:0013074, Orphanet 2396, OMIM 613001, MeSH C535736","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Encephalomyelitis, Enzootic Porcine",2,2,0,0,"unmapped",,,,"conf=2; nd: encephalomyelitis enzootic porcine (Teschen disease) is a swine disease; DOID:9005677 is an RGD secondary term (MESH:D004682); active concepts are MONDO:0025062 and MeSH D004682 (C22.905.323); no active human DOID class","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"End Stage Liver Disease",1,1,0,0,"unmapped",,,,"conf=2; nd: end stage liver disease has no active DOID; DOID:9007996 is an RGD secondary term (MESH:D058625); active concepts are MeSH D058625 (C06.552.308.500.177, introduced 2011) and MONDO:0100193","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Endometrial Fibrosis",1,1,0,0,"unmapped",,,,"conf=2; nd: endometrial fibrosis has no active DOID; it is a pathological process (invasion of fibrous connective tissue into the endometrium) and the defining pathology of Asherman syndrome (MONDO:0015299); active term is MP:0013399 endometrium fibrosis; SNOMED CT 87322003 Fibrosis of uterus is the broader uterine concept, not endometrial-specific","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Endothelial Barrier Dysfunction",2,2,0,0,"unmapped",,,,"conf=3; np: endothelial barrier dysfunction is a pathophysiological mechanism (increased vascular permeability), not a disease concept; studied as a process contributing to edema, sepsis, ALI/ARDS, and atherosclerosis; no DOID class","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Endothelial Dysfunction",5,5,0,0,"unmapped",,,,"conf=3; np: endothelial dysfunction is a pathophysiological mechanism (reduced vasodilation, proinflammatory and prothrombotic endothelial state), not a disease concept; DOID:9004636 is an RGD secondary term not active; it is studied as the earliest stage of vascular disease underlying hypertension, atherosclerosis, and diabetic complications","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Endothelial Inflammatory Injury",1,1,0,0,"unmapped",,,,"conf=3; np: endothelial inflammatory injury is a pathophysiological mechanism (inflammatory damage to the vascular endothelium), not a disease concept; studied as a process in sepsis, ischemia-reperfusion injury, and atherosclerosis; no DOID class","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Endplate cartilage degeneration",1,0,0,1,"unmapped",,,,"conf=3; np: endplate cartilage degeneration is a pathological process (degeneration of the vertebral endplate cartilage), not a disease concept; studied as a mechanism in intervertebral disc degeneration and low back pain; no DOID class","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Enterocolitis",2,2,0,0,"unmapped",,,,"conf=2; nd: enterocolitis has no active DOID as a general class; DOID:9005312 is an RGD secondary term (MESH:D004760, defined as inflammation of both small intestinal and colonic mucosa); the only DOID hit is DOID:8677 perinatal necrotizing enterocolitis, a specific neonatal subtype (rule 4: do not map the general string to one subtype)","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Enteropathy-Associated T-Cell Lymphoma",5,5,0,0,"unmapped",,,,"conf=2; nd: enteropathy-associated T-cell lymphoma has no active DOID; DOID:9003745 is an RGD secondary term (MESH:D058527); active concepts are MONDO:0019473, SNOMED CT 277654008, and NCIt C4737 (malignant neoplasm)","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Enterovirus B, Human",5,5,0,0,"unmapped",,,,"conf=3; np: Enterovirus B, Human is a virus species (MeSH D029822, NCBI taxon 138949, SNOMED CT 422793002 organism), not a disease; the diseases it causes (epidemic pleurodynia, myocarditis, meningitis, etc.) are separate concepts; DOID models diseases, not viruses","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Enterovirus A Infection",1,1,0,0,"unmapped",,,,"conf=2; nd: enterovirus A infection has no active DOID as a species-specific class; DOID:4808 enterovirus infectious disease is the general parent (MeSH D004769, MONDO:0005747, EFO), which covers all enterovirus species without the A-specific qualifier; the deprecated DOID:10545 was the coxsackievirus-specific concept; string is more specific than the parent (rule 4: do not map subtype to parent)","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Enzootic Bovine Leukosis",3,3,0,0,"unmapped",,,,"conf=2; nd: enzootic bovine leukosis is a cattle disease (lymphoid neoplasm caused by bovine leukemia virus); DOID:9005637 is an RGD secondary term (MESH:D016583); active concepts are MONDO:0025489 and MeSH D016583 (C22.196.260); no active human DOID class","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Ephemeral Fever",1,1,0,0,"unmapped",,,,"conf=2; nd: ephemeral fever (bovine ephemeral fever, three day sickness) is a cattle disease; DOID:9004064 is an RGD secondary term (MESH:D004810); active concepts are MONDO:0005750, EFO:0007258, MeSH D004810 (C22.196.274); no active human DOID class","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Epidural   Fibrosis",1,1,0,0,"unmapped",,,,"conf=2; nd: epidural fibrosis has no active DOID; it is a post-surgical complication (nonphysiologic scar formation at the spinal surgical site), classified by MedDRA/NCIt as Injury or Poisoning (CUI C3203500); main cause of failed back surgery syndrome; no active DOID class","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Epilepsy, Post-Traumatic",1,1,0,0,"unmapped",,,,"conf=2; nd: post-traumatic epilepsy has no active DOID; DOID:9004413 is an RGD secondary term (MESH:D004834); active concepts are MONDO:0043264 and SNOMED CT 75023009; no active DOID class","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Epithelial-Mesenchymal Transition",1,0,1,0,"unmapped",,,,"conf=3; np: epithelial-mesenchymal transition (EMT) is a biological process (cell phenotype switch from epithelial to mesenchymal), not a disease concept; MeSH D058750; studied as a mechanism in fibrosis, cancer invasion, and metastasis; no DOID class","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Equine Hepacivirus Infections",1,1,0,0,"unmapped",,,,"conf=2; nd: equine hepacivirus infections is an equine viral disease (EqHV/NPHV, Flaviviridae, closest relative of HCV); no active DOID; active concepts are MONDO:0005730 non-primate hepacivirus infectious disease and MeSH; DOID models human diseases","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Equine Infectious Anemia",1,1,0,0,"unmapped",,,,"conf=2; nd: equine infectious anemia (swamp fever) is a horse disease; DOID:9003786 is an RGD secondary term (MESH:D004859); DOID:5002 is a legacy cross-reference, not active; active concepts are MONDO:0005755 and MeSH D004859; no active human DOID class","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Erectile Dysfunction, Diabetic",4,4,0,0,"unmapped",,,,"conf=2; nd: diabetic erectile dysfunction has no active DOID; DOID:9005638 is an RGD secondary term; active concepts are SNOMED CT 770096002 (erectile dysfunction due to diabetes mellitus) and NCIt C1997651 (type 2 form); the only active DOID is DOID:1875 impotence, the general parent (rule 4)","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Erythema",2,2,0,0,"unmapped",,,,"conf=3; np: erythema is a sign/symptom (DO Symptom SYMP:0000487 rash, with erythema as exact synonym; MeSH D004890 C17.800.229/C23.888.885.328; NCIt C26901 Sign or Symptom), not a disease concept; the DOID candidates are specific diseases featuring erythema (rosacea, Bloom syndrome, erythema nodosum/multiforme, lupus), not the general sign","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Escherichia coli Infections",1,0,1,0,"unmapped",,,,"conf=2; nd: escherichia coli infections has no active DOID; DOID:9002953 is an RGD secondary term (MESH:D004927); DOID:2905 is deprecated; active concepts are SNOMED CT 71057007 and MONDO:0020920","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Esophageal Fibrosis",3,3,0,0,"unmapped",,,,"conf=2; nd: esophageal fibrosis has no active DOID; it is a phenotype/anatomical abnormality (HPO HP:6000065, MP:0014158, MedDRA 10072208 Anatomical Abnormality); the remodeling process in eosinophilic esophagitis (MONDO:0005361); no active DOID class","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"External Auditory Canal Squamous Cell Carcinoma",1,1,0,0,"unmapped",,,,"conf=2; nd: external auditory canal squamous cell carcinoma has no active DOID; active concepts are NCIt C202594 and SNOMED CT 423506005; the only active DOID is DOID:5538 external ear squamous cell carcinoma, the broader parent (rule 4: do not map subtype to parent)","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Extra-Hepatic Portal Venous  Obstruction",2,2,0,0,"unmapped",,,,"conf=2; nd: extrahepatic portal vein obstruction (EHPVO) has no active DOID; DOID:9003356 is an RGD secondary term; active concepts are KEGG H01687 and ICD-11 DB98.3 (vascular disorders of the liver); no active DOID class","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Extramedullary Multiple Myeloma",1,1,0,0,"unmapped",,,,"conf=2; nd: extramedullary multiple myeloma has no active DOID; DOID:9006118 is an RGD secondary term; active concept is NCIt C185149 (Extramedullary Disease in Multiple Myeloma); the only active DOID is DOID:9538 multiple myeloma, the broader parent (rule 4: do not map subtype to parent)","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Eye Diseases",3,3,0,0,"mapped",,"DOID:5614","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Eye Infections, Fungal",2,2,0,0,"unmapped",,,,"conf=2; nd: fungal eye infections has no active DOID; DOID:9000226 is an RGD secondary term (MESH:D015821); active concepts are MONDO:0020944 and SNOMED CT 31194008; no active DOID class","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Fabry   Nephropathy",2,2,0,0,"unmapped",,,,"conf=2; nd: Fabry nephropathy has no active DOID; it is the renal manifestation of Fabry disease (DOID:14499), not a distinct DOID class; active specific concept is SNOMED CT 1003426008 (glomerular disease due to Fabry disease); the only active DOID is DOID:14499 Fabry disease, the broader parent (rule 4)","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Facial Nerve Diseases",1,1,0,0,"mapped",,"DOID:1756","exact","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Facial Nerve Injuries",1,1,0,0,"unmapped",,,,"conf=2; nd: facial nerve injuries has no active DOID; DOID:9004001 is an RGD secondary term (MESH:D020220); active concepts are NCIt C0161408 (Injury or Poisoning) and SNOMED CT 53933002; only active DOID is DOID:1756 facial nerve disease, the broader parent (rule 4)","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Fahr's disease",1,1,0,0,"mapped",,"DOID:0060230","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Familial Multiple Coagulation Factor Deficiency I",3,3,0,0,"unmapped",,,,"conf=2; nd: familial multiple coagulation factor deficiency I has no active DOID; DOID:9000717 is an RGD secondary term; active concepts are MONDO:0009206 (factor V and VIII combined deficiency type 1, LMAN1, OMIM 227300) and MedGen C4551981; no active DOID class","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Familial primary gastric lymphoma",3,3,0,0,"mapped",,"DOID:10540","synonym","conf=3","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Fatigue",2,2,0,0,"unmapped",,,,"conf=3; np: fatigue is a sign/symptom (MeSH D005221, C23.888.369; NCIt C3036 Sign or Symptom; DO Symptom SYMP:0000618), not a disease concept; DOID:8544 chronic fatigue syndrome is a distinct disease, not the general symptom","MOHAMMAD SHAHINUR KARIM","2026-11-11"
+"Femoral Fractures",3,3,0,0,,,,,,,
+"Femoral Neck Fractures",3,3,0,0,,,,,,,
+"Fetal Hypoxia",3,3,0,0,,,,,,,
+"Fetal Membranes, Premature Rupture",1,1,0,0,,,,,,,
+"Fetal growth restriction",1,0,0,1,,,,,,,
+"Fibromatosis, Aggressive",1,1,0,0,,,,,,,
+"Fibromuscular Dysplasia",1,1,0,0,,,,,,,
+"Fibrosis, Airway",2,2,0,0,,,,,,,
+"Fibrosis, Pancreas",1,1,0,0,,,,,,,
+"Fibrosis, Skin",2,2,0,0,,,,,,,
+"Fibrosis, Vascular",2,2,0,0,,,,,,,
+"Focal Infection",1,1,0,0,,,,,,,
+"Folic Acid Deficiency",3,3,0,0,,,,,,,
+"Follicular Atresia",1,1,0,0,,,,,,,
+"Folliculotropic Mycosis Fungoides",1,1,0,0,,,,,,,
+"Food Addiction",2,2,0,0,,,,,,,
+"Foot Ulcer",2,2,0,0,,,,,,,
+"Foot-and-Mouth Disease",4,4,0,0,,,,,,,
+"Fracture Healing",1,0,1,0,,,,,,,
+"Furunculosis",1,1,0,0,,,,,,,
+"Fusarium   Solani-Induced Keratitis",1,1,0,0,,,,,,,
+"Fusarium graminearum",1,0,1,0,,,,,,,
+"Fused Teeth",1,1,0,0,,,,,,,
+"Ganglion Cysts",1,1,0,0,,,,,,,
+"Gastric And Colon Cancer",1,1,0,0,,,,,,,
+"Gastric Cancer, Metachronous",1,1,0,0,,,,,,,
+"Gastric Intestinal   Metaplasia",3,3,0,0,,,,,,,
+"Gastric Precancerous Lesion",1,1,0,0,,,,,,,
+"Gastritis, Pediatric",1,1,0,0,,,,,,,
+"Gastroenteritis, Transmissible, of Swine",3,3,0,0,,,,,,,
+"Gastrointestinal Hemorrhage",1,1,0,0,,,,,,,
+"Gastroparesis, Diabetic",1,1,0,0,,,,,,,
+"Germ Cell Tumor, Non-Teratomatous",1,1,0,0,,,,,,,
+"Gigantomastia",1,1,0,0,,,,,,,
+"Glima",1,1,0,0,,,,,,,
+"Gliosis",2,2,0,0,,,,,,,
+"Glucocorticoid Receptor Deficiency",2,2,0,0,,,,,,,
+"Gluteal Muscle   Contracture",1,1,0,0,,,,,,,
+"Gluteal Muscle Contracture",1,1,0,0,,,,,,,
+"Gonadotoxicity",1,1,0,0,,,,,,,
+"Gram-Negative Bacterial Infections",1,1,0,0,,,,,,,
+"Granulomatous Mastitis",5,5,0,0,,,,,,,
+"Grave Disease",4,4,0,0,,,,,,,
+"Gynecological Cancer",1,1,0,0,,,,,,,
+"HIV",1,0,1,0,,,,,,,
+"HIV-Associated Lipodystrophy Syndrome",3,3,0,0,,,,,,,
+"HTLV-II Infections",4,4,0,0,,,,,,,
+"Haemangiomas",1,0,0,1,,,,,,,
+"Halal syndrome",1,1,0,0,,,,,,,
+"Hallux Valgus",1,1,0,0,,,,,,,
+"Hcv Associated Disorders",2,2,0,0,,,,,,,
+"Hearing Disorders",1,1,0,0,,,,,,,
+"Hearing Loss",4,3,1,0,,,,,,,
+"Hearing Loss, Age-Related",1,1,0,0,,,,,,,
+"Hearing Loss, Noise-Induced",5,2,3,0,,,,,,,
+"Hearing Loss, Sudden",1,1,0,0,,,,,,,
+"Hearing Loss, Unilateral",3,3,0,0,,,,,,,
+"Heart   Transplant Rejection",1,1,0,0,,,,,,,
+"Heart Failure, Ischemic",4,4,0,0,,,,,,,
+"Heat Stroke",2,2,0,0,,,,,,,
+"Helicobacter pylori",4,4,0,0,,,,,,,
+"Hemangioma, Cavernous, Central Nervous System",1,1,0,0,,,,,,,
+"Hematoma, Subdural, Chronic",1,1,0,0,,,,,,,
+"Hemoglobin Bart'S Hydrops   Fetalis Syndrome",2,2,0,0,,,,,,,
+"Hemoptysis",1,1,0,0,,,,,,,
+"Hemorrhage",5,5,0,0,,,,,,,
+"Henoch-Schönlein Purpura Nephritis",4,0,4,0,,,,,,,
+"Hepacivirus",1,1,0,0,,,,,,,
+"Hepatic Insufficiency",1,1,0,0,,,,,,,
+"Hepatic Ischemia/Reperfusion Injury",1,0,1,0,,,,,,,
+"Hepatitis B  Virus-Associated Glomerulonephritis",1,1,0,0,,,,,,,
+"Hepatitis B virus",3,0,3,0,,,,,,,
+"Hepatitis, Non-Alcoholic",1,1,0,0,,,,,,,
+"Hepatocellular Carcinoma Related Chronic Virus C Infection",1,0,1,0,,,,,,,
+"Hepatocellular Carcinoma, Hbv-Related",1,1,0,0,,,,,,,
+"Hereditary Angioedema Types I and II",1,1,0,0,,,,,,,
+"Hereditary Autoinflammatory Diseases",1,1,0,0,,,,,,,
+"Hereditary pancreatitis",3,3,0,0,,,,,,,
+"Heroin Use Disorder",4,4,0,0,,,,,,,
+"Herpesviridae Infections",4,4,0,0,,,,,,,
+"High Grade Ovarian Neoplasms",2,2,0,0,,,,,,,
+"Hind Limb Ischemia",1,1,0,0,,,,,,,
+"Hip Dislocation, Congenital",2,2,0,0,,,,,,,
+"Hippocampal Neuronal   Injury",1,1,0,0,,,,,,,
+"Hirschsprung-Associated Enterocolitis",1,1,0,0,,,,,,,
+"Homozygous Familial Hypercholesterolemia",2,2,0,0,,,,,,,
+"Hoyeraal Hreidarsson syndrome",1,1,0,0,,,,,,,
+"Human T-Cell Leukemia Virus Type 1 Infections",3,3,0,0,,,,,,,
+"Human aortic smooth muscle cell",1,0,0,1,,,,,,,
+"Humeral Fractures",1,1,0,0,,,,,,,
+"Hunner-Type Interstitial Cystitis",1,1,0,0,,,,,,,
+"Hyperalgesia",5,5,0,0,,,,,,,
+"Hyperemia",5,5,0,0,,,,,,,
+"Hyperkalemia",2,2,0,0,,,,,,,
+"Hyperleptinemia",1,1,0,0,,,,,,,
+"Hyperoxia",1,1,0,0,,,,,,,
+"Hyperoxia-Induced Lung Injury",5,5,0,0,,,,,,,
+"Hyperparathyroidism 2",2,2,0,0,,,,,,,
+"Hyperparathyroidism, Neonatal Severe Primary",4,4,0,0,,,,,,,
+"Hyperphagia",1,1,0,0,,,,,,,
+"Hyperpigmentation",2,2,0,0,,,,,,,
+"Hyperpigmentation, Skin",2,2,0,0,,,,,,,
+"Hyperplasia",4,4,0,0,,,,,,,
+"Hypersensitivity, Immediate",1,1,0,0,,,,,,,
+"Hypertensive  Disorder Complicating Pregnancy",3,3,0,0,,,,,,,
+"Hypertriglyceridemia",2,2,0,0,,,,,,,
+"Hypertrophic Scar Fibrosis",1,1,0,0,,,,,,,
+"Hypertrophy Of Ligamentum Flavum",2,2,0,0,,,,,,,
+"Hyperuricemic Nephropathy",1,1,0,0,,,,,,,
+"Hyphema",1,1,0,0,,,,,,,
+"Hypocalciuric hypercalcemia, familial, type 1",2,2,0,0,,,,,,,
+"Hypocapnia",1,1,0,0,,,,,,,
+"Hypotension",5,5,0,0,,,,,,,
+"Hypothermia",1,1,0,0,,,,,,,
+"Hypoxia, Brain",3,3,0,0,,,,,,,
+"Hypoxia-induced cardiomyocyte injuries",1,0,0,1,,,,,,,
+"Idiopathic Condylar Resorption",1,1,0,0,,,,,,,
+"Idiopathic membranous nephropathy",1,0,0,1,,,,,,,
+"Ileus, Post-Operative",1,1,0,0,,,,,,,
+"Immune-Mediated Inflammatory Diseases",1,1,0,0,,,,,,,
+"Immunoglobulin G4-Related Disease",3,3,0,0,,,,,,,
+"Immunosenescence",1,0,0,1,,,,,,,
+"Immunosuppression Therapy",1,1,0,0,,,,,,,
+"Incisional Pain",1,1,0,0,,,,,,,
+"Infant Nutrition Disorders",2,2,0,0,,,,,,,
+"Infant, Low Birth Weight",1,1,0,0,,,,,,,
+"Infant, Newborn, Diseases",1,1,0,0,,,,,,,
+"Infant, Small For Gestational Age",5,5,0,0,,,,,,,
+"Infantile convulsions and paroxysmal choreoathetosis, familial",2,2,0,0,,,,,,,
+"Infarct-Related Artery Total Occlusion",2,2,0,0,,,,,,,
+"Infarction",2,2,0,0,,,,,,,
+"Infections",4,4,0,0,,,,,,,
+"Inflamed corneas",1,0,0,1,,,,,,,
+"Inflammation, Chronic",1,1,0,0,,,,,,,
+"Inflammation, Post Stroke",1,1,0,0,,,,,,,
+"Inflammation-Related  Depression",1,1,0,0,,,,,,,
+"Inflammatory Osteolysis",1,1,0,0,,,,,,,
+"Influenza A virus infection",1,0,0,1,,,,,,,
+"Inhalant Abuse",1,1,0,0,,,,,,,
+"Interstitial Fibrosis, Renal",2,2,0,0,,,,,,,
+"Intervertebral Disc Displacement",1,1,0,0,,,,,,,
+"Intervertebral disk degeneration",1,0,0,1,,,,,,,
+"Intestinal Fistula",1,1,0,0,,,,,,,
+"Intestinal-Type Sinonasal Adenocarcinoma",2,2,0,0,,,,,,,
+"Intra-Articular Fractures",1,1,0,0,,,,,,,
+"Intracranial Hemorrhages",2,2,0,0,,,,,,,
+"Intraoperative Awareness",1,1,0,0,,,,,,,
+"Ischaemic Heart Disease",2,2,0,0,,,,,,,
+"Ischemia reperfusion injury",2,0,0,2,,,,,,,
+"Ischemic And   Traumatic Injuries",1,1,0,0,,,,,,,
+"Ischemic Cerebral Infarction",2,2,0,0,,,,,,,
+"Ischemic Stroke, Cerebral",5,5,0,0,,,,,,,
+"Ischemic Stroke, Diabetic",1,1,0,0,,,,,,,
+"Jaundice, Acute",3,3,0,0,,,,,,,
+"Jaw Abnormalities",2,2,0,0,,,,,,,
+"Joint Dislocations",1,1,0,0,,,,,,,
+"Juvenile gout",1,1,0,0,,,,,,,
+"Kashin-Beck disease",1,0,0,1,,,,,,,
+"Kidney Transplant Rejection",1,1,0,0,,,,,,,
+"Kidney injury",1,0,0,1,,,,,,,
+"Knee Injuries",1,1,0,0,,,,,,,
+"Lacrimal Adenoid   Cystic Carcinoma",1,1,0,0,,,,,,,
+"Lactate Dehydrogenase Deficiency",1,1,0,0,,,,,,,
+"Laminopathies",1,1,0,0,,,,,,,
+"Langer mesomelic dysplasia",2,2,0,0,,,,,,,
+"Large-Artery   Atherosclerosis Stroke",2,2,0,0,,,,,,,
+"Laryngeal Papilloma",4,4,0,0,,,,,,,
+"Laryngeal Papillomas",1,1,0,0,,,,,,,
+"Laryngeal cancer",3,0,0,3,,,,,,,
+"Laryngeal squamous cell cancer",1,0,0,1,,,,,,,
+"Laryngocarcinoma",3,0,0,3,,,,,,,
+"Laryngopharyngeal Neoplasms",2,2,0,0,,,,,,,
+"Late Onset Disorders",2,2,0,0,,,,,,,
+"Lattice corneal dystrophy type 1",1,1,0,0,,,,,,,
+"Leg Ulcer",2,2,0,0,,,,,,,
+"Lentivirus Infections",2,2,0,0,,,,,,,
+"Leptomeningeal Metastasis",2,2,0,0,,,,,,,
+"Leukemia Virus, Bovine Infection",1,1,0,0,,,,,,,
+"Leukemia, B-Cell",1,0,1,0,,,,,,,
+"Leukemia, Erythroblastic, Acute",1,1,0,0,,,,,,,
+"Leukemia, Myeloid, Accelerated Phase",1,1,0,0,,,,,,,
+"Leukemia, Myeloid, Acute, T-Cell",1,1,0,0,,,,,,,
+"Leukemia, Myeloid, Chronic-Phase",1,1,0,0,,,,,,,
+"Leukemia, Myelomonocytic, Chronic",2,2,0,0,,,,,,,
+"Leukoaraiosis",4,0,0,4,,,,,,,
+"Leukoencephalopathies",5,5,0,0,,,,,,,
+"Leukoplakia, Oral",3,2,1,0,,,,,,,
+"Lip, Hamartomatous",4,4,0,0,,,,,,,
+"Lipedema",5,5,0,0,,,,,,,
+"Lipodystrophy, Partial, Acquired",1,1,0,0,,,,,,,
+"Lipopolysaccharide",1,0,0,1,,,,,,,
+"Liver Cancer Bone Metastasis",1,0,1,0,,,,,,,
+"Liver Cirrhosis, Hepatitis Virus B-Related",2,2,0,0,,,,,,,
+"Liver Inflammation Caused By Chb In Patients With Chronic Hbv Infection Complicated With Nafld",1,0,1,0,,,,,,,
+"Liver fibrosis",3,0,0,3,,,,,,,
+"Liver injury",1,0,0,1,,,,,,,
+"Long Term Adverse Effects",1,1,0,0,,,,,,,
+"Low Back Pain",4,4,0,0,,,,,,,
+"Lumbar Disc   Herniation",1,1,0,0,,,,,,,
+"Lumbar Disc Herniation",1,1,0,0,,,,,,,
+"Lumbar Radicular Pain",1,1,0,0,,,,,,,
+"Lumbosacral Spinal Root Avulsion",1,1,0,0,,,,,,,
+"Lung Allograft Dysfunction",1,1,0,0,,,,,,,
+"Lung Carcinoid",3,3,0,0,,,,,,,
+"Lung Hypoplasia",1,1,0,0,,,,,,,
+"Lupus Erythematosus, Discoid",4,0,4,0,,,,,,,
+"Lupus Vasculitis, Central Nervous System",1,1,0,0,,,,,,,
+"Lymph  Node Metastasis",2,2,0,0,,,,,,,
+"Lymphatic Metastasis",1,0,1,0,,,,,,,
+"Lymphoma, AIDS-Related",1,1,0,0,,,,,,,
+"Lymphoma, B-Cell, Diffuse",4,4,0,0,,,,,,,
+"Lymphoma, Large-Cell, Anaplastic",2,2,0,0,,,,,,,
+"Lymphoma, Natural   Killer/T-Cell",1,1,0,0,,,,,,,
+"Lymphoma, T-Cell, Peripheral",5,4,1,0,,,,,,,
+"MPTP Poisoning",1,1,0,0,,,,,,,
+"Macrophage Activation Syndrome",1,1,0,0,,,,,,,
+"Macular dystrophy, corneal type 1",1,1,0,0,,,,,,,
+"Male Germ Cell Tumor",2,2,0,0,,,,,,,
+"Malformations of Cortical Development",4,4,0,0,,,,,,,
+"Malformations of Cortical Development, Group II",1,1,0,0,,,,,,,
+"Malignant Tumour Lympha Node Metastasis",1,0,1,0,,,,,,,
+"Malnutrition",2,2,0,0,,,,,,,
+"Mammary Neoplasms, Animal",2,0,2,0,,,,,,,
+"Mandibular Diseases",2,2,0,0,,,,,,,
+"Marek Disease",3,3,0,0,,,,,,,
+"Mast Cell Tumors",3,3,0,0,,,,,,,
+"Mastitis, Bovine",5,5,0,0,,,,,,,
+"Maternal   Cholestasis",1,1,0,0,,,,,,,
+"Maternal Death",1,1,0,0,,,,,,,
+"Maxillary Fractures",1,1,0,0,,,,,,,
+"Maxillofacial Abnormalities",1,1,0,0,,,,,,,
+"McDonough syndrome",1,1,0,0,,,,,,,
+"Meibomian Gland Carcinoma",1,1,0,0,,,,,,,
+"Melanoma, Experimental",3,3,0,0,,,,,,,
+"Meningitis, Escherichia coli",1,1,0,0,,,,,,,
+"Meniscus Degeneration",1,1,0,0,,,,,,,
+"Mental Retardation, X-Linked",1,1,0,0,,,,,,,
+"Mesangial sclerosis, diffuse",1,1,0,0,,,,,,,
+"Mesenteric Ischemia",1,1,0,0,,,,,,,
+"Mesothelioma, Malignant, Pleural",1,1,0,0,,,,,,,
+"Metabolic  Syndrome",1,1,0,0,,,,,,,
+"Metaplasia",1,1,0,0,,,,,,,
+"Microphthalmia, syndromic 2",1,1,0,0,,,,,,,
+"Microscopic Polyangiitis",1,1,0,0,,,,,,,
+"Microvascular Rarefaction",1,1,0,0,,,,,,,
+"Mobility Limitation",2,2,0,0,,,,,,,
+"Molecular Epidemiology",1,0,1,0,,,,,,,
+"Motor Disorders",1,1,0,0,,,,,,,
+"Multicystic renal dysplasia, bilateral",2,2,0,0,,,,,,,
+"Multiple Chronic Conditions",1,1,0,0,,,,,,,
+"Multiple Pulmonary Nodules",2,2,0,0,,,,,,,
+"Multiple Sclerosis, Chronic Progressive",5,5,0,0,,,,,,,
+"Multiple Trauma",2,2,0,0,,,,,,,
+"Murine Acquired Immunodeficiency Syndrome",1,1,0,0,,,,,,,
+"Muscular Injury",1,1,0,0,,,,,,,
+"Myasthenia Gravis with Thymus Hyperplasia",2,2,0,0,,,,,,,
+"Mycobacterium Infections",4,4,0,0,,,,,,,
+"Mycobacterium tuberculosis",1,0,1,0,,,,,,,
+"Mycoplasma Infections",1,1,0,0,,,,,,,
+"Mycoplasma Pneumoniae-Induced Inflammatory",1,0,1,0,,,,,,,
+"Myeloma Bone Disease",1,1,0,0,,,,,,,
+"Myeloproliferative Disorder, Chronic, with Eosinophilia",3,3,0,0,,,,,,,
+"Myocardial Dysfunction",1,1,0,0,,,,,,,
+"Myocardial Fibrosis",3,3,0,0,,,,,,,
+"Myocardial Reperfusion",2,0,2,0,,,,,,,
+"Myocardial injury",1,0,0,1,,,,,,,
+"Myofibroblasts",1,1,0,0,,,,,,,
+"Myopathies, Structural, Congenital",1,1,0,0,,,,,,,
+"Myopia, High",2,2,0,0,,,,,,,
+"N acetyltransferase deficiency",1,1,0,0,,,,,,,
+"Nasopharyngeal cancer",1,0,0,1,,,,,,,
+"Neointima",2,2,0,0,,,,,,,
+"Neointimal   Hyperplasia",3,3,0,0,,,,,,,
+"Neointimal Hyperplasia",3,3,0,0,,,,,,,
+"Neointimal hyperplasia",1,0,0,1,,,,,,,
+"Neonatal Encephalopathy",1,1,0,0,,,,,,,
+"Neonatal hemochromatosis",1,1,0,0,,,,,,,
+"Neoplasms by Histologic Type",1,1,0,0,,,,,,,
+"Neoplasms, Germ Cell, Intracranial",3,3,0,0,,,,,,,
+"Neoplasms, Germ Cell, Malignant",4,4,0,0,,,,,,,
+"Neoplasms, Hormone-Dependent",1,1,0,0,,,,,,,
+"Neoplasms, Mesothelial",1,1,0,0,,,,,,,
+"Neoplasms, Squamous Cell",1,1,0,0,,,,,,,
+"Neoplastic Cells, Circulating",1,1,0,0,,,,,,,
+"Nervous inflammatory diseases or immune disorders",1,0,0,1,,,,,,,
+"Nervous Necrosis Virus Infectious",1,1,0,0,,,,,,,
+"Neural Tube Defects",4,4,0,0,,,,,,,
+"Neuralgia, Postherpetic",1,1,0,0,,,,,,,
+"Neurobehavioral Manifestations",1,1,0,0,,,,,,,
+"Neurodevelopmental Injuries",1,1,0,0,,,,,,,
+"Neuroectodermal Tumors, Primitive",2,2,0,0,,,,,,,
+"Neuroinflammatory Diseases",1,1,0,0,,,,,,,
+"Neuroinflammatory disorders",1,0,0,1,,,,,,,
+"Neurologic Manifestations",5,5,0,0,,,,,,,
+"Neuronal Injury",1,0,1,0,,,,,,,
+"Neuronal cell injury",1,0,0,1,,,,,,,
+"Neuropathic Allodynia",1,1,0,0,,,,,,,
+"Neuropathic Low Back Pain",2,2,0,0,,,,,,,
+"Neuropathic Lysosomal Storage Diseases",1,1,0,0,,,,,,,
+"Neutropenia, Severe Congenital, Autosomal Recessive 4",1,1,0,0,,,,,,,
+"Nevi and Melanomas",2,2,0,0,,,,,,,
+"Nevoid Basal Cell Carcinoma Syndrome 1@En",1,1,0,0,,,,,,,
+"Nevus, Halo",1,1,0,0,,,,,,,
+"Nociceptive Pain",2,2,0,0,,,,,,,
+"Non-AIDS-related Kaposi sarcoma",1,1,0,0,,,,,,,
+"Non-Ischemic Diabetic Heart Disease",1,1,0,0,,,,,,,
+"Non-ST Elevated Myocardial Infarction",5,5,0,0,,,,,,,
+"Non-Segmental Vitiligo",1,1,0,0,,,,,,,
+"Non-Syndromic Tooth Agenesis",1,1,0,0,,,,,,,
+"Nondisjunction, Genetic",3,3,0,0,,,,,,,
+"Nonfunctioning Pituitary Neuroendocrine Tumor",1,1,0,0,,,,,,,
+"Nonseminomatous germ cell tumor",1,1,0,0,,,,,,,
+"Obesity, Osteosarcopenic",2,2,0,0,,,,,,,
+"Obstetric Labor Complications",1,1,0,0,,,,,,,
+"Obstetric Labor, Premature",1,1,0,0,,,,,,,
+"Obstructive   Kidney Disease",1,1,0,0,,,,,,,
+"Oculocutaneous Albinism Type 3",4,4,0,0,,,,,,,
+"Oculodigitoesophagoduodenal syndrome",1,1,0,0,,,,,,,
+"Olfaction Disorders",1,1,0,0,,,,,,,
+"Opium Dependence",2,2,0,0,,,,,,,
+"Optic Nerve Diseases",1,1,0,0,,,,,,,
+"Optic atrophy 1 and deafness",3,3,0,0,,,,,,,
+"Oral cancer",1,0,0,1,,,,,,,
+"Orofaciodigital Syndromes",1,1,0,0,,,,,,,
+"Ossification of the posterior longitudinal ligament of the spine",1,1,0,0,,,,,,,
+"Osteoarthritis, Spine",1,1,0,0,,,,,,,
+"Osteogenesis",4,0,0,4,,,,,,,
+"Osteopenic Nonfracture Syndrome",1,1,0,0,,,,,,,
+"Osteoporosis, Diabetic",4,4,0,0,,,,,,,
+"Osteoporotic Fracture, Tibial",1,1,0,0,,,,,,,
+"Otitis Media with Effusion",2,2,0,0,,,,,,,
+"Otofaciocervical Syndrome",2,2,0,0,,,,,,,
+"Ototoxicity",1,1,0,0,,,,,,,
+"Out-of-Hospital Cardiac Arrest",1,1,0,0,,,,,,,
+"Ovarian Cysts",1,1,0,0,,,,,,,
+"Ovarian Neoplasms, Serous",1,1,0,0,,,,,,,
+"Ovarian aging",2,0,0,2,,,,,,,
+"Oxidative injury",1,0,0,1,,,,,,,
+"Pain",3,3,0,0,,,,,,,
+"Pain, Postoperative",2,2,0,0,,,,,,,
+"Palatal Neoplasms",5,5,0,0,,,,,,,
+"Pancreatic Beta-Cell Dysfunction",2,2,0,0,,,,,,,
+"Pancreatic Neuroendocrine Tumor",5,5,0,0,,,,,,,
+"Panniculitis, Peritoneal",4,4,0,0,,,,,,,
+"Papillary Thyroid Microcarcinoma",5,5,0,0,,,,,,,
+"Parasitic Diseases",2,2,0,0,,,,,,,
+"Parkinson Disease, Familial, Type 1",1,1,0,0,,,,,,,
+"Parvoviridae Infections",1,1,0,0,,,,,,,
+"Pasteurella Multocida Infections",1,1,0,0,,,,,,,
+"Pathologic Processes",2,2,0,0,,,,,,,
+"Pathological Scars",1,1,0,0,,,,,,,
+"Pediatric Cystic Fibrosis",2,2,0,0,,,,,,,
+"Pediatric Enteritis",1,1,0,0,,,,,,,
+"Pelvic Floor Disorders",1,1,0,0,,,,,,,
+"Pelvic Organ Prolapse",2,2,0,0,,,,,,,
+"Periapical Diseases",1,1,0,0,,,,,,,
+"Perinatal Death",2,2,0,0,,,,,,,
+"Periodontal Cyst",4,4,0,0,,,,,,,
+"Periodontitis, Diabetic",1,1,0,0,,,,,,,
+"Peripheral Arterial Occlusive Disease 1",2,2,0,0,,,,,,,
+"Peripheral Vascular Diseases",1,1,0,0,,,,,,,
+"Periprosthetic Fractures",1,1,0,0,,,,,,,
+"Periprosthetic Osteolysis",1,1,0,0,,,,,,,
+"Peritoneal Diseases",2,2,0,0,,,,,,,
+"Peritoneal Hyalinizing Vasculopathy",1,1,0,0,,,,,,,
+"Peritonsillar Abscess",1,1,0,0,,,,,,,
+"Periventricular white matter damage",5,0,0,5,,,,,,,
+"Persistent Neck-Pain Disability",1,1,0,0,,,,,,,
+"Photoaging",1,0,0,1,,,,,,,
+"Phyllodes Tumor",1,1,0,0,,,,,,,
+"Phyllodes Tumor, Breast",1,1,0,0,,,,,,,
+"Pituitary Adenoma, Non-Functioning",1,1,0,0,,,,,,,
+"Plant Poisoning",3,3,0,0,,,,,,,
+"Plaque, Amyloid",4,4,0,0,,,,,,,
+"Platelet Storage Lesion",1,1,0,0,,,,,,,
+"Pleomorphic Sarcoma, Undifferentiated",2,2,0,0,,,,,,,
+"Pneumococcal Infections",2,2,0,0,,,,,,,
+"Pneumonia, Necrotizing",1,0,1,0,,,,,,,
+"Pneumonia, Staphylococcal",4,4,0,0,,,,,,,
+"Pneumonia, Ventilator-Associated",2,2,0,0,,,,,,,
+"Podocyte Hypertrophy",1,1,0,0,,,,,,,
+"Poisoning",2,2,0,0,,,,,,,
+"Polyneuropathies",1,1,0,0,,,,,,,
+"Polyomavirus Infections",2,2,0,0,,,,,,,
+"Polyposis Syndrome, Hereditary Mixed, 1",1,1,0,0,,,,,,,
+"Polyps",2,2,0,0,,,,,,,
+"Polythelia, Familial",1,1,0,0,,,,,,,
+"Popliteal Artery Aneurysm",1,1,0,0,,,,,,,
+"Post-Dural Puncture Headache",2,2,0,0,,,,,,,
+"Posterior Segment Ocular Diseases",1,1,0,0,,,,,,,
+"Postoperative Complications",1,1,0,0,,,,,,,
+"Postoperative Nausea and Vomiting",2,1,1,0,,,,,,,
+"Pregnancy Complications, Infectious",2,2,0,0,,,,,,,
+"Pregnancy, Prolonged",1,1,0,0,,,,,,,
+"Prehypertension",3,3,0,0,,,,,,,
+"Prekallikrein Deficiency",2,2,0,0,,,,,,,
+"Premature Ovarian Aging",2,2,0,0,,,,,,,
+"Premature Ovarian Failure 7",1,0,1,0,,,,,,,
+"Prethrombotic State",1,1,0,0,,,,,,,
+"Primary Gastrointestinal Diffuse Large B-Cell Lymphoma",1,1,0,0,,,,,,,
+"Primary Sjogren's Syndrome",5,0,0,5,,,,,,,
+"Propofol Infusion Syndrome",1,1,0,0,,,,,,,
+"Prostate",1,0,1,0,,,,,,,
+"Prostatitis, Chronic",3,3,0,0,,,,,,,
+"Prosthesis Failure",4,4,0,0,,,,,,,
+"Pruritus",2,2,0,0,,,,,,,
+"Pseudarthrosis",3,3,0,0,,,,,,,
+"Pseudomonas Infections",2,2,0,0,,,,,,,
+"Psychotic Disorders",2,2,0,0,,,,,,,
+"Pulmonary Embolism, Acute",2,2,0,0,,,,,,,
+"Pulmonary Fibrosis, Idiopathic",3,3,0,0,,,,,,,
+"Pulmonary Hypertension, Thromboembolic, Chronic",1,1,0,0,,,,,,,
+"Pulmonary arterial hypertension",2,0,0,2,,,,,,,
+"Pulmonary edema of mountaineers",1,1,0,0,,,,,,,
+"Pyloric Hypomotility",1,1,0,0,,,,,,,
+"Quadruple Negative Breast Cancer",5,5,0,0,,,,,,,
+"RNA, Long Noncoding",1,0,1,0,,,,,,,
+"Radiation-Induced Oral Mucositis",1,1,0,0,,,,,,,
+"Radiation-Induced Pulmonary Fibrosis",2,2,0,0,,,,,,,
+"Radiation-induced liver disease",2,0,0,2,,,,,,,
+"Radius Fractures",1,1,0,0,,,,,,,
+"Rectal Injury",1,1,0,0,,,,,,,
+"Recurrence",1,1,0,0,,,,,,,
+"Recurrent Pregnancy",1,0,1,0,,,,,,,
+"Refractory Angina",1,1,0,0,,,,,,,
+"Reinjuries",3,3,0,0,,,,,,,
+"Relative Energy Deficiency in Sport",1,1,0,0,,,,,,,
+"Renal Allograft Dysfunction",2,2,0,0,,,,,,,
+"Renal Interstitial Fibrosis",4,4,0,0,,,,,,,
+"Renal Tubular Oxidative Injury",2,2,0,0,,,,,,,
+"Renal Tubule Ischemia",1,1,0,0,,,,,,,
+"Reperfusion Injury, Intestinal Ischemia",5,5,0,0,,,,,,,
+"Reperfusion Injury, Ischemia",1,1,0,0,,,,,,,
+"Reperfusion Injury, Pulmonary Ischemia",4,4,0,0,,,,,,,
+"Reperfusion Injury, Steatotic Liver Ischemia",1,1,0,0,,,,,,,
+"Reperfusion Injury, Testicular Ischemia",1,1,0,0,,,,,,,
+"Repolarization Abnormality",1,1,0,0,,,,,,,
+"Reproductive Tract Infections",1,1,0,0,,,,,,,
+"Respiration Disorders, Infant",1,1,0,0,,,,,,,
+"Respiratory Paralysis",1,1,0,0,,,,,,,
+"Respiratory Sounds",2,2,0,0,,,,,,,
+"Respiratory Tract Infections",3,3,0,0,,,,,,,
+"Respiratory Tract Neoplasms",1,1,0,0,,,,,,,
+"Respirovirus Infections",1,1,0,0,,,,,,,
+"Reticuloendotheliosis Virus Infections",1,1,0,0,,,,,,,
+"Retinal vascular dysfunction",1,0,0,1,,,,,,,
+"Retrognathia",1,1,0,0,,,,,,,
+"Retroperitoneal liposarcoma",1,0,1,0,,,,,,,
+"Retroviridae Infections",1,1,0,0,,,,,,,
+"Rh-Negative Hemolytic Disease, Fetus",2,2,0,0,,,,,,,
+"Rhabdomyosarcoma 1",5,5,0,0,,,,,,,
+"Rhabdoviridae",3,3,0,0,,,,,,,
+"Rhabdoviridae Infections",1,1,0,0,,,,,,,
+"Rhegmatogenous Retinal Detachment, Autosomal Dominant",3,3,0,0,,,,,,,
+"Rheumatic Diseases",1,1,0,0,,,,,,,
+"Rhiny",4,4,0,0,,,,,,,
+"Rickettsia Infections",1,1,0,0,,,,,,,
+"Rolandic Epilepsy, Mental Retardation, and Speech Dyspraxia, X-Linked",2,2,0,0,,,,,,,
+"Rotator Cuff",1,1,0,0,,,,,,,
+"Rotavirus Infections",3,3,0,0,,,,,,,
+"Rubella Syndrome, Congenital",4,4,0,0,,,,,,,
+"Rupture",2,2,0,0,,,,,,,
+"Salivary Gland Pleomorphic Adenoma",1,1,0,0,,,,,,,
+"Salivary adenoid cystic carcinoma",1,0,0,1,,,,,,,
+"Sarcoma 37",1,1,0,0,,,,,,,
+"Scapuloperoneal Myopathy, X-Linked Dominant",1,1,0,0,,,,,,,
+"Scar",1,0,0,1,,,,,,,
+"Scholte syndrome",3,3,0,0,,,,,,,
+"Sciatica",2,2,0,0,,,,,,,
+"Sclerosis",2,0,2,0,,,,,,,
+"Scoliosis, Adolescent",1,1,0,0,,,,,,,
+"Segmental Vitiligo",1,1,0,0,,,,,,,
+"Selenium Deficiency",5,5,0,0,,,,,,,
+"Senescence",1,0,0,1,,,,,,,
+"Sensation Disorders",2,2,0,0,,,,,,,
+"Sepsis Induced Liver Injury",1,1,0,0,,,,,,,
+"Sepsis, Intensive Care Unit-Acquired",1,1,0,0,,,,,,,
+"Sepsis-Associated Renal Injury",1,0,1,0,,,,,,,
+"Sepsis-Induced Cardiomyocyte Pyroptosis",1,0,1,0,,,,,,,
+"Sepsis-Induced Myocardial Depression",1,0,1,0,,,,,,,
+"Sepsis-induced liver damage",1,0,0,1,,,,,,,
+"Severe Asthma",1,1,0,0,,,,,,,
+"Severe Fever with Thrombocytopenia Syndrome",1,1,0,0,,,,,,,
+"Sexually Transmitted Diseases, Viral",3,3,0,0,,,,,,,
+"Short QT Syndrome 2",1,1,0,0,,,,,,,
+"Short Stature, Idiopathic, Autosomal",4,4,0,0,,,,,,,
+"Shoulder Injuries",2,2,0,0,,,,,,,
+"Shprintzen Golberg craniosynostosis",1,1,0,0,,,,,,,
+"Sialorrhea",3,3,0,0,,,,,,,
+"Signs and Symptoms",2,2,0,0,,,,,,,
+"Simian Acquired Immunodeficiency Syndrome",5,5,0,0,,,,,,,
+"Sinonasal Inverted Papilloma",1,0,1,0,,,,,,,
+"Sinonasal Squamous Cell Carcinoma",3,0,3,0,,,,,,,
+"Skeletal Muscle Dysplasia",2,2,0,0,,,,,,,
+"Skeletal Muscle Injury",1,1,0,0,,,,,,,
+"Skeletal Muscular Injury, Non-Ischemic",1,1,0,0,,,,,,,
+"Skin Aging",2,2,0,0,,,,,,,
+"Skin Neoplasms, Non-Melanoma",2,2,0,0,,,,,,,
+"Skin Pigmentation",1,1,0,0,,,,,,,
+"Skin Ulcer",1,1,0,0,,,,,,,
+"Sleep Apnea Syndromes",4,3,1,0,,,,,,,
+"Sleep Deprivation",4,4,0,0,,,,,,,
+"Sleep Initiation and Maintenance Disorders",1,1,0,0,,,,,,,
+"Slow Virus Diseases",1,1,0,0,,,,,,,
+"Small-Bowel  Neuroendocrine Tumor",2,2,0,0,,,,,,,
+"Smoke Inhalation Injury",1,1,0,0,,,,,,,
+"Social Communication Disorder",1,1,0,0,,,,,,,
+"Social Isolation, Post Stroke",1,1,0,0,,,,,,,
+"Soft Tissue Injuries",1,1,0,0,,,,,,,
+"Solid Tumors",2,0,2,0,,,,,,,
+"Somatotroph   Adenomas",2,2,0,0,,,,,,,
+"Spasm",2,2,0,0,,,,,,,
+"Spinal Cord Compression",2,2,0,0,,,,,,,
+"Spinal Curvatures",1,1,0,0,,,,,,,
+"Spinal Diseases",1,1,0,0,,,,,,,
+"Spinal Fractures",1,1,0,0,,,,,,,
+"Spinal Injuries",5,5,0,0,,,,,,,
+"Spinal cord injury",1,0,0,1,,,,,,,
+"Spinal muscular atrophy with respiratory distress 1",2,2,0,0,,,,,,,
+"Spindle Cell Oncocytomas",1,1,0,0,,,,,,,
+"Spondylocheirodysplasia, Ehlers-Danlos Syndrome-Like",1,1,0,0,,,,,,,
+"Spontaneous Preterm Birth",1,0,1,0,,,,,,,
+"Squamous Intraepithelial Lesions of the Cervix",1,1,0,0,,,,,,,
+"Squamous Intraepithelial Lesions, Cervical",2,2,0,0,,,,,,,
+"Stanford Type A Aortic   Dissection",2,2,0,0,,,,,,,
+"Staphylococcal Infections",4,4,0,0,,,,,,,
+"Starvation",4,4,0,0,,,,,,,
+"Stenosis, Pulmonary Artery",1,1,0,0,,,,,,,
+"Stillbirth",1,1,0,0,,,,,,,
+"Stomatitis, Herpetic",1,1,0,0,,,,,,,
+"Stomatognathic Diseases",2,2,0,0,,,,,,,
+"Stress Disorders, Traumatic",3,3,0,0,,,,,,,
+"Stress Disorders, Traumatic, Acute",1,1,0,0,,,,,,,
+"Subaneurysmal   Aortic Dilation",1,1,0,0,,,,,,,
+"Substance Withdrawal Syndrome",2,2,0,0,,,,,,,
+"Sunburn",1,1,0,0,,,,,,,
+"Suppuration",5,5,0,0,,,,,,,
+"Susac Syndrome",2,2,0,0,,,,,,,
+"Swine Diseases",1,1,0,0,,,,,,,
+"Systemic Inflammatory Response Syndrome",2,2,0,0,,,,,,,
+"Systemic Lupus Erythematosus-Associated Diffuse Alveolar Hemorrhage",1,0,1,0,,,,,,,
+"T-cell lymphoblastic lymphoma",1,0,0,1,,,,,,,
+"T2DM with depression",4,0,0,4,,,,,,,
+"Tachycardia",1,1,0,0,,,,,,,
+"Tachycardia, Sinus",1,1,0,0,,,,,,,
+"Tachycardia, Ventricular",1,1,0,0,,,,,,,
+"Takotsubo Cardiomyopathy",1,1,0,0,,,,,,,
+"Talipes",2,2,0,0,,,,,,,
+"Tembusu virus",1,1,0,0,,,,,,,
+"Temporomandibular Joint Disorders",5,5,0,0,,,,,,,
+"Temporomandibular Joint Dysfunction Syndrome",3,3,0,0,,,,,,,
+"Temporomandibular Joint Osteoarthritis",2,2,0,0,,,,,,,
+"Temporomandibular joint osteoarthritis",2,0,0,2,,,,,,,
+"Tendon Injuries",5,5,0,0,,,,,,,
+"Tenon Fibroblasts",1,1,0,0,,,,,,,
+"Teratocarcinoma, Ovarian",1,1,0,0,,,,,,,
+"Testicular Damage",2,2,0,0,,,,,,,
+"Thiamine Deficiency",1,1,0,0,,,,,,,
+"Thinness",3,3,0,0,,,,,,,
+"Thoracic Aortic   Dissection",3,3,0,0,,,,,,,
+"Thrombotic Stroke",4,4,0,0,,,,,,,
+"Thymic epithelial tumor",5,5,0,0,,,,,,,
+"Thyroid Cancer Lung Metastasis",1,0,1,0,,,,,,,
+"Tibial Fractures",4,4,0,0,,,,,,,
+"Tibial Meniscus Injuries",1,1,0,0,,,,,,,
+"Tinnitus",1,1,0,0,,,,,,,
+"Tissue Adhesions",2,2,0,0,,,,,,,
+"Tooth, Impacted",1,1,0,0,,,,,,,
+"Tooth, Supernumerary",2,2,0,0,,,,,,,
+"Toxoplasmosis, Cerebral",5,5,0,0,,,,,,,
+"Toxoplasmosis, Ocular",5,5,0,0,,,,,,,
+"Transfusion Reaction",1,1,0,0,,,,,,,
+"Transmissible Gastroenteritis",2,2,0,0,,,,,,,
+"Transposition of Great Vessels",1,1,0,0,,,,,,,
+"Trauma-induced osteonecrosis of femoral head",1,0,0,1,,,,,,,
+"Trophoblast Dysfunction",2,2,0,0,,,,,,,
+"Tuberculosis, Meningeal",4,4,0,0,,,,,,,
+"Tuberculosis, Spinal",2,1,1,0,,,,,,,
+"Type 2 Diabetes With Macrovascular Complication",1,0,1,0,,,,,,,
+"Typical Teratoid Rhabdoid Tumor",1,1,0,0,,,,,,,
+"Unexplained Recurrent Spontaneous Abortion",1,0,1,0,,,,,,,
+"Univentricular Heart",2,2,0,0,,,,,,,
+"Upper Extremity Deep Vein Thrombosis",1,1,0,0,,,,,,,
+"Upper Tract Urothelial Carcinoma",4,4,0,0,,,,,,,
+"Urinary Bladder",1,0,1,0,,,,,,,
+"Urinary Calculi",1,1,0,0,,,,,,,
+"Urinary Incontinence, Stress",2,2,0,0,,,,,,,
+"Urinary Retention",1,1,0,0,,,,,,,
+"Urogenital Neoplasms",1,1,0,0,,,,,,,
+"Urologic Diseases",1,1,0,0,,,,,,,
+"Uterine Hemorrhage",1,1,0,0,,,,,,,
+"Varicella Zoster Virus Infection",3,3,0,0,,,,,,,
+"Varicose Ulcer",1,1,0,0,,,,,,,
+"Vascular Endothelial Damage",1,1,0,0,,,,,,,
+"Vascular Malformations",1,1,0,0,,,,,,,
+"Vascular Remodeling",3,3,0,0,,,,,,,
+"Vascular endothelial dysfunction",1,0,0,1,,,,,,,
+"Vasoplegia",2,2,0,0,,,,,,,
+"Vasospasm, Intracranial, Postoperative",1,1,0,0,,,,,,,
+"Vector Borne Diseases",2,2,0,0,,,,,,,
+"Venous Neointimal Hyperplasia",1,1,0,0,,,,,,,
+"Ventricular Dysfunction",2,2,0,0,,,,,,,
+"Vertebral fusion posterior lumbosacral blepharoptosis",1,1,0,0,,,,,,,
+"Vesicular Stomatitis",3,3,0,0,,,,,,,
+"Vessel Restenosis",3,3,0,0,,,,,,,
+"Viral Myocarditis",3,3,0,0,,,,,,,
+"Viral Respiratory Infections",1,1,0,0,,,,,,,
+"Visceral Hypersensitivity",2,2,0,0,,,,,,,
+"Visceral Pain",2,2,0,0,,,,,,,
+"Vision Disorders",1,1,0,0,,,,,,,
+"Vision, Low",1,1,0,0,,,,,,,
+"Vitamin A Deficiency",1,1,0,0,,,,,,,
+"Vitamin B Deficiency",5,5,0,0,,,,,,,
+"Vitamin D Deficiency",1,1,0,0,,,,,,,
+"Vitreoretinochoroidopathy",2,2,0,0,,,,,,,
+"Vitreous Hemorrhage",4,4,0,0,,,,,,,
+"Wallerian Degeneration",1,1,0,0,,,,,,,
+"Welander distal myopathy, Swedish type",2,2,0,0,,,,,,,
+"White Coat Hypertension",1,1,0,0,,,,,,,
+"White Dot Syndromes",2,2,0,0,,,,,,,
+"White Spot Syndrome Virus  Infection",2,2,0,0,,,,,,,
+"Wound Healing",5,5,0,0,,,,,,,
+"Wound Infection",1,1,0,0,,,,,,,
+"Wounds, Nonpenetrating",1,1,0,0,,,,,,,
+"Xerostomia",3,3,0,0,,,,,,,
+"Zoonoses",1,1,0,0,,,,,,,
+"hypoglycemic encephalopathy",1,1,0,0,,,,,,,
+"obsolete Helicobacter pylori infectious disease",2,2,0,0,,,,,,,
+"talaromycosis",3,3,0,0,,,,,,,
