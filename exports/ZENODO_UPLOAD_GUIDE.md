@@ -4,7 +4,7 @@
 
 `COLD-AUDIT_v1.2_compact_public.tar.gz` (~15 MB)
 
-SHA-256: `ae4b8f97fbf5947ffb6f5ae37a1d6cde823cb645955b9a48d7d119888b2ffa9e`
+SHA-256: `e16986d2ae31d11f63d0e3513cb8fe533e3fb4dd14fbf25a72f294863b9c16c8`
 
 It contains code, protocol, audited split manifests, entity assignments where available, processed outputs, final tables and figures. It excludes raw third-party inputs and all multi-GB `assignments.csv` candidate-level matrices.
 
