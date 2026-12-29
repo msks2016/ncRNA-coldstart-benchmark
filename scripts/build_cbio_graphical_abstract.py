@@ -54,7 +54,7 @@ fig.text(x+0.012,y+h-0.03,'3. Primary result',fontsize=7.4,fontweight='bold',va=
 # bar chart axes inset
 ax=fig.add_axes([x+0.040,y+0.27,w-0.060,h-0.42])
 ax.set_zorder(30); ax.patch.set_alpha(1.0)
-labels=['GraphSAGE','GCN','LP','Popularity']; vals=[0.0945,0.0580,0.1196,0.1014]
+labels=['GraphSAGE','GCN','LP','Popularity']; vals=[0.0945,0.0580,0.1196,0.1032]
 colors=[blue,'#6B8FAF',green,orange]
 bars=ax.bar(range(4),vals,color=colors,width=0.65)
 for b,v in zip(bars,vals): ax.text(b.get_x()+b.get_width()/2,v+0.004,f'{v:.4f}',ha='center',va='bottom',fontsize=5.6)
