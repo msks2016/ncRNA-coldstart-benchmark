@@ -1,0 +1,650 @@
+[
+  {
+    "style": "Heading 1",
+    "text": "1. Introduction"
+  },
+  {
+    "style": "Normal",
+    "text": "Non-coding RNAs (ncRNAs) are central regulators of gene expression. MicroRNAs (miRNAs) guide Argonaute complexes to target transcripts and modulate mRNA stability and translation .{{CITE:1}} Long non-coding RNAs (lncRNAs) participate in chromatin organization, transcriptional control and post-transcriptional regulation ,{{CITE:2,3}} and circular RNAs (circRNAs) are covalently closed transcripts that can act as miRNA sponges, protein scaffolds or transcriptional regulators .{{CITE:4}} Dysregulation of each class has been linked to cancer, cardiovascular, neurological and metabolic disease .{{CITE:2,5}}"
+  },
+  {
+    "style": "Normal",
+    "text": "Experimental validation of ncRNA–disease associations is costly, so curated databases such as HMDD ,{{CITE:6,7,8}} LncRNADisease {{CITE:9,10,11}} and CircR2Disease {{CITE:12,13}} aggregate experimentally supported associations and provide the labels used by most prediction models. These resources differ in disease vocabulary, species coverage, evidence type and update cycle: HMDD is miRNA-centric, LncRNADisease covers lncRNAs and other ncRNA classes, and CircR2Disease focuses on circRNAs. A model trained on one resource may therefore not transfer directly to another, because the label spaces and disease vocabularies differ."
+  },
+  {
+    "style": "Normal",
+    "text": "Computational prediction methods vary. Early approaches combined disease similarity, ncRNA similarity and known associations .{{CITE:14,15,16,17,18,19,20}} More recent approaches include gradient-boosting and graph-attention models .{{CITE:21,22,23,24,25,26,27}} Matrix-factorization and matrix-completion models treat the association matrix as low-rank ,{{CITE:28,20}} including circRNA-focused matrix-completion, ensemble and graph methods ,{{CITE:29,30,31,32}} network-propagation methods exploit paths in a heterogeneous graph ,{{CITE:15,33}} and deep-learning models, including graph neural networks (GNNs) such as GCN and GraphSAGE, learn node or pair representations by propagating information across edges .{{CITE:34,35,36}} These reports are hard to compare because candidate sets, negative sampling, disease vocabularies and splits differ .{{CITE:37}} Reviews are available .{{CITE:38,39,40,41,42,43}}"
+  },
+  {
+    "style": "Normal",
+    "text": "Three evaluation problems are particularly important. First, random edge splits can leak node identity. If the same disease appears in training and test sets, a model can memorize a disease embedding or a disease-specific degree pattern; if the same ncRNA appears in both, it can memorize the ncRNA. The resulting score measures interpolation within a known graph rather than generalization to a new disease. Evaluations on held-out diseases or ncRNAs are reported in parts of this literature, but protocols vary between studies ,{{CITE:37}} and an independent benchmark of 36 miRNA–disease predictors found that predictions were strongly biased toward well-annotated diseases .{{CITE:44}}"
+  },
+  {
+    "style": "Normal",
+    "text": "Second, disease vocabularies are not interchangeable. HMDD uses Medical Subject Headings (MeSH) terms ,{{CITE:45}} the Human Disease Ontology (DOID) provides an ontology with formal identifiers ,{{CITE:46}} and LncRNADisease and CircR2Disease use free-text names and synonyms. Mapping every string to DOID is not always possible: broad MeSH concepts such as inflammation, fibrosis or hypoxia may have no one-to-one DOID node, and forcing a mapping creates false precision. If mapping is performed after splitting, or if mapped and unmapped diseases are mixed without an audit, the evaluation can leak through the disease layer."
+  },
+  {
+    "style": "Normal",
+    "text": "Third, popularity is a strong baseline. Highly studied ncRNAs have many known associations, so a model that ranks candidates by degree can score well without learning biology. This is not leakage, because degree is a legitimate feature, but a graph model that cannot outperform degree provides no evidence of biological generalization. A popularity baseline and an explicit candidate-ranking protocol are therefore needed .{{CITE:47,48}}"
+  },
+  {
+    "style": "Normal",
+    "text": "These problems are not unique to ncRNA–disease prediction. Data leakage has been documented across machine learning and scientific applications ,{{CITE:49,50}} benchmark design and reporting have become methodological topics in their own right ,{{CITE:51,52,53,54}} and recommender-system research has long studied popularity bias and cold-start evaluation .{{CITE:47,48}}"
+  },
+  {
+    "style": "Normal",
+    "text": "We therefore built a benchmark rather than another predictor. It has five components. (i) A tiered disease layer in which MeSH is primary because it covers the corpus uniformly and DOID is a sensitivity layer; the DOID coverage gap is reported rather than hidden. (ii) Human-reviewed harmonization of all 2,723 disease strings, with an independent second review of a targeted sample of 443 strings. (iii) Eleven audited split families, built after harmonization and checked for tier bypass, group overlap and union-of-positives consistency. (iv) Baselines comprising a degree-only popularity baseline (the “popularity canary”), type-specific content models, warm-start matrix completion and a fixed-budget GraphSAGE/MLP stress test. (v) Reproducibility artifacts: raw-input, split and audit hashes, per-disease predictions and a hand-written R implementation of the graph model."
+  },
+  {
+    "style": "Normal",
+    "text": "The study does not propose a new predictor; it contributes a reusable evaluation framework and direction-specific evidence. It asks what remains when leakage is removed and cold-start evaluation is enforced. Popularity remains strong; content and GraphSAGE/MLP exceed popularity only in temporal cold, while family and degree splits are below chance for every model and are not used to support a cold-start advantage. Label propagation and NCP exploit disease ontology and exceed popularity in disease-cold. These findings are relevant beyond ncRNA–disease prediction because they show how popularity and disease identity can dominate AI performance on sparse biomedical graphs."
+  },
+  {
+    "style": "Heading 1",
+    "text": "2. Materials and methods"
+  },
+  {
+    "style": "Heading 2",
+    "text": "2.1 Data sources and corpus construction"
+  },
+  {
+    "style": "Normal",
+    "text": "The corpus combines three experimentally supported association resources: HMDD v4.0 for miRNA–disease associations ,{{CITE:6}} LncRNADisease v3.0, which contains additional ncRNA classes; only human lncRNA records were retained here ,{{CITE:11}} and CircR2Disease v2.0 for circRNA–disease associations .{{CITE:13}} The raw files were downloaded on 7 November 2026 and hashed before processing (Fig. 1). The corpus contained 69,362 raw records. After case and whitespace normalization and exact-pair deduplication, 44,273 unique ncRNA–disease pairs remained, covering 9,908 ncRNAs and 2,485 disease identifiers (Table 2)."
+  },
+  {
+    "style": "Normal",
+    "text": "The contributing subsets were 53,375 human miRNA records from HMDD v4.0, 12,133 human lncRNA records from LncRNADisease v3.0 and 3,854 human circRNA records from CircR2Disease v2.0; other species and ncRNA classes were excluded."
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": "Fig. 1 COLD-AUDIT benchmark construction and evaluation pipeline. Raw sources (69,362 records) are deduplicated to 44,273 pairs, harmonized to 2,723 disease strings, tiered with MeSH primary and DOID sensitivity, split into 11 families (up to 10 repeats), and audited with a tier-bypass check. All splits are constructed after disease harmonization; no test or validation group enters training"
+  },
+  {
+    "style": "Normal",
+    "text": "Sequence and gene annotation were used only for content features. Mature miRNA sequences were obtained from miRBase ,{{CITE:55}} lncRNA transcripts from GENCODE v44 ,{{CITE:56}} and approved gene symbols and aliases from HGNC .{{CITE:57}} circRNA sequences were not available under a reliable, redistributable licence, so circRNA content features use host-gene annotations from CircR2Disease; no synthetic sequence was substituted. Hashes of all nine input files were recorded in a manifest and verified at analysis time (9 of 9; Online Resource 4). DOID was the 2026-10-29 release; MeSH terms were those distributed with HMDD v4.0 (accessed 7 November 2026); miRBase mature sequences were downloaded on 12 November 2026."
+  },
+  {
+    "style": "Heading 2",
+    "text": "2.2 Disease harmonization and tiered disease layers"
+  },
+  {
+    "style": "Normal",
+    "text": "Disease names were not normalized by an automatic ontology mapper alone. Candidate mappings to MeSH {{CITE:45}} and DOID {{CITE:46}} were generated from exact matches, synonyms and ontology cross-references and then reviewed manually (Section 2.3). Each of the 2,723 distinct disease strings received one of three outcomes: mapped; ambiguous (more than one ontology node was plausible and the evidence did not justify choosing one); or unmapped (no acceptable node existed). Ambiguous and unmapped strings are both excluded from the DOID tier, but they are different failure modes. Exact matches were preferred, followed by curated synonyms and broader or narrower matches. Broader and narrower matches were accepted only when the direction was biologically defensible, and a broad MeSH concept was not forced onto a subtype-specific DOID node."
+  },
+  {
+    "style": "Normal",
+    "text": "MeSH is the primary analysis layer. It contains 40,345 pairs, of which 27,903 pass the evidence filter. The filter retained HMDD records with a specific evidence code (excluding “other”), LncRNADisease records with Causality = Yes, and all CircR2Disease records; sensitivity analyses used the full evidence set. The DOID sensitivity layer contains 38,555 pairs. Disease strings without an accepted ontology concept were assigned local (LOCAL) identifiers; LOCAL identifiers are retained for training only and are never used as evaluation diseases. This tiering avoids mixing two disease vocabularies in one hierarchy while preserving the largest possible training set."
+  },
+  {
+    "style": "Normal",
+    "text": "An a priori target of 85% distinct-string DOID coverage was set as a quality gate. The feasibility of this target is analyzed in Section 3.1; because it could not be reached without forcing invalid mappings, the shortfall is reported as a vocabulary-mismatch finding rather than corrected."
+  },
+  {
+    "style": "Normal",
+    "text": "The cancer endpoint is invasive or solid malignancy. Myelodysplastic syndrome (MDS) and myeloproliferative neoplasm (MPN) are excluded under this primary endpoint even though strict DOID ancestry places them under neoplasm. The endpoint was amended post hoc after disagreements were inspected, and this is declared in the data release. A strict-DOID sensitivity endpoint is retained. The endpoint choice affects cancer labels, not inter-reviewer agreement, and is reversible."
+  },
+  {
+    "style": "Heading 2",
+    "text": "2.3 Human review and targeted second curation"
+  },
+  {
+    "style": "Normal",
+    "text": "Reviewer A reviewed all 2,723 disease strings. Reviewer B independently reviewed a targeted sample of 443 strings drawn from seven strata (precision, mapped, unmapped, tail, automatic, cancer and blocker sheets). The sample was not random: it was enriched for ambiguous and high-impact cases, which improves error detection but does not estimate population precision. The design is therefore described as full review by reviewer A plus targeted second curation, not as full double curation."
+  },
+  {
+    "style": "Normal",
+    "text": "Agreement was computed before adjudication. Exact-DOID agreement was assessed on rows where both reviewers mapped a DOID, and binary and category kappa are reported as descriptive statistics (Online Resource 3). Category kappa is sensitive to the ambiguous/unmapped boundary and should not be read as an estimate of DOID disagreement. All disagreements were resolved against written rules: 52 rows were resolved mechanically, 20 were adjudicated row by row, and none was resolved by majority vote. Post-adjudication agreement is near-complete by construction and is not an independent reliability estimate; the pre-adjudication figures are the reliability measures used in this paper."
+  },
+  {
+    "style": "Heading 2",
+    "text": "2.4 Split construction and leakage audits"
+  },
+  {
+    "style": "Normal",
+    "text": "All splits were constructed after harmonization (Fig. 1). Eleven families were generated: disease-heldout, disease-closure, DOID-closure, strict-DOID closure, miRNA-family, temporal 2019, temporal 2020, temporal 2021, degree-matched, DOID cancer-heldout and random. Partition splits use 10 repeats, each with train, validation and test partitions; temporal splits are defined by publication year. Closure splits hold out a disease together with its ontology relatives, so that no ancestor of a test disease appears in training. Evaluation on diseases that have no training associations is referred to as disease-cold evaluation."
+  },
+  {
+    "style": "Normal",
+    "text": "Six properties were audited. A test pair must not appear in training. For disease-heldout splits, a test disease must not appear in training. For closure splits, no ancestor of a test disease may appear in training. Temporal splits must respect publication year, family splits must keep miRNA families disjoint, and degree-matched and cancer-heldout splits must preserve their matching criteria. A tier-bypass check verifies that a MeSH-tier split contains no DOID identifiers and that a DOID-tier split contains no MeSH identifiers. Union-of-positives hashes verify that the same underlying positive set is used across repeats. A deliberate-leak negative control tests whether the audit detects an injected violation."
+  },
+  {
+    "style": "Heading 2",
+    "text": "2.5 COLD-AUDIT protocol"
+  },
+  {
+    "style": "Normal",
+    "text": "We formalized the evaluation choices as COLD-AUDIT (Coverage-aware, Ontology-tiered, Leakage-free Disease-cold AUDIT), a protocol rather than a predictor. The protocol specifies four requirements that the earlier analyses addressed only piecewise. First, a split must pass the hard leakage audits before any model is fitted. Second, a model that cannot score a cold disease must be reported as unsupported rather than assigned a chance-level score. Third, every model is compared with type-matched popularity, not only with another architecture. Fourth, the comparison is summarized by both conditional macro MRR and the scoreable coverage, and a cold-start claim is supported only when coverage is at least 90% and the 95% bootstrap confidence interval lower bound of the difference from type-matched popularity is above zero. Table 1 maps the existing audits A1–A15 and A6b onto six leakage axes: entity identity, ontology and vocabulary, temporal order, popularity and degree, label and candidate-set construction, and reporting integrity. This taxonomy is the conceptual contribution of the benchmark: it makes the notion of a leakage-free cold-start claim explicit and testable."
+  },
+  {
+    "style": "Normal",
+    "text": "Table 1. COLD-AUDIT leakage taxonomy and audit mapping."
+  },
+  {
+    "style": "Heading 2",
+    "text": "2.6 Published label-propagation and GCN baselines"
+  },
+  {
+    "style": "Normal",
+    "text": "To test whether the negative graph result is specific to the hand-written stress test, we added three published baselines under the same splits, candidate sets and evaluation rules. The first is a one-step label-propagation baseline (LP) .{{CITE:58}} For a test disease d and candidate ncRNA n, it scores the similarity-weighted training associations of n: s(d,n) = sum_{d′∈D_train} S(d,d′)A(d′,n) / sum_{d′∈D_train} S(d,d′), where A is the training association matrix and S is a disease similarity matrix built only from MeSH ancestry and disease-name tokens (name weight 0.3). Because d can have no training associations, LP can score a disease-cold pair through similarity to known diseases. The second is the network consistency projection baseline (NCP) ,{{CITE:59}} P = S_n A + A S_d, fitted separately for each ncRNA type with type-specific S_n and S_d, following the original miRNA–disease method. The third is a two-layer bipartite GCN {{CITE:35}} with the same node features, training edges and early-stopping protocol as the GraphSAGE/MLP stress test. All three baselines use only training labels; validation selects early stopping; test pairs never enter the graph or candidate construction. None is claimed to be state-of-the-art."
+  },
+  {
+    "style": "Heading 2",
+    "text": "2.7 Candidate ranking and metrics"
+  },
+  {
+    "style": "Normal",
+    "text": "For each test pair, the target ncRNA is ranked against all ncRNAs of the same type, after removal of the training positives and other known positives of the test disease. Ties are resolved by average rank: if g candidates score strictly higher than the target and e other candidates score equal to it, the rank is g + 1 + e/2, which reduces to g + 1 when there are no ties. This convention avoids the half-rank offset that arises when the target is absent from the candidate array and ties are handled naively."
+  },
+  {
+    "style": "Normal",
+    "text": "We report macro mean reciprocal rank (MRR), Hits@10, Hits@50 and percentile. Macro MRR is the mean over test diseases of the per-disease MRR, so a disease with one test pair and a disease with many contribute equally. Hits@k is the fraction of test pairs ranked in the top k. Percentile is the normalized rank of the target among the candidates (higher is better). No sampled test negatives are used: the candidate set is the full same-type universe after known-positive filtering, which makes the metric stricter than sampled-negative AUC and avoids the need to choose a negative ratio."
+  },
+  {
+    "style": "Normal",
+    "text": " Split-specific analytic chance levels were 0.0053–0.0055 (Table 6); family_miRNA and degree_matched fell below chance for every model."
+  },
+  {
+    "style": "Heading 2",
+    "text": "2.8 Popularity canary"
+  },
+  {
+    "style": "Normal",
+    "text": "The popularity canary scores each candidate by its training degree, computed from the training partition only; test edges are not counted. Four controls were evaluated on a common test set of 4,185 pairs from 599 diseases (Table 3): warm full (the full warm training set), warm size-matched (a warm training subsample matched in size to the disease-cold training set), warm size+class-matched (a warm subsample matched in both size and class composition) and disease-cold (training with all test diseases removed). The controls were designed to separate the effect of training-set size from the effect of disease coverage."
+  },
+  {
+    "style": "Normal",
+    "text": "The canary is not a claim that degree is causal. It is a lower bound: any model that claims cold-start generalization should at least outperform degree on the same candidate sets. It also serves as a check on the evaluation code: if the permutation null does not fall to chance, the metric or the candidate construction is wrong."
+  },
+  {
+    "style": "Heading 2",
+    "text": "2.9 Content baselines"
+  },
+  {
+    "style": "Normal",
+    "text": "Content models are type-specific logistic regressions. miRNA features comprise sequence k-mers, family membership, degree and disease-ontology similarity. lncRNA features comprise GENCODE sequence k-mers, gene-symbol features, degree and ontology similarity. circRNA features comprise host-gene identity, host-gene degree, degree and ontology similarity. Sequence coverage was 85.3% for miRNAs and 53.0% for lncRNAs; circRNAs have host-gene features only. Missing sequence is represented by an explicit missingness indicator and zero-filled k-mers rather than imputed as a biological sequence."
+  },
+  {
+    "style": "Normal",
+    "text": "The content baseline uses type-specific logistic models with sequence k-mers, family, host-gene, ontology-similarity and degree features. The single-fold disease-cold pilot used no test tuning; the final six-split grid averages repeats 0–2 and folds 1–4 where available (Table 7). Features are standardized on training data, and the model is trained on training positives and sampled training negatives with class balancing. Hyperparameters were fixed before evaluation. The model is intentionally simple: it tests whether the available content representation carries signal beyond degree, not whether a fully optimized content model can be built."
+  },
+  {
+    "style": "Heading 2",
+    "text": "2.10 Matrix completion"
+  },
+  {
+    "style": "Normal",
+    "text": "Matrix completion uses truncated singular value decomposition (SVD) of the training ncRNA–disease matrix .{{CITE:28,60}} Rank-1 and rank-32 models were evaluated on the random and disease-heldout splits, and scoring is the reconstructed dot product. A rank-1 model with a degree bias serves as a sanity check, because it should recover much of the popularity signal; a rank-32 model can capture more structure but can also overfit. Test diseases or ncRNAs absent from the training matrix are reported as unsupported rather than assigned a chance score, because a zero score is not the same as the absence of a prediction."
+  },
+  {
+    "style": "Heading 2",
+    "text": "2.11 GraphSAGE/MLP stress test"
+  },
+  {
+    "style": "Normal",
+    "text": "The graph model is a hand-written GraphSAGE/MLP in base R .{{CITE:34}} Node features comprise ncRNA type, degree, sequence k-mers, disease-ontology prefixes, disease-name tokens and cancer/neoplasm indicators. The model uses mean neighbor aggregation with self features and a two-layer MLP decoder, with dropout 0.3, hidden width 64, five negatives per positive, batch size 2,048 and early stopping on disease-heldout validation. Training uses training edges only; test and validation edges and disease identifiers are excluded by assertion checks (stopifnot), and a leak log is generated from those assertions. A numerical gradient check verified implementation. Analyses used Python with NumPy, pandas, SciPy, scikit-learn and Matplotlib, and base R.{{CITE:61,62,63,64,65,66}} Bootstrap intervals followed ;{{CITE:67}} no multiplicity correction was applied .{{CITE:68}} Reporting followed TRIPOD+AI ,{{CITE:69}} and data and code follow FAIR principles .{{CITE:70}} We did not use node2vec, DeepWalk, word2vec or variational graph autoencoders .{{CITE:71,72,73,74,75}}"
+  },
+  {
+    "style": "Normal",
+    "text": "The graph experiment was pre-specified in a hashed gate document. The gate required the model first to reproduce popularity and then to exceed it by at least 0.010 macro MRR with a paired 95% confidence interval excluding zero. One architecture and one fixed budget were allowed, and the model was not tuned on test data. Per-disease predictions and the bootstrap confidence interval are released. For disease-level comparisons, confidence intervals use 1,000 bootstrap resamples of diseases; for the GraphSAGE run-level disease-cold comparison, they use 1,000 resamples of the 15 fold/seed runs."
+  },
+  {
+    "style": "Heading 1",
+    "text": "3. Results"
+  },
+  {
+    "style": "Heading 2",
+    "text": "3.1 Benchmark composition and disease mapping"
+  },
+  {
+    "style": "Normal",
+    "text": "The curated corpus contains 69,362 raw records, 44,273 unique ncRNA–disease pairs, 9,908 unique ncRNAs and 2,485 disease identifiers (Table 2). After harmonization, the MeSH-primary layer contains 40,345 pairs, of which 27,903 pass the evidence filter, and the DOID sensitivity layer contains 38,555 pairs."
+  },
+  {
+    "style": "Normal",
+    "text": "Of the 2,723 distinct disease strings, 1,756 were mapped to DOID (64.5%), 330 were ambiguous and 637 were unmapped. At the record level, 89.4% of records carry a DOID annotation. The difference between the two figures reflects frequency: common diseases account for many records and map more often, whereas rare or broad concepts account for many distinct strings and map less often. The distinct-string figure is the more conservative estimate of ontology coverage (Fig. 2)."
+  },
+  {
+    "style": "Normal",
+    "text": "The 2,723 reviewed strings collapse to 2,485 disease identifiers after synonym and cross-reference resolution; the difference reflects many strings mapping to one concept."
+  },
+  {
+    "style": "Normal",
+    "text": "The DOID gap is not random. It concentrates in broad MeSH concepts that have no one-to-one DOID node, such as inflammation, fibrosis, hypoxia, wounds and injuries, cardiotoxicity and reperfusion injury. A feasibility analysis showed that only 163 of the 967 unmapped or ambiguous strings had any DOID candidate; accepting all 163 would raise distinct-string coverage to only 70.5%. Reaching the 85% gate would require mapping 396 strings with no DOID candidate, many of which are not DOID diseases. The target was therefore not forced, and the shortfall is reported as an HMDD–DOID vocabulary-mismatch finding."
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": "Fig. 2 HMDD–DOID vocabulary mismatch. (A) Mapping decisions for the 2,723 distinct disease strings. (B) DOID coverage at the level of distinct strings (64.5%) and of records (89.4%); the dashed line marks the a priori 85% gate"
+  },
+  {
+    "style": "Normal",
+    "text": "Table 2. Benchmark composition."
+  },
+  {
+    "style": "Normal",
+    "text": "DOID, Human Disease Ontology; MeSH, Medical Subject Headings. Percentages are shares of the 2,723 distinct disease strings; DOID record coverage is the share of records carrying a DOID annotation."
+  },
+  {
+    "style": "Heading 2",
+    "text": "3.2 Human review and targeted second curation"
+  },
+  {
+    "style": "Normal",
+    "text": "Reviewer A completed all 2,723 strings. Reviewer B independently reviewed the targeted 443-string sample, and all 443 rows were returned. Before adjudication, exact-DOID agreement was 100% across the 266 rows on which both reviewers mapped a DOID. The 72 disagreements between reviewers were confined to the ambiguous-versus-unmapped boundary; both labels mean “no DOID” in the pipeline, so they do not change DOID-tier inclusion. Category kappa is therefore reported as a descriptive statistic (Online Resource 3), not as an estimate of DOID disagreement. This is full review by reviewer A plus targeted second curation, not full double curation of every string."
+  },
+  {
+    "style": "Heading 2",
+    "text": "3.3 Leakage-free splits"
+  },
+  {
+    "style": "Normal",
+    "text": "All 11 split families (Section 2.4) were built after entity harmonization and passed their per-repeat audits. The tier-bypass check passed for all 11 families, and union-of-positives hashes are recorded (Online Resources 1 and 2). A deliberate-leak negative control is retained as a test of the audit itself."
+  },
+  {
+    "style": "Normal",
+    "text": "Unit tests that inject entity, ontology and temporal leaks confirm that the audit halts; the deliberate-leak negative control therefore passed."
+  },
+  {
+    "style": "Heading 2",
+    "text": "3.4 Popularity is a strong baseline"
+  },
+  {
+    "style": "Normal",
+    "text": "A degree-only popularity score was evaluated on a common random test set of 4,185 pairs from 599 diseases (Table 3). Candidate sets are same-type ncRNAs, training and other known positives are removed, and ties use average rank. Analytic chance MRR is 0.0053 and the label-permutation null gives approximately 0.005, so all four controls are far above chance. The signal is legitimate: ncRNA degree is a property of the ncRNA, not of the held-out disease, so it remains available under disease-cold evaluation, and it is not evidence of leakage. The disease-cold control (macro MRR 0.0870) was slightly below the warm full control (0.0938; Fig. 3)."
+  },
+  {
+    "style": "Normal",
+    "text": "The canary (Table 3) and GraphSAGE analysis (Section 3.7) are not directly comparable: Table 3 uses the 4,185-pair common random test (599 diseases), whereas Section 3.7 uses the 5,580-pair disease-heldout test (269 diseases). Diseases can appear under more than one ncRNA type, so the type-specific counts in Table 4 (262 + 40 + 29) are not expected to sum to 269."
+  },
+  {
+    "style": "Normal",
+    "text": "Table 3. Popularity canary under four training controls."
+  },
+  {
+    "style": "Normal",
+    "text": "Macro MRR, mean over test diseases of the per-disease mean reciprocal rank; Hits@k, fraction of test pairs ranked in the top k; percentile, normalized rank of the target (higher is better). All controls use the same common test set (4,185 pairs, 599 diseases). Analytic chance macro MRR is 0.0053."
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": "Fig. 3 Degree-only popularity is a strong cold-start baseline. (A) Macro mean reciprocal rank (MRR) and (B) Hits@10 for the four popularity controls; the dotted line in A marks the analytic chance level (0.0053)"
+  },
+  {
+    "style": "Heading 2",
+    "text": "3.5 Content features have a direction-specific advantage"
+  },
+  {
+    "style": "Normal",
+    "text": "We tested type-specific logistic models using sequence k-mers, family, host-gene, ontology-similarity and degree features. The single-fold disease-cold pilot (Table 4; Fig. 4) was close to or below type-matched popularity: miRNA 0.1049 versus 0.1055, lncRNA 0.1057 versus 0.1029, and circRNA 0.0093 versus 0.0277. The full six-split grid (Table 7) shows that content exceeds popularity only in temporal_2019 (0.0907 versus 0.0854; difference 0.0053, 95% CI 0.0034–0.0074). It is comparable on random (0.0950 versus 0.0963; difference −0.0011, 95% CI −0.0024 to 0.0000), disease-cold (0.1015 versus 0.1021) and disease closure (0.1071 versus 0.1071). In family_miRNA and degree_matched, content and all other models were below analytic chance (MRR 0.0012–0.0023 versus chance 0.0053–0.0055); those splits are not informative for model ranking. Content therefore carries ncRNA-level signal in some cold-start settings but no robust disease-cold advantage; the pilot is an early signal, not the final benchmark."
+  },
+  {
+    "style": "Normal",
+    "text": "Table 4. Type-specific content pilot (single-fold disease-heldout evaluation)."
+  },
+  {
+    "style": "Normal",
+    "text": "MRR, macro mean reciprocal rank. Type-matched popularity ranks same-type ncRNAs by training degree. No test tuning; no confidence intervals were computed for this pilot."
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": "Fig. 4 Content features were close to or below type-matched popularity; lncRNA was above (0.1057 vs 0.1029). Macro MRR of type-specific content models and of type-matched popularity under a single-fold disease-heldout pilot with no test tuning"
+  },
+  {
+    "style": "Heading 2",
+    "text": "3.6 Warm-start matrix completion has no cold-disease path"
+  },
+  {
+    "style": "Normal",
+    "text": "On the random split, rank-1 matrix completion reached macro MRR 0.0945 with 82.4% of test pairs supported, and rank-32 reached 0.0560 with the same 82.4% coverage (Fig. 5). The remaining 17.6% of random test pairs have a cold ncRNA and are unsupported. On the disease-heldout split, 0 of 5,580 test pairs were supported because the held-out diseases are absent from the training matrix; on family_miRNA and degree_matched, 0% were supported because the test ncRNAs are absent from the training matrix; disease_closure was also 0% supported. On temporal_2019, 38.4% were supported (rank-32 MRR 0.0483). Warm-start matrix completion therefore has no cold-disease or cold-ncRNA path; this is a structural limitation, not a low score. A side-information variant would be a different model and is not evaluated here."
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": "Fig. 5 Warm-start matrix completion has no cold-disease or cold-ncRNA path. (A) Percentage of test pairs supported and (B) macro MRR for rank-1 matrix completion on the random split and on disease-cold evaluation. The random split supports 82.4% of pairs; disease-cold supports 0 of 5,580 pairs. Cold performance is undefined because no pairs are supported"
+  },
+  {
+    "style": "Heading 2",
+    "text": "3.7 A fixed-budget GraphSAGE/MLP does not exceed popularity"
+  },
+  {
+    "style": "Normal",
+    "text": "We evaluated the hand-written GraphSAGE/MLP described in Section 2.11 across three seeds and, for the disease-cold split, all five folds (15 runs). On the disease-cold test set its macro MRR was 0.0945 ± 0.0119 versus 0.1032 for type-matched popularity (Table 5). The run-level paired difference was −0.0087, with a 95% bootstrap CI of −0.0142 to −0.0036. The interval excludes zero and the pre-specified gate was not met. The 15 runs are five disease-disjoint folds crossed with three seeds; a disease-level bootstrap over 269 diseases gave −0.0080 (95% CI −0.0128 to −0.0035), also excluding zero. Validation MRR was 0.08959 for GraphSAGE and 0.08744 for popularity. Run-level differences are shown in Fig. 6 and released with the benchmark."
+  },
+  {
+    "style": "Normal",
+    "text": "Table 5. Disease-cold GraphSAGE/MLP versus type-matched popularity."
+  },
+  {
+    "style": "Normal",
+    "text": "MRR, macro mean reciprocal rank on the disease-cold test set. Difference, GraphSAGE/MLP minus type-matched popularity. CI, 95% bootstrap confidence interval (1,000 resamples of the 15 fold/seed runs; seed 20261112)."
+  },
+  {
+    "style": "Normal",
+    "text": "No hyperparameter sweep was run, because the gate prohibited test tuning and allowed one iteration; a larger sweep might improve the graph model but would increase the risk of overfitting to the test set. This is a fixed-budget disease-cold result. It does not show that all graph models fail and is not a state-of-the-art comparison; it shows that a reasonable graph model trained under the same leakage-free protocol does not automatically outperform degree."
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": "Fig. 6 Disease-cold GraphSAGE/MLP across five folds and three seeds. (A) Distribution of run-level MRR differences (GraphSAGE/MLP minus type-matched popularity); the mean is −0.0087 and the 95% bootstrap CI (−0.0142 to −0.0036) excludes zero. (B) The same differences ranked; the dashed line marks zero and the red line the mean"
+  },
+  {
+    "style": "Heading 2",
+    "text": "3.8 Published baselines reveal direction-dependent cold-start behaviour"
+  },
+  {
+    "style": "Normal",
+    "text": "To test whether the negative graph result was specific to the hand-written GraphSAGE/MLP, we added three published baselines under the same splits, candidate sets and evaluation rules (Section 2.6), and we ran the final R GraphSAGE/MLP and the content model on all six split families with seeds, repeats and folds. Tables 6 and 7 report the aggregated results. Four findings emerge. First, label propagation (0.1196; difference 0.0182, 95% CI 0.0042–0.0325) and NCP (0.1175; difference 0.0161, 95% CI 0.0018–0.0311) exceed popularity on the primary disease-cold split (0.1014) but not on the random, closure or temporal splits, and they collapse to near zero when the target ncRNA or family is cold. Second, the GCN remains below popularity on every split. Third, analytic chance MRR was 0.0053–0.0055 in every split (Tables 6 and 7). In family_miRNA and degree_matched every model, including popularity, was below chance (MRR 0.0009–0.0027); because the target ncRNAs are unseen, popularity ties at zero and these splits are not informative for model ranking. We therefore do not use them to support a cold-start advantage. The GraphSAGE/MLP exceeded popularity on temporal_2019 (0.0887 versus 0.0859; difference 0.0028, 95% CI 0.0003–0.0053), was below popularity on disease-cold (0.0945 versus 0.1032; difference −0.0087, 95% CI −0.0142 to −0.0036), random and closure. Fourth, content exceeded popularity only on temporal_2019 (0.0907 versus 0.0854; difference 0.0053, 95% CI 0.0034–0.0074) and was comparable on random (0.0950 versus 0.0963), disease-cold and closure. The informative contrasts are therefore disease-cold, where ontology-based similarity wins, and temporal cold, where ncRNA features win; family and degree splits are degenerate. COLD-AUDIT requires both chance-aware and coverage-aware reporting before a cold-start claim is accepted."
+  },
+  {
+    "style": "Normal",
+    "text": "Table 6. Published baselines, graph stress tests and matrix completion across split families. GraphSAGE values use popularity matched over the same runs; disease-cold matched mean is 0.1032 (Table 5)."
+  },
+  {
+    "style": "Normal",
+    "text": "Rows are split families at repeat 0. GCN is mean ± SD over three seeds. GraphSAGE is the hand-written R implementation: disease_heldout and family_miRNA are aggregated over 5 folds × 3 seeds (15 runs) and the other four splits over 3 seeds. Matrix completion entries are rank-32; coverage is in parentheses; — means no scoreable pairs. The final column is the analytic chance MRR under the same candidate sets. In family_miRNA and degree_matched every model, including popularity, is below chance; these splits are not used to support a cold-start claim. LP, label propagation; NCP, network consistency projection."
+  },
+  {
+    "style": "Normal",
+    "text": "Table 7. Content baseline versus type-matched popularity across split families."
+  },
+  {
+    "style": "Normal",
+    "text": "Content is the type-specific logistic baseline (C=0.01) combined per disease across miRNA, lncRNA and circRNA. Values are mean ± SD over repeats 0–2 and, for disease_heldout and family_miRNA, folds 1–4; temporal_2019 has a single repeat. The final column is the analytic chance MRR. Content exceeds popularity only in temporal_2019; it is comparable on random, disease-cold and disease closure. Family_miRNA and degree_matched are below chance for all models."
+  },
+  {
+    "style": "Heading 1",
+    "text": "4. Discussion"
+  },
+  {
+    "style": "Heading 2",
+    "text": "4.1 Principal findings"
+  },
+  {
+    "style": "Normal",
+    "text": "The benchmark supports six empirical conclusions. First, disease-cold evaluation changes the interpretation of ncRNA–disease prediction: a degree-only popularity score reaches macro MRR 0.0870, and a model must be compared with that score before it can claim biological generalization. Second, type-specific content exceeded popularity only in temporal cold, was comparable on random, disease-cold and closure; in family and degree splits every model was below chance. Third, warm-start matrix completion has a structural cold-disease and cold-ncRNA limitation. Fourth, the fixed-budget GraphSAGE/MLP exceeded popularity in temporal cold but was significantly below popularity under disease-cold evaluation (fold/seed difference −0.0087, 95% CI −0.0142 to −0.0036), random and closure; family and degree were below chance. Fifth, published similarity baselines (label propagation and NCP) exceeded popularity when the disease was cold but not when the ncRNA was cold. Sixth, a GCN did not exceed popularity on any split."
+  },
+  {
+    "style": "Normal",
+    "text": "These findings are consistent with concerns about leakage and popularity in scientific machine learning and recommender systems ,{{CITE:47,49,50,48}} and with the motivation for standardized benchmarks .{{CITE:52,53}} The contribution is not that graph models fail; it is that a reasonable graph model, trained under a leakage-free protocol, does not automatically exceed degree, and that this comparison should be reported."
+  },
+  {
+    "style": "Heading 1",
+    "text": "5. Limitations"
+  },
+  {
+    "style": "Normal",
+    "text": "Ontology and corpus scope. Distinct-string DOID coverage is 64.5% and record coverage is 89.4%; MeSH is the primary disease layer and DOID is a sensitivity layer. The corpus is cancer-dominated and enriched for well-studied ncRNAs."
+  },
+  {
+    "style": "Normal",
+    "text": "Human review. Reviewer A completed all 2,723 strings; reviewer B completed a targeted 443-string sample ; exact-DOID agreement is reported only where both reviewers mapped a DOID."
+  },
+  {
+    "style": "Normal",
+    "text": ""
+  },
+  {
+    "style": "Normal",
+    "text": "Scope of evidence. All claims are computational. COLD-AUDIT is model-agnostic and was evaluated on three curated association resources (HMDD v4.0, LncRNADisease v3.0 and CircR2Disease v2.0), together with MeSH/DOID layers and miRBase/GENCODE/HGNC annotations; extension to other ncRNA types, disease areas or temporal settings requires re-running the same audits."
+  },
+  {
+    "style": "Heading 1",
+    "text": "6. Conclusion"
+  },
+  {
+    "style": "Normal",
+    "text": "We built a leakage-free, human-reviewed benchmark for ncRNA–disease association prediction and used it as a direction-aware cold-start stress test for trustworthy AI. The central lesson is that cold-start direction, not model class, decides the baseline: content and GraphSAGE exceeded popularity in temporal cold, label propagation and NCP exceeded popularity when only the disease was cold, family and degree splits were below chance for every model, warm-start matrix completion had no cold-disease or cold-ncRNA path, and a GCN did not exceed popularity."
+  },
+  {
+    "style": "Normal",
+    "text": "The protocol, audits, per-disease predictions and code are released as a reusable evaluation resource. The results are not a reason to abandon ncRNA–disease prediction; they are a reason to report the cold-start direction and the coverage at which a claim is made. The next useful step is a model that outperforms popularity in both directions with a confidence interval excluding zero, not another random-split AUC. The same COLD-AUDIT framework can be extended to other sparse biomedical graphs where disease identity, popularity and vocabulary coverage threaten trustworthy AI claims."
+  },
+  {
+    "style": "Normal",
+    "text": "List of Abbreviations"
+  },
+  {
+    "style": "Normal",
+    "text": "ceRNA, competing endogenous RNA; COLD-AUDIT, coverage-aware, ontology-tiered, leakage-free disease-cold audit; DOID, Human Disease Ontology; GCN, graph convolutional network; LP, label propagation; MeSH, Medical Subject Headings; MRR, mean reciprocal rank; NCP, network consistency projection; ncRNA, non-coding RNA."
+  },
+  {
+    "style": "Normal",
+    "text": "Consent for Publication"
+  },
+  {
+    "style": "Normal",
+    "text": "Not applicable."
+  },
+  {
+    "style": "Normal",
+    "text": "Availability of Data and Materials"
+  },
+  {
+    "style": "Normal",
+    "text": "A compact archive (code, audits, entity splits and processed results) is at the Zenodo concept DOI https://doi.org/10.5281/zenodo.24195104. Raw source data are not redistributed; full candidate-level matrices are available on request."
+  },
+  {
+    "style": "Normal",
+    "text": "Funding"
+  },
+  {
+    "style": "Normal",
+    "text": "This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors."
+  },
+  {
+    "style": "Normal",
+    "text": "Conflict of Interest"
+  },
+  {
+    "style": "Normal",
+    "text": "The authors confirm that there is no conflict of interest related to this manuscript."
+  },
+  {
+    "style": "Normal",
+    "text": "Acknowledgements"
+  },
+  {
+    "style": "Normal",
+    "text": "Acknowledgements are provided on the title page."
+  },
+  {
+    "style": "Normal",
+    "text": "Author Contributions"
+  },
+  {
+    "style": "Normal",
+    "text": "Author contributions are provided on the title page."
+  },
+  {
+    "style": "Normal",
+    "text": "Ethics Approval and Consent to Participate"
+  },
+  {
+    "style": "Normal",
+    "text": "Not applicable. This study used only publicly available, de-identified data and no human participants."
+  },
+  {
+    "style": "Normal",
+    "text": "Human and Animal Rights"
+  },
+  {
+    "style": "Normal",
+    "text": "Not applicable."
+  },
+  {
+    "style": "Normal",
+    "text": "Declaration of Generative AI and AI-Assisted Technologies"
+  },
+  {
+    "style": "Normal",
+    "text": "During the preparation of this work the authors used DeepSeek and Claude AI to assist with debugging code, correcting grammatical errors and refining the language. After using these tools, the authors reviewed and edited the content as needed and take full responsibility for the content of the publication."
+  },
+  {
+    "style": "Heading 1",
+    "text": "Supplementary Information"
+  },
+  {
+    "style": "Normal",
+    "text": "Supplementary data to this article comprise five machine-readable tables:"
+  },
+  {
+    "style": "List Bullet",
+    "text": "Online Resource 1: split-family audits and hashes."
+  },
+  {
+    "style": "List Bullet",
+    "text": "Online Resource 2: tier-bypass check."
+  },
+  {
+    "style": "List Bullet",
+    "text": "Online Resource 3: human-review completion and pre-adjudication agreement."
+  },
+  {
+    "style": "Normal",
+    "text": "Online Resource 4: raw-input hashes and verification."
+  },
+  {
+    "style": "List Bullet",
+    "text": "Online Resource 5: full 11-split baseline table for popularity, label propagation, matrix completion and GCN (including the DOID layer)."
+  }
+]
