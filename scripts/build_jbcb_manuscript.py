@@ -74,7 +74,7 @@ for child in children[start_i:end_i]:
         txt=''.join(t.text or '' for t in child.iter(qn('w:t')))
         if ci>=len(conv): break
         item=conv[ci]; ci+=1
-        text=item['text']
+        text=re.sub(r'\s+([.,;:])', r'\1', item['text'])
         style=item['style']
         # map captions
         if text.startswith('Fig. '): style='Figure Caption'
